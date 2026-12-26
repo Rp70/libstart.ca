@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import { dict, fill, langPaths, type Lang } from '../../i18n';
+import { bingoCards, type CardId } from '../../data/bingo';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = dict[lang];
+const cards = Object.entries(bingoCards) as [CardId, (typeof bingoCards)[CardId]][];
+---
+<Base lang={lang} title={t.bingo.title} description={t.bingo.lead}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{t.bingo.title}</h1>
+      <p class="lead">{t.bingo.lead}</p>
+    </div>
+  </section>
+  <div class="wrap section">
+    <noscript><p class="font-semibold">{t.bingo.noscript}</p></noscript>
+    <p class="mb-6 max-w-prose">{t.bingo.note}</p>
+    <div id="bingo" data-messages={JSON.stringify(t.bingo)} hidden>
+      <ul id="bingo-choose" class="grid gap-6 md:grid-cols-2">
+        {cards.map(([id]) => (
+          <li class="rounded-lg border-2 border-line p-5">
+            <h2>{t.bingo.cards[id].name}</h2>
+            <p class="mt-2">{t.bingo.cards[id].text}</p>
+            <a class="btn mt-4" href={`#${id}`}>{t.bingo.start}<span class="sr-only">: {t.bingo.cards[id].name}</span></a>
+          </li>
+        ))}
+      </ul>
+      {cards.map(([id, squares]) => (
+        <section class="bingo-card" data-card={id} hidden>
+          <a href="#choose" class="inline-flex min-h-11 items-center">{t.bingo.back}</a>
+          <h2 tabindex="-1">{t.bingo.cards[id].name}</h2>
+          <p class="mt-2 max-w-prose">{t.bingo.how}</p>
+          <p class="progress-text mt-4 font-semibold" role="status">{fill(t.bingo.progress, { done: 0, total: squares.length })}</p>
+          <progress class="meter" max={squares.length} value="0" aria-hidden="true"></progress>
+          <p class="won mt-3 rounded-lg bg-highlight p-4 font-extrabold" role="status" hidden></p>
+          <ul class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-5">
+            {squares.map((square) => (
+              <li class="flex">
+                <button type="button" class="bingo-square" data-id={square.id} aria-pressed="false">
+                  <span class="tick" aria-hidden="true">✓</span>
+                  <span class="label">{square[lang]}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <button type="button" class="btn download">{t.bingo.download}</button>
+            <button type="button" class="btn btn-quiet reset">{t.bingo.reset}</button>
+          </div>
+          <p class="reset-note mt-2" role="status"></p>
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>
+<script>
+  import '../../scripts/bingo';
+</script>
