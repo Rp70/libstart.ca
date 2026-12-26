@@ -23,10 +23,14 @@ export interface Library {
   city?: string;
   address?: string;
   postalCode?: string;
+  /** Postal code area, kept for distance when the full postal code is no longer reliable. */
+  area?: string;
   phone?: string;
   website?: string;
   source: string;
   year: number;
+  /** Set when the website (and, if `phone`, the phone number) were read on the library's own page. */
+  checked?: { date: string; url: string; phone: boolean };
 }
 
 /** A library organisation's website. Not tied to any one location. */

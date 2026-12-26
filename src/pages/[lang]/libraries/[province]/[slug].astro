@@ -17,6 +17,7 @@ const t = dict[lang];
 const source = sourceById.get(l.source)!;
 const rule = cardRuleFor(l);
 const hasOrganisations = dataset.organisations.some((o) => o.province === l.province);
+const longDate = (d: string) => new Intl.DateTimeFormat(`${lang}-CA`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(d));
 const retrieved = new Intl.DateTimeFormat(`${lang}-CA`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(source.retrieved));
 const place = [l.address, l.city, t.provinces[l.province], l.postalCode].filter(Boolean).join(', ');
 const mapUrl = l.address && !/^(box|po box|p\.o\.|c\.?p\.)/i.test(l.address)
@@ -62,6 +63,12 @@ const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.
           </div>
         </div>
       )}
+      {l.checked && (
+        <p class="mt-4 font-semibold">
+          {fill(l.checked.phone ? t.lib.checkedBoth : t.lib.checkedSite, { date: longDate(l.checked.date) })}{' '}
+          <a href={l.checked.url} rel="noopener" class="inline-flex min-h-11 items-center">{t.card.source}</a>
+        </p>
+      )}
       <p class="mt-4 text-muted">{t.lib.searchWeb}</p>
     </div>
     <div class="space-y-8">
@@ -76,7 +83,7 @@ const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.
       </section>
       <section>
         <h2 class="text-xl">{t.lib.sourceTitle}</h2>
-        <p class="mt-2 text-base text-muted">{fill(t.lib.sourceText, { source: source.name, year: l.year, date: retrieved })}</p>
+        <p class="mt-2 text-base text-muted">{fill(l.checked ? t.lib.sourceTextChecked : t.lib.sourceText, { source: source.name, year: l.year, date: retrieved })}</p>
         <details class="mt-1 text-base">
           <summary class="flex min-h-11 cursor-pointer items-center">{t.lib.licence}</summary>
           <p><a href={source.url} rel="noopener" class="inline-flex min-h-11 items-center">{source.licence}</a></p>

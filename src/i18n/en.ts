@@ -79,6 +79,8 @@ export const en = {
     cardTitle: 'Getting a card here', cardKnown: 'See who can join and what to bring', cardUnknown: 'Ask this library who can join and what to bring. Our general steps can help.', cardSteps: 'How to get a library card',
     sourceTitle: 'Where this information comes from',
     sourceText: '{source}. Data year: {year}. Retrieved {date}. We have not checked this entry with the library.',
+    checkedBoth: 'Address, phone and web page checked on {date} on the library’s own website.', checkedSite: 'Address and web page checked on {date} on the library’s own website.',
+    sourceTextChecked: '{source}. Data year: {year}. Retrieved {date}. Details marked as checked come from the library’s own website.',
     old: 'This information is several years old. Please confirm before you visit.',
     report: 'Report wrong information about this library',
   },

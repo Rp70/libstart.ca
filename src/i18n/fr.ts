@@ -82,6 +82,8 @@ export const fr: Dict = {
     cardTitle: 'Obtenir une carte ici', cardKnown: 'Voir qui peut s’inscrire et quoi apporter', cardUnknown: 'Demandez à cette bibliothèque qui peut s’inscrire et quoi apporter. Nos étapes générales peuvent aider.', cardSteps: 'Comment obtenir une carte',
     sourceTitle: 'Provenance de ces renseignements',
     sourceText: '{source}. Année des données : {year}. Consultées le {date}. Nous n’avons pas vérifié cette fiche auprès de la bibliothèque.',
+    checkedBoth: 'Adresse, téléphone et page Web vérifiés le {date} sur le site de la bibliothèque.', checkedSite: 'Adresse et page Web vérifiées le {date} sur le site de la bibliothèque.',
+    sourceTextChecked: '{source}. Année des données : {year}. Consultées le {date}. Les détails indiqués comme vérifiés viennent du site de la bibliothèque.',
     old: 'Ces renseignements datent de plusieurs années. Veuillez confirmer avant votre visite.',
     report: 'Signaler une erreur sur cette bibliothèque',
   },

@@ -56,6 +56,24 @@ describe('import', () => {
   });
 });
 
+describe('details checked on official pages', () => {
+  const official = parseCsv(readFileSync('data/sources/bc-official.csv', 'utf8'));
+
+  it('gives a page, a date and a valid number for every record', () => {
+    for (const o of official) {
+      expect(o.page_url, o.name).toMatch(/^https?:\/\//);
+      expect(o.page_url).not.toMatch(/\/\/(www\.)?vpl\.ca|saintjohnlibrary/);
+      expect(o.checked).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      if (o.phone) expect(o.phone, o.name).toMatch(/^(236|250|604|672|778)-\d{3}-\d{4}$/);
+      // Okanagan Regional Library's head office line appears on every page of its site.
+      if (o.phone === '250-546-8311') expect(o.address).toContain('Smith');
+    }
+  });
+  it('applies every record to exactly one library', () => {
+    expect(libraries.filter((l) => l.checked)).toHaveLength(official.length);
+  });
+});
+
 describe('shipped content', () => {
   it('has a source for every record and no unlicensed provinces', () => {
     const ids = new Set(dataset.sources.map((s) => s.id));
@@ -65,16 +83,18 @@ describe('shipped content', () => {
   });
   it('shows no phone number that is shared between towns or from another province', () => {
     const codes: Record<string, RegExp> = {
+      BC: /^(236|250|604|672|778)/,
       AB: /^(368|403|587|780|825)/, NL: /^(709|879)/, SK: /^(306|474|639)/, MB: /^(204|431|584)/, NS: /^(782|902)/,
       ON: /^(226|249|289|343|365|382|416|437|519|548|613|647|683|705|742|753|807|905|942)/,
       QC: /^(263|354|367|418|438|450|468|514|579|581|819|873)/,
     };
     const towns = new Map<string, Set<string>>();
     for (const l of libraries.filter((l) => l.phone)) {
+      // A number read on the official page may be a system's central line, shared between towns.
       const n = l.phone!.replace(/(ext\.?|x)\s*\d+$/i, '').replace(/\D/g, '').slice(-10);
-      expect(l.province, `BC phone shown for ${l.name}`).not.toBe('BC');
+      if (l.province === 'BC') expect(l.checked?.phone, `unchecked BC phone for ${l.name}`).toBe(true);
       if (!/^8(00|33|44|55|66|77|88)/.test(n)) expect(n, `${l.name}: ${l.phone}`).toMatch(codes[l.province]!);
-      towns.set(n, (towns.get(n) ?? new Set()).add(`${l.province}|${l.city}`));
+      if (!l.checked) towns.set(n, (towns.get(n) ?? new Set()).add(`${l.province}|${l.city}`));
     }
     expect([...towns].filter(([, t]) => t.size > 1)).toEqual([]);
   });

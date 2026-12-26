@@ -91,9 +91,12 @@ Generic User-Agent, no personal details sent. `gov.mb.ca/robots.txt` disallows A
 
 ## Fixes applied by the import (2026-12-25)
 
-- BC phone numbers are not shown. The 2018 BC locations file matches the service point list on ID, name and address,
+- BC phone numbers from the 2018 file are not shown. The 2018 BC locations file matches the service point list on ID, name and address,
   but its own phone column is wrong for some rows (for example Vancouver Central and Port Alice share one number).
 - A number listed for libraries in different towns, or with an area code outside its province, is not shown.
 - `odcaf-city-corrections.csv`: for three ODCAF data providers (Waterloo region, Middlesex and Huron counties) the
   city column repeats the provider's name. It is replaced by the census subdivision from the same ODCAF row.
 - Organisation websites are never attached to a location by town name.
+- `bc-official.csv`: website, phone and newer address for BC locations, read on each library system's own site
+  (robots rules followed; vpl.ca, tnrl.ca and other sites that refuse automated requests were skipped). Each row has
+  the page and the date. A blank phone means the page did not clearly give one for that location.

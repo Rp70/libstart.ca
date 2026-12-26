@@ -156,6 +156,27 @@ export function provenPhones(records) {
   });
 }
 
+/**
+ * Details read on a library's own website (data/sources/bc-official.csv). Only what that page states;
+ * `phone` is blank when the page did not clearly give one for this location.
+ */
+export function applyOfficial(libraries, official) {
+  const byKey = new Map(official.map((o) => [`${o.province}|${o.name}|${o.address}`, o]));
+  return libraries.map((l) => {
+    const o = byKey.get(`${l.province}|${l.name}|${l.address ?? ''}`);
+    if (!o) return l;
+    // A newer address on the official page replaces ours; the old postal code then only places it on the map.
+    const { postalCode, ...rest } = l;
+    return {
+      ...rest,
+      ...(o.new_address ? { address: o.new_address, area: postalCode?.slice(0, 3) } : { postalCode }),
+      ...(o.phone && { phone: o.phone }),
+      website: o.page_url,
+      checked: { date: o.checked, url: o.page_url, phone: Boolean(o.phone) },
+    };
+  });
+}
+
 /** Replaces a city that only repeats the data provider's region name. */
 export function fixCities(records, corrections) {
   const fixes = new Map(corrections.map((c) => [`${c.province}|${c.name}|${c.address}|${c.city}`, c.census_subdivision]));
@@ -166,7 +187,7 @@ export function fixCities(records, corrections) {
 }
 
 /** Turns CSV records into the site dataset. Unknown or blank values are omitted. */
-export function buildDataset(records, retrieved, cityCorrections = []) {
+export function buildDataset(records, retrieved, cityCorrections = [], official = []) {
   const years = new Map();
   const taken = new Set();
   const libraries = [];
@@ -204,13 +225,13 @@ export function buildDataset(records, retrieved, cityCorrections = []) {
   listed.sort((a, b) => a.province.localeCompare(b.province) || a.name.localeCompare(b.name));
   const sources = SOURCES.filter(([id]) => years.has(id)).map(([id, , name, url, licence, licenceUrl]) =>
     ({ id, name, url, licence, licenceUrl, year: years.get(id), retrieved }));
-  return { sources, libraries, organisations: listed };
+  return { sources, libraries: applyOfficial(libraries, official), organisations: listed };
 }
 
 /** Compact search index: [name, system, city, province, slug, address, lat, lng] */
 export function buildIndex(libraries, fsa) {
   return libraries.map((l) => {
-    const point = fsa[(l.postalCode ?? '').slice(0, 3).toUpperCase()];
+    const point = fsa[(l.postalCode ?? l.area ?? '').slice(0, 3).toUpperCase()];
     return [l.name, l.system ?? '', l.city ?? '', l.province, l.slug, l.address ?? '', point?.[0] ?? null, point?.[1] ?? null];
   });
 }
