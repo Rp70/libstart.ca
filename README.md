@@ -10,9 +10,12 @@ npm ci
 npm run dev        # local development
 npm run build      # static site in dist/
 npm run check      # type check
-npm run test:unit  # import and search tests
+npm run test:unit  # import, search, map, quiz and bingo tests
 npm run test:e2e   # Playwright journeys and axe accessibility (run `npx playwright install chromium` once)
 ```
+
+Extras, linked from the home page and footer: a library map (no map service; open data placed by postal code area),
+a quiz and bingo cards. Quiz text must match what the site already says; bingo ticks stay in `localStorage`.
 
 ## Data
 
