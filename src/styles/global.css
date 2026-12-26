@@ -1,8 +1,16 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/public-sans';
+/* Noto Sans subset (OFL, see assets/fonts/OFL.txt) for letters Public Sans lacks, used in some Indigenous
+   names. One face holds both letters and combining marks. Downloaded only when needed. */
+@font-face {
+  font-family: 'Names Fallback';
+  src: url('../assets/fonts/names-fallback.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
 
 @theme {
-  --font-sans: 'Public Sans Variable', system-ui, sans-serif;
+  --font-sans: 'Public Sans Variable', 'Names Fallback', system-ui, sans-serif;
   --color-ink: #14213d;
   --color-muted: #4a5468;
   --color-primary: #0b4f8a;

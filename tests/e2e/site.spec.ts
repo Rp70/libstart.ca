@@ -43,6 +43,12 @@ test('use my location, province filter, show more and clear', async ({ page, con
   await expect(page.locator('#list li').nth(25).locator('a')).toBeFocused();
 });
 
+test('a name with Indigenous letters is found and shown in full', async ({ page }) => {
+  await page.goto('/en/libraries/#q=necamat');
+  await page.locator('#list a').first().click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('n\u0259\u0301c\u0313a\u0294mat ct Strathcona Branch');
+});
+
 test('no result gives a clear message', async ({ page }) => {
   await page.goto('/en/libraries/#q=zzzzzz');
   await expect(page.getByRole('status')).toContainText('No library found');

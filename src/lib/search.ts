@@ -6,7 +6,8 @@ export type Fsa = Record<string, [number, number]>;
 export interface Result { row: IndexRow; km?: number }
 
 export const normalise = (s: string): string =>
-  s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  // Lets people type "necamat" for names written with Indigenous letters.
+  s.normalize('NFD').replace(/[\p{M}\u0294]/gu, '').toLowerCase().replaceAll('\u0259', 'e').replaceAll('\u02B7', 'w').replaceAll('\u014B', 'ng').replace(/[^a-z0-9]+/g, ' ').trim();
 
 /** Returns the forward sortation area (first 3 characters) if the text looks like a postal code. */
 export function fsaOf(input: string): string | null {

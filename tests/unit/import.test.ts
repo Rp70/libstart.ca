@@ -55,6 +55,17 @@ describe('shipped content', () => {
     expect(text).not.toMatch(/[\u2012-\u2015]/);
     expect(text).not.toContain('saintjohnlibrary');
   });
+  it('has no lost or garbled characters in any library text', () => {
+    // "?", inverted "?", U+FFFD, control characters and UTF-8 read as Latin-1
+    const broken = /[?\u00BF\uFFFD\u0000-\u001F\u0080-\u009F]|\u00C3[\u0080-\u00BF]|\u00C2[\u0080-\u00BF]|\u00E2\u20AC/;
+    const bad = libraries.flatMap((l) => [l.name, l.system, l.city, l.address, l.organisation?.name]).filter((v) => v && broken.test(v));
+    expect(bad).toEqual([]);
+  });
+  it('keeps the repaired names', () => {
+    expect(libraries.some((l) => l.name === 'n\u0259\u0301c\u0313a\u0294mat ct Strathcona Branch')).toBe(true);
+    const fixed = buildDataset([row({ address: '764 rue Br\u00BF beuf' })], '2026-12-25').libraries[0]!;
+    expect(fixed.address).toBe('764 rue Br\u00E9beuf');
+  });
   it('has matching English and French keys', () => {
     const shape = (v: unknown): unknown => Array.isArray(v) ? v.map(shape) : v && typeof v === 'object'
       ? Object.fromEntries(Object.entries(v).sort().map(([k, x]) => [k, shape(x)])) : typeof v;

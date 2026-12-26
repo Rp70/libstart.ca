@@ -31,6 +31,9 @@ describe('text search', () => {
   it('puts city matches first', () => {
     expect(searchText(rows, 'surrey').map((r) => r.row[4])).toEqual(['a', 'c']);
   });
+  it('finds Indigenous names typed with plain letters', () => {
+    expect(normalise('n\u0259\u0301c\u0313a\u0294mat ct')).toBe('necamat ct');
+  });
   it('ignores accents and filters by province', () => {
     expect(normalise('Lévis')).toBe('levis');
     expect(searchText(rows, 'levis')).toHaveLength(1);

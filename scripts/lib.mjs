@@ -55,11 +55,23 @@ export const REDIRECTS = {
   'http://www.wlfn.com': 'https://atikamekshenganishnawbek.ca/',
 };
 
-// Site text uses the plain hyphen only.
-const plain = (s) => s.replace(/[\u2012-\u2015\u2212]/g, '-');
+// Characters lost in a source file, each repaired from an official page. Never add a guessed spelling.
+export const CORRECTIONS = [
+  // BC Data Catalogue has "?"; its own website link for the branch percent-encodes the full name,
+  // which matches the page title at https://www.vpl.ca/location/n%C9%99%CC%81c%CC%93a%CA%94mat-ct-strathcona-branch
+  ['neca?mat ct', 'n\u0259\u0301c\u0313a\u0294mat ct'],
+  // Ontario 2014 statistics file has U+FFFD; https://casselman.ca/en/recreation-culture/community-and-culture/library
+  ['Br\u00BF beuf', 'Br\u00E9beuf'],
+  ['Br\uFFFD beuf', 'Br\u00E9beuf'],
+];
+
+// Repairs the above; site text uses the plain hyphen only.
+const plain = (s) => CORRECTIONS.reduce((t, [from, to]) => t.replaceAll(from, to), s).replace(/[\u2012-\u2015\u2212]/g, '-');
+
+const latin = (s) => s.replaceAll('\u0259', 'e').replaceAll('\u02B7', 'w').replaceAll('\u014B', 'ng').replaceAll('\u0294', '');
 
 export const slugify = (s) =>
-  s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 70).replace(/-+$/, '');
+  latin(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 70).replace(/-+$/, '');
 
 /** Sources without an open licence are left out until permission is given. */
 export const SOURCES = [
@@ -133,7 +145,7 @@ export function buildDataset(records, retrieved) {
     if (!r.city && !r.address && !r.phone && !website) continue;
     const year = Number(r.source_year);
     years.set(source[0], Math.max(year, years.get(source[0]) ?? 0));
-    const base = slugify([r.name, r.city && !r.name.includes(r.city) ? r.city : ''].join(' ')) || 'library';
+    const base = slugify(plain([r.name, r.city && !r.name.includes(r.city) ? r.city : ''].join(' '))) || 'library';
     let slug = base;
     for (let n = 2; taken.has(`${r.province}/${slug}`); n++) slug = `${base}-${n}`;
     taken.add(`${r.province}/${slug}`);
