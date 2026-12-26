@@ -3,6 +3,7 @@ import { expect, test } from '@playwright/test';
 
 const PAGES = ['', 'libraries/', 'libraries/bc/', 'libraries/nb/', 'get-a-card/', 'new-to-canada/', 'about/', 'accessibility/', 'privacy/'];
 const DETAIL = 'libraries/on/agincourt-toronto/';
+const ORGS = 'libraries/on/';
 
 test('search by city from home opens a library page', async ({ page }) => {
   await page.goto('/en/');
@@ -64,9 +65,40 @@ test('first card path links to official rules', async ({ page }) => {
   await expect(page.getByRole('link', { name: 'Report wrong information about this library' })).toHaveAttribute('href', /github\.com\/Rp70\/libstart\.ca\/issues\/new/);
 });
 
+test('a misspelled city is suggested and unlisted areas are named', async ({ page }) => {
+  await page.goto('/en/libraries/#q=Vancover');
+  await expect(page.locator('#help').getByRole('link', { name: 'New Brunswick' })).toHaveAttribute('href', /gnb\.ca/);
+  await page.locator('#help').getByRole('link', { name: 'Vancouver', exact: true }).click();
+  await expect(page.locator('#list a').first()).toBeVisible();
+});
+
+test('results are in view after a search', async ({ page }) => {
+  await page.goto('/en/');
+  await page.getByLabel('City or postal code').fill('Ottawa');
+  await page.getByRole('button', { name: 'Search' }).click();
+  await expect(page.locator('#list a').first()).toBeInViewport();
+});
+
+test('an entry without contact details offers a next step', async ({ page }) => {
+  await page.goto(`/en/${DETAIL}`);
+  await expect(page.getByRole('link', { name: 'Search the web for this library' })).toBeVisible();
+  await page.getByRole('link', { name: 'See library organisation websites' }).click();
+  await expect(page.locator('#organisations a').first()).toBeVisible();
+});
+
+test.describe('without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('home offers browsing instead of a search box that would lose the query', async ({ page }) => {
+    await page.goto('/en/');
+    await expect(page.locator('.search-form')).toBeHidden();
+    await page.getByRole('link', { name: 'Browse by province or territory' }).click();
+    await expect(page).toHaveURL(/\/en\/libraries\/$/);
+  });
+});
+
 test('provinces without open data say so and link to the official page', async ({ page }) => {
   await page.goto('/en/libraries/nb/');
-  await expect(page.getByText('New Brunswick is not yet listed here.')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /New Brunswick is not yet listed here/ })).toBeVisible();
   await expect(page.getByRole('link', { name: 'Official library page for New Brunswick' })).toHaveAttribute('href', /gnb\.ca/);
 });
 
@@ -105,9 +137,10 @@ test('sponsors, root redirect and 404', async ({ page }) => {
 for (const lang of ['en', 'fr']) {
   test(`accessibility (${lang})`, async ({ page }) => {
     test.slow();
-    for (const path of [...PAGES, DETAIL, 'libraries/#q=V6B']) {
+    for (const path of [...PAGES, DETAIL, ORGS, 'libraries/#q=V6B', 'libraries/#q=zzzzzz']) {
       await page.goto(`/${lang}/${path}`);
-      if (path.includes('#')) await expect(page.locator('#list a').first()).toBeVisible();
+      if (path.includes('#q=V6B')) await expect(page.locator('#list a').first()).toBeVisible();
+      if (path.includes('zzz')) await expect(page.locator('#help a').first()).toBeVisible();
       const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'best-practice']).analyze();
       expect(violations.map((v) => `${path}: ${v.id} ${v.nodes[0]?.target}`)).toEqual([]);
     }

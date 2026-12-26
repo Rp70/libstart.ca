@@ -5,7 +5,8 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = dict[lang];
 ---
-<form class="search-form max-w-2xl" data-target={`/${lang}/libraries/`} action={`/${lang}/libraries/`} role="search">
+<noscript><p><a href={`/${lang}/libraries/`} class="btn">{t.dir.browse}</a></p></noscript>
+<form hidden class="search-form max-w-2xl" data-target={`/${lang}/libraries/`} action={`/${lang}/libraries/`} role="search">
   <label for="q" class="block font-semibold">{t.search.label}</label>
   <p id="q-hint" class="text-base text-muted">{t.search.hint}</p>
   <div class="mt-2 flex flex-col gap-2 sm:flex-row">

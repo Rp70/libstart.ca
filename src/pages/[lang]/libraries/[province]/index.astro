@@ -1,7 +1,7 @@
 ---
 import Base from '../../../../layouts/Base.astro';
 import { dict, fill, LANGS, type Lang } from '../../../../i18n';
-import { libraries, sourceById } from '../../../../lib/data';
+import { dataset, libraries, sourceById } from '../../../../lib/data';
 import { OFFICIAL_PAGES } from '../../../../lib/links';
 import { PROVINCES, type Province } from '../../../../lib/schema';
 export function getStaticPaths() {
@@ -20,8 +20,10 @@ for (const l of libraries.filter((l) => l.province === code)) {
 // Every source used on this page, with the oldest data year seen.
 const used = new Map<string, number>();
 for (const l of libraries.filter((l) => l.province === code)) {
-  for (const { source, year } of [l, l.organisation].filter((x) => !!x)) used.set(source, Math.min(year, used.get(source) ?? year));
+  used.set(l.source, Math.min(l.year, used.get(l.source) ?? l.year));
 }
+const organisations = dataset.organisations.filter((o) => o.province === code);
+for (const o of organisations) used.set(o.source, Math.min(o.year, used.get(o.source) ?? o.year));
 const cities = [...groups].sort(([a], [b]) => a.localeCompare(b, lang));
 ---
 <Base lang={lang} title={title}>
@@ -33,26 +35,40 @@ const cities = [...groups].sort(([a], [b]) => a.localeCompare(b, lang));
   </section>
   <div class="wrap section">
     {cities.length === 0 && (
-      <p>{fill(t.province.none, { province: name })}</p>
-      <p class="mt-4"><a class="btn" href={OFFICIAL_PAGES[code]} rel="noopener">{fill(t.province.official, { province: name })}</a></p>
+      <div class="max-w-prose rounded-lg bg-surface p-5">
+        <h2 class="text-xl">{fill(t.province.none, { province: name })}</h2>
+        <p class="mt-2">{t.province.why}</p>
+        <p class="mt-4"><a class="btn" href={OFFICIAL_PAGES[code]} rel="noopener">{fill(t.province.official, { province: name })}</a></p>
+      </div>
     )}
     <div class="gap-10 md:columns-2 lg:columns-3">
       {cities.map(([city, items]) => (
         <section class="mb-6">
           <h2 class="text-lg">{city || t.province.filter}</h2>
           <ul>
-            {items.map((l) => <li><a class="inline-block py-2" href={`/${lang}/libraries/${l.province.toLowerCase()}/${l.slug}/`}>{l.name}</a></li>)}
+            {items.map((l) => <li><a class="inline-flex min-h-11 items-center" href={`/${lang}/libraries/${l.province.toLowerCase()}/${l.slug}/`}>{l.name}</a></li>)}
           </ul>
         </section>
       ))}
     </div>
+    {organisations.length > 0 && (
+      <section id="organisations" class="mt-8 border-t border-line pt-6">
+        <h2>{t.province.organisations}</h2>
+        <p class="mt-2 max-w-prose text-muted">{t.province.organisationsNote}</p>
+        <ul class="mt-3 gap-10 md:columns-2 lg:columns-3">
+          {organisations.map((o) => (
+            <li><a class="inline-flex min-h-11 items-center" href={o.website} rel="noopener">{o.city && !o.name.includes(o.city) ? `${o.name} (${o.city})` : o.name}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
     {used.size > 0 && (
       <section class="mt-8 border-t border-line pt-6 text-base">
         <h2 class="text-lg">{t.province.sources}</h2>
         <ul class="mt-2 space-y-2">
           {[...used].map(([id, year]) => {
             const s = sourceById.get(id)!;
-            return <li>{fill(t.province.age, { source: s.name, year })} <a href={s.url} rel="noopener">{s.licence}</a></li>;
+            return <li>{fill(t.province.age, { source: s.name, year })} <a href={s.url} rel="noopener" class="inline-flex min-h-11 items-center">{s.licence}</a></li>;
           })}
         </ul>
       </section>

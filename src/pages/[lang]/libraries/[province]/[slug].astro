@@ -1,7 +1,7 @@
 ---
 import Base from '../../../../layouts/Base.astro';
 import { dict, fill, LANGS, type Lang } from '../../../../i18n';
-import { libraries, sourceById } from '../../../../lib/data';
+import { dataset, libraries, sourceById } from '../../../../lib/data';
 import { reportUrl } from '../../../../lib/links';
 import { cardRuleFor } from '../../../../data/cards';
 import type { Library } from '../../../../lib/schema';
@@ -16,6 +16,8 @@ const lang = Astro.params.lang as Lang;
 const t = dict[lang];
 const source = sourceById.get(l.source)!;
 const rule = cardRuleFor(l);
+const hasOrganisations = dataset.organisations.some((o) => o.province === l.province);
+const retrieved = new Intl.DateTimeFormat(`${lang}-CA`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(source.retrieved));
 const place = [l.address, l.city, t.provinces[l.province], l.postalCode].filter(Boolean).join(', ');
 const mapUrl = l.address && !/^(box|po box|p\.o\.|c\.?p\.)/i.test(l.address)
   ? `https://www.openstreetmap.org/search?query=${encodeURIComponent([l.address, l.city, l.province, 'Canada'].filter(Boolean).join(', '))}`
@@ -30,7 +32,6 @@ const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.
       <p class="lead">{[l.city, t.provinces[l.province]].filter(Boolean).join(', ')}</p>
       <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         {l.website && <a class="btn" href={l.website} rel="noopener">{t.lib.visit}</a>}
-        {l.organisation && <a class="btn" href={l.organisation.website} rel="noopener">{t.lib.visitOrg}</a>}
         {phoneHref && <a class="btn btn-quiet" href={phoneHref}>{t.lib.call} {l.phone}</a>}
         {mapUrl && <a class="btn btn-quiet" href={mapUrl} rel="noopener">{t.lib.map}</a>}
       </div>
@@ -44,7 +45,7 @@ const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.
           [t.lib.phone, l.phone],
           [t.lib.website, l.website && new URL(l.website).hostname],
           [t.lib.system, l.system],
-          [t.lib.type, t.lib.types[l.type]],
+          [t.lib.type, l.type === 'system' ? t.lib.types.system : undefined],
         ].filter(([, value]) => value).map(([term, value]) => (
           <div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr] sm:gap-4">
             <dt class="font-semibold">{term}</dt>
@@ -52,8 +53,14 @@ const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.
           </div>
         ))}
       </dl>
-      {l.organisation && (
-        <p class="mt-4">{fill(t.lib.orgNote, { name: l.organisation.name, source: sourceById.get(l.organisation.source)!.name, year: l.organisation.year })}</p>
+      {!l.website && (
+        <div class="mt-4 rounded-lg border-2 border-line p-4">
+          <p class="font-semibold">{phoneHref ? t.lib.noWebsite : t.lib.noContact}</p>
+          <div class="mt-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a class="btn" href={`https://duckduckgo.com/?q=${encodeURIComponent([l.name, l.city, l.province].filter(Boolean).join(' '))}`} rel="noopener">{t.lib.searchFor}</a>
+            {hasOrganisations && <a class="btn btn-quiet" href={`/${lang}/libraries/${l.province.toLowerCase()}/#organisations`}>{t.lib.organisations}</a>}
+          </div>
+        </div>
       )}
       <p class="mt-4 text-muted">{t.lib.searchWeb}</p>
     </div>
@@ -69,10 +76,13 @@ const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.
       </section>
       <section>
         <h2 class="text-xl">{t.lib.sourceTitle}</h2>
-        <p class="mt-2 text-base text-muted">{fill(t.lib.sourceText, { source: source.name, year: l.year, date: source.retrieved })}</p>
-        <p class="mt-1 text-base"><a href={source.url} rel="noopener">{source.licence}</a></p>
+        <p class="mt-2 text-base text-muted">{fill(t.lib.sourceText, { source: source.name, year: l.year, date: retrieved })}</p>
+        <details class="mt-1 text-base">
+          <summary class="flex min-h-11 cursor-pointer items-center">{t.lib.licence}</summary>
+          <p><a href={source.url} rel="noopener" class="inline-flex min-h-11 items-center">{source.licence}</a></p>
+        </details>
         {l.year < 2023 && <p class="mt-2 font-semibold text-warning">{t.lib.old}</p>}
-        <p class="mt-3"><a href={reportUrl(`${l.name} (${l.province})`, Astro.url.pathname)} rel="noopener">{t.lib.report}</a></p>
+        <p class="mt-3"><a href={reportUrl(`${l.name} (${l.province})`, Astro.url.pathname)} rel="noopener" class="inline-flex min-h-11 items-center">{t.lib.report}</a></p>
       </section>
     </div>
   </div>

@@ -10,13 +10,13 @@ const t = dict[lang];
 const number = new Intl.NumberFormat(`${lang}-CA`);
 const counts = new Map(PROVINCES.map((p) => [p, libraries.filter((l) => l.province === p).length]));
 const provinces = [...PROVINCES].sort((a, b) => t.provinces[a].localeCompare(t.provinces[b], lang));
-const messages = { ...t.dir, provinces: t.provinces };
+const messages = { ...t.dir, provinces: t.provinces, official: OFFICIAL_PAGES };
 ---
 <Base lang={lang} title={t.dir.title}>
-  <section class="page-head">
+  <section id="head" class="page-head">
     <div class="wrap">
       <h1>{t.dir.title}</h1>
-      <p class="lead">{fill(t.dir.lead, { count: number.format(libraries.length) })}</p>
+      <p class="lead intro">{fill(t.dir.lead, { count: number.format(libraries.length) })}</p>
       <noscript><p class="mt-4 font-semibold">{t.dir.noscript}</p></noscript>
       <form id="finder" class="mt-6 grid max-w-3xl gap-3 sm:grid-cols-[1fr_auto]" role="search" data-lang={lang} data-messages={JSON.stringify(messages)} hidden>
         <div class="sm:col-span-2">
@@ -38,8 +38,9 @@ const messages = { ...t.dir, provinces: t.provinces };
   </section>
   <div class="wrap">
     <section id="results" class="py-6" hidden>
-      <p id="status" class="font-semibold" role="status"></p>
+      <p id="status" class="font-semibold" role="status" tabindex="-1"></p>
       <button type="button" id="clear" class="min-h-11 cursor-pointer text-primary underline">{t.search.clear}</button>
+      <div id="help" hidden></div>
       <ul id="list" class="rows mt-2"></ul>
       <button type="button" id="more" class="btn btn-quiet mt-4" hidden>{t.dir.more}</button>
     </section>

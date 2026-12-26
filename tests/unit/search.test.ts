@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { distanceKm, fsaOf, nearest, normalise, search, searchText, type Fsa, type IndexRow } from '../../src/lib/search';
+import { distanceKm, fsaOf, nearest, normalise, search, searchText, splitProvince, suggest, type Fsa, type IndexRow } from '../../src/lib/search';
 
 const rows: IndexRow[] = [
   ['Surrey Branch', 'Surrey Public Library', 'Surrey', 'BC', 'a', '', 49.19, -122.85],
@@ -33,6 +33,19 @@ describe('text search', () => {
   });
   it('finds Indigenous names typed with plain letters', () => {
     expect(normalise('n\u0259\u0301c\u0313a\u0294mat ct')).toBe('necamat ct');
+  });
+  it('reads a province after the city', () => {
+    expect(splitProvince('Surrey, BC')).toEqual({ q: 'surrey', province: 'BC' });
+    expect(splitProvince('Ontario')).toEqual({ q: 'ontario', province: '' });
+    expect(searchText(rows, 'surrey bc').map((r) => r.row[4])).toEqual(['a']);
+  });
+  it('lists main libraries first', () => {
+    const two: IndexRow[] = [['Accessible Services', '', 'X', 'BC', 'z', '', null, null], ['Central Library', '', 'X', 'BC', 'c', '', null, null]];
+    expect(searchText(two, 'x').map((r) => r.row[4])).toEqual(['c', 'z']);
+  });
+  it('suggests close city names', () => {
+    expect(suggest(rows, 'Surey')).toEqual(['Surrey']);
+    expect(suggest(rows, 'Surrey')).toEqual([]);
   });
   it('ignores accents and filters by province', () => {
     expect(normalise('Lévis')).toBe('levis');

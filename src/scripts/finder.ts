@@ -1,4 +1,4 @@
-import { fsaOf, nearest, search, type Fsa, type IndexRow, type Outcome, type Result } from '../lib/search';
+import { fsaOf, nearest, search, suggest, type Fsa, type IndexRow, type Outcome, type Result } from '../lib/search';
 
 const PAGE = 25;
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -10,7 +10,8 @@ const status = $('status');
 const list = $<HTMLUListElement>('list');
 const more = $<HTMLButtonElement>('more');
 const lang = form.dataset.lang!;
-const msg = JSON.parse(form.dataset.messages!) as Record<string, string> & { provinces: Record<string, string> };
+const help = $('help');
+const msg = JSON.parse(form.dataset.messages!) as Record<string, string> & { provinces: Record<string, string>; official: Record<string, string> };
 
 let current: Result[] = [];
 let shown = 0;
@@ -62,17 +63,48 @@ function show(items: Result[], text: string) {
   current = items;
   shown = 0;
   list.replaceChildren();
+  help.hidden = true;
+  help.replaceChildren();
   status.textContent = text;
   results.hidden = false;
   append();
 }
 
+function line(text: string, links: [string, string][]) {
+  const p = document.createElement('p');
+  p.className = 'mt-3';
+  p.append(text);
+  for (const [label, href] of links) {
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = label;
+    a.className = 'ml-3 inline-flex min-h-11 items-center';
+    p.append(a);
+  }
+  return p;
+}
+
+/** Nothing found: offer close spellings and say which areas are missing. */
+function showHelp(cities: string[]) {
+  if (cities.length) help.append(line(msg.didYouMean!, cities.map((c) => [c, `#q=${encodeURIComponent(c)}`])));
+  help.append(line(msg.unlisted!, Object.entries(msg.official).map(([code, url]) => [msg.provinces[code]!, url])));
+  help.hidden = false;
+}
+
+/** Brings the answer into view, below the form on small screens. */
+function reveal() {
+  status.focus({ preventScroll: true });
+  status.scrollIntoView({ block: 'start' });
+}
+
 const count = (n: number) => (n === 1 ? msg.foundOne! : msg.found!.replace('{count}', String(n)));
+
+const capped = (n: number) => (n === 50 ? msg.capped!.replace('{count}', '50') : `${count(n)}.`);
 
 function describe(o: Outcome): string {
   if (o.kind === 'unknown-postal') return msg.unknownPostal!.replace('{fsa}', o.fsa);
   if (!o.results.length) return msg.none!;
-  if (o.kind === 'postal') return `${count(o.results.length)}. ${msg.near!.replace('{fsa}', o.fsa)}`;
+  if (o.kind === 'postal') return `${capped(o.results.length)} ${msg.near!.replace('{fsa}', o.fsa)}`;
   return count(o.results.length);
 }
 
@@ -80,19 +112,23 @@ async function run() {
   const q = input.value.trim();
   if (!q && !province.value && !position) {
     results.hidden = true;
+    document.getElementById('head')!.classList.remove('searching');
     return;
   }
   results.hidden = false;
+  document.getElementById('head')!.classList.add('searching');
   status.textContent = msg.loading!;
   try {
     const [rows, fsa] = await load();
     if (position) {
       const items = nearest(rows, position, province.value);
-      show(items, `${count(items.length)}. ${msg.nearMe}`);
+      show(items, `${capped(items.length)} ${msg.nearMe}`);
     } else {
       const outcome = search(rows, fsa, q, province.value);
       show(outcome.results, describe(outcome));
+      if (!outcome.results.length) showHelp(outcome.kind === 'text' ? suggest(rows, q) : []);
     }
+    reveal();
   } catch {
     show([], msg.failed!);
   }
@@ -129,6 +165,7 @@ $('clear').addEventListener('click', () => {
   position = null;
   history.pushState(null, '', location.pathname);
   results.hidden = true;
+  document.getElementById('head')!.classList.remove('searching');
   input.focus();
 });
 $('locate').addEventListener('click', () => {

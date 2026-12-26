@@ -32,9 +32,54 @@ export function nearest(rows: IndexRow[], point: [number, number], province = ''
     .slice(0, limit);
 }
 
+const PROVINCE_WORDS: [string, string][] = [
+  ['british columbia', 'BC'], ['alberta', 'AB'], ['saskatchewan', 'SK'], ['manitoba', 'MB'], ['ontario', 'ON'],
+  ['quebec', 'QC'], ['nova scotia', 'NS'], ['newfoundland', 'NL'],
+  ...['BC', 'AB', 'SK', 'MB', 'ON', 'QC', 'NS', 'NL'].map((c): [string, string] => [c.toLowerCase(), c]),
+];
+
+/** "Vancouver BC" means Vancouver, in British Columbia. */
+export function splitProvince(query: string): { q: string; province: string } {
+  const q = normalise(query);
+  for (const [word, province] of PROVINCE_WORDS) {
+    if (q.endsWith(` ${word}`)) return { q: q.slice(0, -word.length - 1), province };
+  }
+  return { q, province: '' };
+}
+
+/** Main buildings first, special services last. */
+const rank = (name: string): number =>
+  /\b(central|centrale|main|reference)\b/i.test(name) ? 0 : /accessible|outreach|bookmobile|home service/i.test(name) ? 2 : 1;
+
+function distance(a: string, b: string): number {
+  let row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++) next[j] = Math.min(next[j - 1]! + 1, row[j]! + 1, row[j - 1]! + (a[i - 1] === b[j - 1] ? 0 : 1));
+    row = next;
+  }
+  return row[b.length]!;
+}
+
+/** Up to 3 city names close to a misspelled one. */
+export function suggest(rows: IndexRow[], query: string): string[] {
+  const q = normalise(query);
+  if (q.length < 4) return [];
+  const limit = q.length < 7 ? 1 : 2;
+  const found = new Map<string, number>();
+  for (const [, , city] of rows) {
+    if (!city || found.has(city)) continue;
+    const d = distance(q, normalise(city));
+    if (d > 0 && d <= limit) found.set(city, d);
+  }
+  return [...found].sort((a, b) => a[1] - b[1] || a[0].localeCompare(b[0])).slice(0, 3).map(([city]) => city);
+}
+
 /** Text search on city, library name and system. City matches come first. */
 export function searchText(rows: IndexRow[], query: string, province = ''): Result[] {
-  const q = normalise(query);
+  const parsed = splitProvince(query);
+  const q = parsed.q;
+  if (parsed.province && !province) province = parsed.province;
   const scored: { row: IndexRow; score: number }[] = [];
   for (const row of rows) {
     if (province && row[3] !== province) continue;
@@ -46,7 +91,7 @@ export function searchText(rows: IndexRow[], query: string, province = ''): Resu
     else if (q.split(' ').every((w) => rest.includes(` ${w}`))) scored.push({ row, score: 2 });
   }
   return scored
-    .sort((a, b) => a.score - b.score || a.row[0].localeCompare(b.row[0]))
+    .sort((a, b) => a.score - b.score || rank(a.row[0]) - rank(b.row[0]) || a.row[0].localeCompare(b.row[0]))
     .map(({ row }) => ({ row }));
 }
 

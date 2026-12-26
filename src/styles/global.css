@@ -48,6 +48,11 @@
   .section { @apply py-10 sm:py-14; }
 }
 
+/* After a search on a phone, make room for the results. */
+@media (max-width: 40rem) {
+  .searching .intro { display: none; }
+}
+
 @media print {
   header, footer, .no-print { display: none !important; }
 }
