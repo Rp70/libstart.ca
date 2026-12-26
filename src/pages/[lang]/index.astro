@@ -46,6 +46,16 @@ const t = dict[lang];
       <a class="btn btn-quiet mt-4" href={`/${lang}/new-to-canada/`}>{t.home.newCta}</a>
     </div>
   </section>
+  <section class="section">
+    <div class="wrap">
+      <h2>{t.explore.title}</h2>
+      <ul class="rows mt-4 max-w-3xl">
+        {([['map', t.explore.map, t.explore.mapText], ['quiz', t.explore.quiz, t.explore.quizText], ['bingo', t.explore.bingo, t.explore.bingoText]] as const).map(([slug, name, text]) => (
+          <li><a class="row-link" href={`/${lang}/${slug}/`}><strong>{name}</strong><span class="block text-base text-muted">{text}</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
 </Base>
 <script>
   import '../../scripts/search-form';
