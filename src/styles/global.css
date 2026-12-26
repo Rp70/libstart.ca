@@ -43,6 +43,23 @@
   .rows { @apply divide-y divide-line border-y border-line; }
   .row-link { @apply block py-3 no-underline; }
   .row-link strong { @apply font-semibold underline underline-offset-4; }
+  .meter { @apply h-3 w-full appearance-none overflow-hidden rounded-full border-0 bg-line; }
+  .meter::-webkit-progress-bar { @apply bg-line; }
+  .meter::-webkit-progress-value { @apply bg-primary; }
+  .meter::-moz-progress-bar { @apply bg-primary; }
+  .quiz-option { @apply block w-full cursor-pointer rounded-lg border-2 border-muted bg-white p-4 text-left font-semibold; }
+  .quiz-option:hover:enabled { @apply border-primary bg-surface; }
+  .quiz-option:disabled { @apply cursor-default; }
+  .quiz-option[data-state='right'] { @apply border-4 border-primary; }
+  .quiz-option[data-state='wrong'] { @apply border-4 border-warning; }
+  .bingo-square { @apply flex min-h-28 w-full min-w-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg border-2 border-muted bg-white p-2 text-center text-base font-semibold leading-tight hyphens-auto; }
+  .bingo-square .tick { @apply invisible text-2xl leading-none; }
+  .bingo-square[aria-pressed='true'] { @apply border-primary bg-primary text-white; }
+  .bingo-square[aria-pressed='true'] .tick { @apply visible; }
+  .map-marker { @apply absolute flex size-11 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full; }
+  .map-marker span { @apply flex h-9 min-w-9 items-center justify-center rounded-full border-2 border-white bg-primary px-1 text-sm font-extrabold text-white; }
+  .map-marker span.single { @apply h-4 min-w-4 px-0; }
+  .map-marker:focus-visible { @apply z-10; }
   .page-head { @apply bg-surface py-10 sm:py-14; }
   .lead { @apply mt-3 max-w-prose text-lg text-muted; }
   .section { @apply py-10 sm:py-14; }
