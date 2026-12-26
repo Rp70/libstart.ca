@@ -6,7 +6,7 @@ AB/beaverlodge-public-library,AB,beaverlodge-public-library,,,,2026-12-25,not_fo
 AB/bowness-library-calgary,AB,bowness-library-calgary,https://www.calgarylibrary.ca/your-library/locations/bow,branch-page,https://www.calgarylibrary.ca/your-library/locations/bow,2026-12-25,verified,name and street address match
 AB/calder-edmonton,AB,calder-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
 AB/capilano-edmonton,AB,capilano-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
-AB/caroline-municipal-library,AB,caroline-municipal-library,https://prl.ab.ca/Caroline/About-Us/Contact-Us,branch-page,https://prl.ab.ca/Caroline/About-Us/Contact-Us,2026-12-25,verified,name and street address match
+AB/caroline-municipal-library,AB,caroline-municipal-library,https://prl.ab.ca/Caroline/About-Us/Contact-Us,system-site,https://prl.ab.ca/Caroline/About-Us/Contact-Us,2026-12-25,verified,name and street address match
 AB/castle-downs-edmonton,AB,castle-downs-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
 AB/central-branch-spruce-grove,AB,central-branch-spruce-grove,https://www.calgarylibrary.ca/your-library/locations/cent,branch-page,https://www.calgarylibrary.ca/your-library/locations/cent,2026-12-25,unverified,"name seen, town and address not confirmed"
 AB/central-library-calgary,AB,central-library-calgary,https://www.calgarylibrary.ca/your-library/locations/cent,branch-page,https://www.calgarylibrary.ca/your-library/locations/cent,2026-12-25,verified,name and street address match
@@ -86,7 +86,7 @@ AB/vilna-and-district-municipal-library,AB,vilna-and-district-municipal-library,
 AB/west-henday-promenade-branch-lewis-estates-edmonton,AB,west-henday-promenade-branch-lewis-estates-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
 AB/whitemud-crossing-edmonton,AB,whitemud-crossing-edmonton,https://www.epl.ca/interlibrary-loans/,system-site,https://www.epl.ca/interlibrary-loans/,2026-12-25,unverified,"name seen, town and address not confirmed"
 AB/woodcroft-westmount-edmonton,AB,woodcroft-westmount-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
-AB/zama-city-community-library,AB,zama-city-community-library,https://mclboard.com/testimonial/anonymous-0/,branch-page,https://mclboard.com/testimonial/anonymous-0/,2026-12-25,verified,"library named in page title, town shown"
+AB/zama-city-community-library,AB,zama-city-community-library,https://mclboard.com/,system-site,https://mclboard.com/,2026-12-25,verified,library organisation site shows the name and town
 BC/ashcroft-branch,BC,ashcroft-branch,https://ashcroftbc.ca/service/ashcroft-library/,branch-page,https://ashcroftbc.ca/service/ashcroft-library/,2026-12-25,verified,name and street address match
 BC/barriere-branch,BC,barriere-branch,,,,2026-12-25,not_found,official site not readable: 
 BC/brighouse-main-branch-richmond,BC,brighouse-main-branch-richmond,https://www.yourlibrary.ca/hours-and-locations/,system-site,https://www.yourlibrary.ca/hours-and-locations/,2026-12-25,verified,name and street address match
@@ -101,15 +101,70 @@ BC/kamloops-branch,BC,kamloops-branch,,,,2026-12-25,not_found,official site not 
 BC/lytton-branch,BC,lytton-branch,https://www.lytton.ca/living-here-visiting/lytton-library,branch-page,https://www.lytton.ca/living-here-visiting/lytton-library,2026-12-25,verified,"library named in page title, town shown"
 BC/mayne-island-reading-centre-society,BC,mayne-island-reading-centre-society,https://sgicl.bc.libraries.coop/mayne-island/,branch-page,https://sgicl.bc.libraries.coop/mayne-island/,2026-12-25,verified,name and street address match
 BC/merritt-branch,BC,merritt-branch,,,,2026-12-25,not_found,not found on www.merritt.ca
-BC/mission-branch-kelowna,BC,mission-branch-kelowna,https://orl.bc.ca/library/kelowna-mission/,branch-page,https://orl.bc.ca/library/kelowna-mission/,2026-12-25,verified,name and street address match
+BC/mission-branch-kelowna,BC,mission-branch-kelowna,https://orl.bc.ca/hours-locations/,system-site,https://orl.bc.ca/hours-locations/,2026-12-25,verified,name and street address match
 BC/north-kamloops-branch,BC,north-kamloops-branch,,,,2026-12-25,not_found,official site not readable: 
 BC/oyama-branch,BC,oyama-branch,,,,2026-12-25,not_found,not found on orl.bc.ca
 BC/pender-island-public-library,BC,pender-island-public-library,https://sgicl.bc.libraries.coop/pender-island/,branch-page,https://sgicl.bc.libraries.coop/pender-island/,2026-12-25,verified,name and street address match
 BC/piers-island-library-sidney,BC,piers-island-library-sidney,https://sgicl.bc.libraries.coop/piers-island/,branch-page,https://sgicl.bc.libraries.coop/piers-island/,2026-12-25,verified,"library named in page title, town shown"
-BC/rutland-branch-kelowna,BC,rutland-branch-kelowna,https://orl.bc.ca/library/kelowna-rutland/,branch-page,https://orl.bc.ca/library/kelowna-rutland/,2026-12-25,verified,name and street address match
-BC/saturna-branch-library-saturna-island,BC,saturna-branch-library-saturna-island,https://sgicl.bc.libraries.coop/saturna-island/,branch-page,https://sgicl.bc.libraries.coop/saturna-island/,2026-12-25,verified,name and street address match
+BC/rutland-branch-kelowna,BC,rutland-branch-kelowna,https://orl.bc.ca/hours-locations/,system-site,https://orl.bc.ca/hours-locations/,2026-12-25,verified,name and street address match
+BC/saturna-branch-library-saturna-island,BC,saturna-branch-library-saturna-island,https://sgicl.bc.libraries.coop/saturna-island/,system-site,https://sgicl.bc.libraries.coop/saturna-island/,2026-12-25,verified,name and street address match
 BC/steveston-branch-richmond,BC,steveston-branch-richmond,https://www.yourlibrary.ca/hours-and-locations/,system-site,https://www.yourlibrary.ca/hours-and-locations/,2026-12-25,verified,library name and town listed
 BC/tumbler-ridge-public-library,BC,tumbler-ridge-public-library,https://districtoftumblerridge.ca/p/tumbler-ridge-public-library,branch-page,https://districtoftumblerridge.ca/p/tumbler-ridge-public-library,2026-12-25,verified,name and street address match
+MB/bette-winner-public-library-gillam,MB,bette-winner-public-library-gillam,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bibliotheque-allard-regional-library-saint-georges,MB,bibliotheque-allard-regional-library-saint-georges,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bibliotheque-montcalm-library-saint-jean-baptiste,MB,bibliotheque-montcalm-library-saint-jean-baptiste,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bibliotheque-ritchot-library-ile-des-chenes,MB,bibliotheque-ritchot-library-ile-des-chenes,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bibliotheque-saint-joachim-library-la-broquerie,MB,bibliotheque-saint-joachim-library-la-broquerie,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bibliotheque-st-claude-library-saint-claude,MB,bibliotheque-st-claude-library-saint-claude,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bibliotheque-ste-anne-library-sainte-anne,MB,bibliotheque-ste-anne-library-sainte-anne,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bibliotheque-tache-library-lorette,MB,bibliotheque-tache-library-lorette,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bill-and-helen-norrie-library-winnipeg,MB,bill-and-helen-norrie-library-winnipeg,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/border-regional-library-virden,MB,border-regional-library-virden,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/boyne-regional-library-carman,MB,boyne-regional-library-carman,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/bren-del-win-centennial-library-deloraine,MB,bren-del-win-centennial-library-deloraine,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/brokenhead-river-regional-library-beausejour,MB,brokenhead-river-regional-library-beausejour,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/churchill-public-library,MB,churchill-public-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/emerson-public-library,MB,emerson-public-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/evergreen-regional-library-gimli,MB,evergreen-regional-library-gimli,https://erlibrary.ca/,system-site,https://erlibrary.ca/,2026-12-25,verified,library name and town listed
+MB/flin-flon-public-library,MB,flin-flon-public-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/gaynor-family-regional-library-selkirk,MB,gaynor-family-regional-library-selkirk,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/glenwood-souris-regional-library,MB,glenwood-souris-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/headingley-municipal-library,MB,headingley-municipal-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/jake-epp-library-steinbach,MB,jake-epp-library-steinbach,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/jolys-regional-library-saint-pierre-jolys,MB,jolys-regional-library-saint-pierre-jolys,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/lac-du-bonnet-regional-library,MB,lac-du-bonnet-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/lakeland-regional-library-killarney,MB,lakeland-regional-library-killarney,https://www.lakelandregionallibrary.ca/,branch-page,https://www.lakelandregionallibrary.ca/,2026-12-25,verified,name and street address match
+MB/leaf-rapids-public-library,MB,leaf-rapids-public-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/lorne-library-services-somerset,MB,lorne-library-services-somerset,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/louise-public-library-pilot-mound,MB,louise-public-library-pilot-mound,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/lynn-lake-centennial-library,MB,lynn-lake-centennial-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/minnedosa-regional-library,MB,minnedosa-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/north-norfolk-macgregor-regional-library,MB,north-norfolk-macgregor-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/north-west-regional-library-swan-river,MB,north-west-regional-library-swan-river,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/parkland-regional-library-dauphin,MB,parkland-regional-library-dauphin,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/pauline-johnson-library-lundar,MB,pauline-johnson-library-lundar,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/peguis-first-nation-public-library,MB,peguis-first-nation-public-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/pinawa-public-library,MB,pinawa-public-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/portage-la-prairie-regional-library,MB,portage-la-prairie-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/prairie-crocus-regional-library-rivers,MB,prairie-crocus-regional-library-rivers,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/r-m-of-argyle-public-library-baldur,MB,r-m-of-argyle-public-library-baldur,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/rapid-city-regional-library,MB,rapid-city-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/reston-district-library,MB,reston-district-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/russell-district-regional-library,MB,russell-district-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/snow-lake-community-library,MB,snow-lake-community-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/south-central-regional-library-winkler,MB,south-central-regional-library-winkler,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/south-interlake-regional-library-stonewall,MB,south-interlake-regional-library-stonewall,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/southwestern-manitoba-regional-library-melita,MB,southwestern-manitoba-regional-library-melita,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/springfield-public-library-dugald,MB,springfield-public-library-dugald,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/st-vital-library-winnipeg,MB,st-vital-library-winnipeg,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/the-pas-regional-library,MB,the-pas-regional-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/thompson-public-library,MB,thompson-public-library,https://thompsonlibrary.com/,branch-page,https://thompsonlibrary.com/,2026-12-25,verified,name and street address match
+MB/ucn-chemawawin-public-library-easterville,MB,ucn-chemawawin-public-library-easterville,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/ucn-norway-house-public-library,MB,ucn-norway-house-public-library,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/valley-regional-library-south-morris,MB,valley-regional-library-south-morris,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/victoria-municipal-library-holland,MB,victoria-municipal-library-holland,https://thompsonlibrary.com/thompson-public-library-hours/,system-site,https://thompsonlibrary.com/thompson-public-library-hours/,2026-12-25,unverified,"name seen, town and address not confirmed"
+MB/western-manitoba-regional-library-brandon,MB,western-manitoba-regional-library-brandon,,,,2026-12-25,not_found,official site not readable: robots disallow
+MB/windsor-park-library-winnipeg,MB,windsor-park-library-winnipeg,,,,2026-12-25,not_found,official site not readable: robots disallow
 NS/advocate-harbour-library,NS,advocate-harbour-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,name and street address match
 NS/alean-freeman-library-greenfield,NS,alean-freeman-library-greenfield,https://www.southshorepubliclibraries.ca/venue/alean-freeman-library/,branch-page,https://www.southshorepubliclibraries.ca/venue/alean-freeman-library/,2026-12-25,verified,name and street address match
 NS/alexander-doyle-public-library-mabou,NS,alexander-doyle-public-library-mabou,https://ecrl.ca/locations/mabou-alexander-doyle-public-library/,branch-page,https://ecrl.ca/locations/mabou-alexander-doyle-public-library/,2026-12-25,verified,name and street address match
@@ -117,7 +172,7 @@ NS/annapolis-royal-library,NS,annapolis-royal-library,https://valleylibrary.ca/b
 NS/annapolis-valley-regional-library-hq-berwick,NS,annapolis-valley-regional-library-hq-berwick,https://valleylibrary.ca/,branch-page,https://valleylibrary.ca/,2026-12-25,verified,name and street address match
 NS/antigonish-town-county-public-library,NS,antigonish-town-county-public-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
 NS/baddeck-public-library,NS,baddeck-public-library,https://cbrl.ca/baddeck/,branch-page,https://cbrl.ca/baddeck/,2026-12-25,verified,name and street address match
-NS/barrington-municipal-library-barrington-passage,NS,barrington-municipal-library-barrington-passage,https://westerncounties.ca/location/barrington-passage/,branch-page,https://westerncounties.ca/location/barrington-passage/,2026-12-25,verified,name and street address match
+NS/barrington-municipal-library-barrington-passage,NS,barrington-municipal-library-barrington-passage,https://westerncounties.ca/branch-locations/,system-site,https://westerncounties.ca/branch-locations/,2026-12-25,verified,name and street address match
 NS/bridgetown-area-library,NS,bridgetown-area-library,https://valleylibrary.ca/branches/bridgetown-area-library/,branch-page,https://valleylibrary.ca/branches/bridgetown-area-library/,2026-12-25,verified,name and street address match
 NS/canso-library,NS,canso-library,https://ecrl.ca/locations/canso-public-library/,branch-page,https://ecrl.ca/locations/canso-public-library/,2026-12-25,verified,name and street address match
 NS/cape-breton-regional-library-sydney,NS,cape-breton-regional-library-sydney,https://cbrl.ca/,branch-page,https://cbrl.ca/,2026-12-25,verified,name and street address match
@@ -149,7 +204,7 @@ NS/new-waterford-public-library,NS,new-waterford-public-library,https://cbrl.ca/
 NS/oxford-library,NS,oxford-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,library listed for this town
 NS/parrsboro-library,NS,parrsboro-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,name and street address match
 NS/petit-de-grat-library,NS,petit-de-grat-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
-NS/pictou-public-library,NS,pictou-public-library,http://www.parl.ns.ca,branch-page,http://www.parl.ns.ca,2026-12-25,verified,"library named in page title, town shown"
+NS/pictou-public-library,NS,pictou-public-library,http://www.parl.ns.ca/locations/pictou.php,branch-page,http://www.parl.ns.ca/locations/pictou.php,2026-12-25,verified,"library named in page title, town shown"
 NS/port-hawkesbury-library,NS,port-hawkesbury-library,https://ecrl.ca/locations/port-hawkesbury/,branch-page,https://ecrl.ca/locations/port-hawkesbury/,2026-12-25,verified,name and street address match
 NS/port-hood-library,NS,port-hood-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
 NS/pubnico-library,NS,pubnico-library,https://westerncounties.ca/location/pubnico/,branch-page,https://westerncounties.ca/location/pubnico/,2026-12-25,verified,"library named in page title, town shown"
@@ -175,6 +230,740 @@ NS/weymouth-waterfront-library,NS,weymouth-waterfront-library,https://westerncou
 NS/wilfred-oram-centennial-library-north-sydney,NS,wilfred-oram-centennial-library-north-sydney,https://cbrl.ca/location/wilfred-oram-centennial-library/,branch-page,https://cbrl.ca/location/wilfred-oram-centennial-library/,2026-12-25,verified,name and street address match
 NS/windsor-regional-library,NS,windsor-regional-library,https://valleylibrary.ca/branches/windsor-regional-library/,branch-page,https://valleylibrary.ca/branches/windsor-regional-library/,2026-12-25,verified,name and street address match
 NS/wolfville-memorial-library,NS,wolfville-memorial-library,https://valleylibrary.ca/branches/wolfville-memorial-library/,branch-page,https://valleylibrary.ca/branches/wolfville-memorial-library/,2026-12-25,verified,name and street address match
+ON/aboyne-branch-library-centre-wellington,ON,aboyne-branch-library-centre-wellington,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/addington-highlands-twp-flinton,ON,addington-highlands-twp-flinton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/adjala-tosorontiotwp-alliston,ON,adjala-tosorontiotwp-alliston,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/admaston-bromley-twp-douglas,ON,admaston-bromley-twp-douglas,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/agincourt-toronto,ON,agincourt-toronto,https://tpl.ca/locations/AG/,branch-page,https://tpl.ca/locations/AG/,2026-12-25,verified,name and street address match
+ON/ailsa-craig-library-north-middlesex,ON,ailsa-craig-library-north-middlesex,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ajax,ON,ajax,http://ajaxlibrary.ca,system-site,http://ajaxlibrary.ca,2026-12-25,verified,name and street address match
+ON/ajax-public-library-mclean-branch,ON,ajax-public-library-mclean-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ajax-public-library-village-branch,ON,ajax-public-library-village-branch,http://ajaxlibrary.ca,system-site,http://ajaxlibrary.ca,2026-12-25,verified,library organisation site shows the name and town
+ON/albert-campbell-toronto,ON,albert-campbell-toronto,https://tpl.ca/locations/ACD/,branch-page,https://tpl.ca/locations/ACD/,2026-12-25,verified,name and street address match
+ON/alberton-twp-township-of-alberton,ON,alberton-twp-township-of-alberton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/albion-bolton-branch-library,ON,albion-bolton-branch-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/albion-toronto,ON,albion-toronto,https://tpl.ca/locations/AB/,branch-page,https://tpl.ca/locations/AB/,2026-12-25,verified,name and street address match
+ON/alder-street-branch-orangeville,ON,alder-street-branch-orangeville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/alderville-fn-roseneath,ON,alderville-fn-roseneath,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/alderwood-toronto,ON,alderwood-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/alfred-plantagenet-twp-lefaivre,ON,alfred-plantagenet-twp-lefaivre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/algonquins-of-pikwakanagan-fn-golden-lake,ON,algonquins-of-pikwakanagan-fn-golden-lake,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/alice-munro-public-library-wingham,ON,alice-munro-public-library-wingham,https://www.huroncountylibrary.ca/alice-munro-library-branch/,branch-page,https://www.huroncountylibrary.ca/alice-munro-library-branch/,2026-12-25,verified,name and street address match
+ON/alnwick-haldimand-twp-grafton,ON,alnwick-haldimand-twp-grafton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/alta-vista-ottawa,ON,alta-vista-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/alton-branch-library,ON,alton-branch-library,https://www.bpl.on.ca/about/locations-hours/at,branch-page,https://www.bpl.on.ca/about/locations-hours/at,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/amaranth-twp,ON,amaranth-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/amesbury-park-toronto,ON,amesbury-park-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ancaster-branch-library-hamilton,ON,ancaster-branch-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/angus-glen-community-centre-and-library-markham,ON,angus-glen-community-centre-and-library-markham,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/annette-street-toronto,ON,annette-street-toronto,https://tpl.ca/locations/AN/,branch-page,https://tpl.ca/locations/AN/,2026-12-25,verified,name and street address match
+ON/archipelago-twp-parry-sound,ON,archipelago-twp-parry-sound,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/archives-at-whitby-public-library,ON,archives-at-whitby-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/armour-heights-toronto,ON,armour-heights-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/armstrong-twp-earlton,ON,armstrong-twp-earlton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/arnprior,ON,arnprior,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/arthur-branch-library-wellington-north,ON,arthur-branch-library-wellington-north,https://www.rwlibrary.ca/about-the-library/locations-hours/elmira-branch/,system-site,https://www.rwlibrary.ca/about-the-library/locations-hours/elmira-branch/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/asphodel-norwood,ON,asphodel-norwood,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/assiginack-twp-manitoulin-island,ON,assiginack-twp-manitoulin-island,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/athens-twp,ON,athens-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/atikameksheng-anishnawbek-band-no-6-fn-whitefish-first-nation,ON,atikameksheng-anishnawbek-band-no-6-fn-whitefish-first-nation,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/atikokan,ON,atikokan,https://aplibrary.org/,branch-page,https://aplibrary.org/,2026-12-25,verified,name and street address match
+ON/atwood-branch-library-north-perth,ON,atwood-branch-library-north-perth,https://www.cplma.ca/catalogue-collections/library-of-things/book-club-in-a-bag/,system-site,https://www.cplma.ca/catalogue-collections/library-of-things/book-club-in-a-bag/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/augusta-twp-brockville,ON,augusta-twp-brockville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/aundeck-omni-kaning-fn-little-current,ON,aundeck-omni-kaning-fn-little-current,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/aurora,ON,aurora,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/aweres-lsb-aweres-twp,ON,aweres-lsb-aweres-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ayr-branch-library-north-dumfries,ON,ayr-branch-library-north-dumfries,https://www.rwlibrary.ca/about-the-library/locations-hours/ayr-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/ayr-branch/,2026-12-25,verified,name and street address match
+ON/baden-branch-library-wilmot,ON,baden-branch-library-wilmot,https://www.rwlibrary.ca/about-the-library/locations-hours/baden-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/baden-branch/,2026-12-25,verified,name and street address match
+ON/baldwin-twp-mckerrow,ON,baldwin-twp-mckerrow,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bancroft-town,ON,bancroft-town,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/barbara-frum-toronto,ON,barbara-frum-toronto,https://tpl.ca/locations/BF/,branch-page,https://tpl.ca/locations/BF/,2026-12-25,verified,name and street address match
+ON/barrie-public-library-downtown-branch,ON,barrie-public-library-downtown-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/barrie-public-library-painswick-branch,ON,barrie-public-library-painswick-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/barton-library-hamilton,ON,barton-library-hamilton,https://www.cplma.ca/catalogue-collections/library-of-things/book-club-in-a-bag/,system-site,https://www.cplma.ca/catalogue-collections/library-of-things/book-club-in-a-bag/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/bayview-toronto,ON,bayview-toronto,http://mycallander.ca/en/visiting-us/accommodations,system-site,http://mycallander.ca/en/visiting-us/accommodations,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/beaches-toronto,ON,beaches-toronto,https://brocklibraries.ca/,system-site,https://brocklibraries.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/beausoleil-first-nation-public-library-christian-island,ON,beausoleil-first-nation-public-library-christian-island,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/beaverbrook-ottawa,ON,beaverbrook-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/beckwith-twp-carleton-place,ON,beckwith-twp-carleton-place,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/belleville,ON,belleville,https://www.bellevillelibrary.ca/,system-site,https://www.bellevillelibrary.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/bendale-toronto,ON,bendale-toronto,https://tpl.ca/locations/CED/,system-site,https://tpl.ca/locations/CED/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/bibliotheque-et-centre-d-informatique-atwater-westport,ON,bibliotheque-et-centre-d-informatique-atwater-westport,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/big-grassy-fn-morson,ON,big-grassy-fn-morson,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/biigtigong-nishnaabeg-heron-bay,ON,biigtigong-nishnaabeg-heron-bay,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/billings-twp-kagawong,ON,billings-twp-kagawong,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/binbrook-library-hamilton,ON,binbrook-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bkejwanong-fn-wallaceburg,ON,bkejwanong-fn-wallaceburg,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/black-creek-toronto,ON,black-creek-toronto,https://tpl.ca/locations/BC/,branch-page,https://tpl.ca/locations/BC/,2026-12-25,verified,name and street address match
+ON/black-river-matheson-twp,ON,black-river-matheson-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/blackburn-hamlet-ottawa,ON,blackburn-hamlet-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/blind-river,ON,blind-river,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bloomingdale-branch-library-woolwich,ON,bloomingdale-branch-library-woolwich,https://www.rwlibrary.ca/about-the-library/locations-hours/bloomingdale-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/bloomingdale-branch/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/bloor-gladstone-toronto,ON,bloor-gladstone-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/blyth-public-library-north-huron,ON,blyth-public-library-north-huron,https://www.huroncountylibrary.ca/blyth-branch/,branch-page,https://www.huroncountylibrary.ca/blyth-branch/,2026-12-25,verified,"library named in page title, town shown"
+ON/bonfield,ON,bonfield,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bonnechere-union-eganville,ON,bonnechere-union-eganville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bracebridge,ON,bracebridge,https://www.huntsvillelibrary.ca/about-hpl/library-hours-and-drop-box/neighbouring-libraries/,system-site,https://www.huntsvillelibrary.ca/about-hpl/library-hours-and-drop-box/neighbouring-libraries/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/bradford-west-gwillimbury-town,ON,bradford-west-gwillimbury-town,https://bradford.library.on.ca/iguana/www.main.cls?surl=BWGDEV,branch-page,https://bradford.library.on.ca/iguana/www.main.cls?surl=BWGDEV,2026-12-25,verified,name and street address match
+ON/brampton,ON,brampton,https://www.bramptonlibrary.ca/,branch-page,https://www.bramptonlibrary.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/brant-county-paris,ON,brant-county-paris,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brantford,ON,brantford,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brentwood-toronto,ON,brentwood-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bridgeview-library-windsor,ON,bridgeview-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bridlewood,ON,bridlewood,https://tpl.ca/locations/BRW/,branch-page,https://tpl.ca/locations/BRW/,2026-12-25,verified,name and street address match
+ON/brighton-public-library-board,ON,brighton-public-library-board,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/britt-area,ON,britt-area,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brock-township-public-library-beaverton-branch,ON,brock-township-public-library-beaverton-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brock-township-public-library-cannington-branch,ON,brock-township-public-library-cannington-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brock-township-public-library-sunderland-branch,ON,brock-township-public-library-sunderland-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brockville,ON,brockville,https://brockvillelibrary.ca/,branch-page,https://brockvillelibrary.ca/,2026-12-25,verified,name and street address match
+ON/brookbanks-toronto,ON,brookbanks-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brownsville-public-library-south-west-oxford,ON,brownsville-public-library-south-west-oxford,https://www.ocl.net/your-ocl/locations-and-hours/brownsville/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/brownsville/,2026-12-25,verified,name and street address match
+ON/bruce-county-town-of-saugeen-shores,ON,bruce-county-town-of-saugeen-shores,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bruce-mines-plummer-additional-union,ON,bruce-mines-plummer-additional-union,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/brudenell-lyndoch-raglan-twp-palmer-rapids,ON,brudenell-lyndoch-raglan-twp-palmer-rapids,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/bullfrog-library-guelph,ON,bullfrog-library-guelph,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burford-branch-library-brant,ON,burford-branch-library-brant,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burgessville-public-library-norwich,ON,burgessville-public-library-norwich,https://www.ocl.net/your-ocl/locations-and-hours/burgessville/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/burgessville/,2026-12-25,verified,name and street address match
+ON/burk-s-falls-armour-ryerson-union-burks-falls,ON,burk-s-falls-armour-ryerson-union-burks-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burlington,ON,burlington,https://www.bpl.on.ca/,system-site,https://www.bpl.on.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/burlington-public-library-aldershot,ON,burlington-public-library-aldershot,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burlington-public-library-alton,ON,burlington-public-library-alton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burlington-public-library-appleby,ON,burlington-public-library-appleby,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burlington-public-library-brant-hills,ON,burlington-public-library-brant-hills,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burlington-public-library-central,ON,burlington-public-library-central,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burlington-public-library-kilbride,ON,burlington-public-library-kilbride,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burlington-public-library-tansley-wood,ON,burlington-public-library-tansley-wood,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/burnhamthorpe-library-mississauga,ON,burnhamthorpe-library-mississauga,https://tpl.ca/locations/EA/,system-site,https://tpl.ca/locations/EA/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/burrows-hall-toronto,ON,burrows-hall-toronto,https://tpl.ca/locations/BUR/,branch-page,https://tpl.ca/locations/BUR/,2026-12-25,verified,name and street address match
+ON/caledon-caledon-east,ON,caledon-caledon-east,https://www.kinglibrary.ca/getting-library-card,system-site,https://www.kinglibrary.ca/getting-library-card,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/caledon-east-branch-library,ON,caledon-east-branch-library,https://www.kinglibrary.ca/getting-library-card,system-site,https://www.kinglibrary.ca/getting-library-card,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/caledon-village-branch-library,ON,caledon-village-branch-library,https://www.kinglibrary.ca/getting-library-card,system-site,https://www.kinglibrary.ca/getting-library-card,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/callander,ON,callander,http://mycallander.ca,system-site,http://mycallander.ca,2026-12-25,verified,library organisation site shows the name and town
+ON/calvin-municipality-of-mattawa,ON,calvin-municipality-of-mattawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cambridge,ON,cambridge,https://www.wpl.ca/your-library/membership/,system-site,https://www.wpl.ca/your-library/membership/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/carleton-place,ON,carleton-place,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/carling-twp-parry-sound,ON,carling-twp-parry-sound,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/carlingwood-ottawa,ON,carlingwood-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/carlisle-branch-library-hamilton,ON,carlisle-branch-library-hamilton,https://hpl.ca/,system-site,https://hpl.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/carlisle-library-hamilton,ON,carlisle-library-hamilton,https://hpl.ca/,system-site,https://hpl.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/carlow-mayo-public-library-bancroft,ON,carlow-mayo-public-library-bancroft,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/carp-ottawa,ON,carp-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/casey-twp-belle-vallee,ON,casey-twp-belle-vallee,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/casselman,ON,casselman,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cavan-monaghan-public-library-board-township-of-millbrook,ON,cavan-monaghan-public-library-board-township-of-millbrook,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cedarbrae-toronto,ON,cedarbrae-toronto,https://tpl.ca/locations/CED/,branch-page,https://tpl.ca/locations/CED/,2026-12-25,verified,name and street address match
+ON/centennial-ottawa,ON,centennial-ottawa,https://ajaxlibrary.ca/locations-hours,system-site,https://ajaxlibrary.ca/locations-hours,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/centennial-toronto,ON,centennial-toronto,https://ajaxlibrary.ca/locations-hours,system-site,https://ajaxlibrary.ca/locations-hours,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/central-library-oakville,ON,central-library-oakville,https://ajaxlibrary.ca/library-things,system-site,https://ajaxlibrary.ca/library-things,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/central-manitoulin-twp-mindemoya,ON,central-manitoulin-twp-mindemoya,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/central-resource-library-windsor,ON,central-resource-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/centre-hastings-madoc,ON,centre-hastings-madoc,https://www.bellevillelibrary.ca/venue/belleville-public-library/page/2/,system-site,https://www.bellevillelibrary.ca/venue/belleville-public-library/page/2/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/chamberlain-twp-englehart,ON,chamberlain-twp-englehart,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/champlain-twp-vankleek-hill,ON,champlain-twp-vankleek-hill,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/chapleau-twp,ON,chapleau-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/chapple-twp-barwick,ON,chapple-twp-barwick,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/charlton-and-dack-municipality-of-englehart,ON,charlton-and-dack-municipality-of-englehart,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/chatham-kent,ON,chatham-kent,https://www.chatham-kent.ca/library/Pages/default.aspx,branch-page,https://www.chatham-kent.ca/library/Pages/default.aspx,2026-12-25,verified,"library named in page title, town shown"
+ON/chinguacousy-branch-brampton,ON,chinguacousy-branch-brampton,https://www.bramptonlibrary.ca/your-library/branches/chinguacousy-library-branch,branch-page,https://www.bramptonlibrary.ca/your-library/branches/chinguacousy-library-branch,2026-12-25,verified,"library named in page title, town shown"
+ON/chippewas-of-georgina-island-fn-sutton-west,ON,chippewas-of-georgina-island-fn-sutton-west,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/chippewas-of-kettle-stony-point-fn-kettle-point,ON,chippewas-of-kettle-stony-point-fn-kettle-point,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/chippewas-of-nawash-fn-wiarton,ON,chippewas-of-nawash-fn-wiarton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/chippewas-of-rama-fn,ON,chippewas-of-rama-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/chippewas-of-the-thames-fn-muncey,ON,chippewas-of-the-thames-fn-muncey,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/churchill-meadows-branch-library-and-active-living-centre-mississauga,ON,churchill-meadows-branch-library-and-active-living-centre-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clarence-rockland,ON,clarence-rockland,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clarington-municipality-of-bowmanville,ON,clarington-municipality-of-bowmanville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clarington-public-library-bowanville-branch-bowmanville,ON,clarington-public-library-bowanville-branch-bowmanville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clarington-public-library-courtice-branch,ON,clarington-public-library-courtice-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clarington-public-library-newcastle-village-branch,ON,clarington-public-library-newcastle-village-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clarington-public-library-orono-branch,ON,clarington-public-library-orono-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clarkson-library-mississauga,ON,clarkson-library-mississauga,https://www.gravenhurst.ca/visit-gravenhurst/things-to-see-do/walking-tours/heritage-walking-tour/,system-site,https://www.gravenhurst.ca/visit-gravenhurst/things-to-see-do/walking-tours/heritage-walking-tour/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/clearview-neighbourhood-branch-library-oakville,ON,clearview-neighbourhood-branch-library-oakville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clearview-twp-stayner,ON,clearview-twp-stayner,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clemens-mill-library-cambridge,ON,clemens-mill-library-cambridge,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cliffcrest-toronto,ON,cliffcrest-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/clifford-branch-library-minto,ON,clifford-branch-library-minto,https://www.wellington.ca,system-site,https://www.wellington.ca,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/clinton-library,ON,clinton-library,https://www.huroncountylibrary.ca/clinton-branch/,branch-page,https://www.huroncountylibrary.ca/clinton-branch/,2026-12-25,verified,name and street address match
+ON/cloyne-public-library-north-frontenac,ON,cloyne-public-library-north-frontenac,https://www.kfpl.ca/locations/all-locations,system-site,https://www.kfpl.ca/locations/all-locations,2026-12-25,verified,name and street address match
+ON/cobalt-twp,ON,cobalt-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cobourg,ON,cobourg,https://www.cobourg.ca/parks-recreation-community/library/our-library/donations-to-the-cobourg-library/,branch-page,https://www.cobourg.ca/parks-recreation-community/library/our-library/donations-to-the-cobourg-library/,2026-12-25,verified,name and street address match
+ON/cochrane-public-library-board,ON,cochrane-public-library-board,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/coldstream-library-middlesex-centre,ON,coldstream-library-middlesex-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/coleman-twp-coleman-township,ON,coleman-twp-coleman-township,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/college-shaw-toronto,ON,college-shaw-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/collingwood,ON,collingwood,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/concession-library-hamilton,ON,concession-library-hamilton,http://mycallander.ca/en/visiting-us/museum/our-history,system-site,http://mycallander.ca/en/visiting-us/museum/our-history,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/constance-bay-ottawa,ON,constance-bay-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cooksville-library-mississauga,ON,cooksville-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cornell-community-centre-and-library-markham,ON,cornell-community-centre-and-library-markham,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cornwall,ON,cornwall,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/country-hills-community-library-kitchener,ON,country-hills-community-library-kitchener,https://www.kpl.org/your-library/locations-and-hours,system-site,https://www.kpl.org/your-library/locations-and-hours,2026-12-25,verified,name and street address match
+ON/county-of-prince-edward-public-library-archives-wellington,ON,county-of-prince-edward-public-library-archives-wellington,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/courtney-park-library-mississauga,ON,courtney-park-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cramahe-twp-colborne,ON,cramahe-twp-colborne,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cumberland-ottawa,ON,cumberland-ottawa,https://tpl.ca/locations/AN/,system-site,https://tpl.ca/locations/AN/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/curve-lake-fn-curve-lakeon,ON,curve-lake-fn-curve-lakeon,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/cyril-clark-branch-brampton,ON,cyril-clark-branch-brampton,https://www.bramptonlibrary.ca/your-library/branches/cyril-clark-branch-library-branch,branch-page,https://www.bramptonlibrary.ca/your-library/branches/cyril-clark-branch-library-branch,2026-12-25,verified,name and street address match
+ON/danforth-coxwell-toronto,ON,danforth-coxwell-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/davenport-toronto,ON,davenport-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dawes-road-toronto,ON,dawes-road-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dawson-lsb-meldrum-bay,ON,dawson-lsb-meldrum-bay,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dawson-twp-rainy-river,ON,dawson-twp-rainy-river,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/deep-river,ON,deep-river,https://www.deepriverlibrary.ca/,branch-page,https://www.deepriverlibrary.ca/,2026-12-25,verified,name and street address match
+ON/deer-park-toronto,ON,deer-park-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/delaware-fn-thamesville,ON,delaware-fn-thamesville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/delaware-library-middlesex-centre,ON,delaware-library-middlesex-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/delhi-public-library,ON,delhi-public-library,https://www.ncpl.ca/about-ncpl/branch-hours-locations/delhi-branch/,branch-page,https://www.ncpl.ca/about-ncpl/branch-hours-locations/delhi-branch/,2026-12-25,verified,name and street address match
+ON/deseronto,ON,deseronto,https://www.deserontopubliclibrary.ca/,branch-page,https://www.deserontopubliclibrary.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/dokis-fn-dokis-first-nation,ON,dokis-fn-dokis-first-nation,https://dokis.ca/library/,system-site,https://dokis.ca/library/,2026-12-25,verified,name and street address match
+ON/don-mills-toronto,ON,don-mills-toronto,https://tpl.ca/locations/FP/,system-site,https://tpl.ca/locations/FP/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/dorchester-library-thames-centre,ON,dorchester-library-thames-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dorion-twp,ON,dorion-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/douglas-library-kingston,ON,douglas-library-kingston,https://www.mypubliclibrary.ca/membership-services/library-of-things/,system-site,https://www.mypubliclibrary.ca/membership-services/library-of-things/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/douro-dummer-twp,ON,douro-dummer-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/downsview-toronto,ON,downsview-toronto,https://tpl.ca/locations/DO/,branch-page,https://tpl.ca/locations/DO/,2026-12-25,verified,name and street address match
+ON/drayton-branch-library-mapleton,ON,drayton-branch-library-mapleton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dryden,ON,dryden,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dubreuilville-twp,ON,dubreuilville-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dufferin-st-clair-toronto,ON,dufferin-st-clair-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/dundas-library-hamilton,ON,dundas-library-hamilton,https://www.sdglibrary.ca:443/,system-site,https://www.sdglibrary.ca:443/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/east-ferris-astorville,ON,east-ferris-astorville,https://www.efpl.ca/,branch-page,https://www.efpl.ca/,2026-12-25,verified,name and street address match
+ON/east-garafraxa-twp-grand-valley,ON,east-garafraxa-twp-grand-valley,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/east-gwillimbury-holland-landing,ON,east-gwillimbury-holland-landing,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/east-hawkesbury-twp-st-eugene,ON,east-hawkesbury-twp-st-eugene,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/eatonville-toronto,ON,eatonville-toronto,https://tpl.ca/locations/EA/,branch-page,https://tpl.ca/locations/EA/,2026-12-25,verified,"library named in page title, town shown"
+ON/edwardsburgh-cardinal-twp-spencerville,ON,edwardsburgh-cardinal-twp-spencerville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/eglinton-square-toronto,ON,eglinton-square-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/elizabethtown-kitley-addison,ON,elizabethtown-kitley-addison,https://athenslibrary.ca/library-services/,system-site,https://athenslibrary.ca/library-services/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/elliot-lake,ON,elliot-lake,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/elmbrook-park-toronto,ON,elmbrook-park-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/elmira-branch-library-woolwich,ON,elmira-branch-library-woolwich,https://www.rwlibrary.ca/about-the-library/locations-hours/elmira-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/elmira-branch/,2026-12-25,verified,name and street address match
+ON/elmvale-acres-ottawa,ON,elmvale-acres-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/elora-branch-library-centre-wellington,ON,elora-branch-library-centre-wellington,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/embro-public-library-zorra,ON,embro-public-library-zorra,https://www.ocl.net/your-ocl/locations-and-hours/embro/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/embro/,2026-12-25,verified,name and street address match
+ON/emerald-plaza-ottawa,ON,emerald-plaza-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/emo-twp,ON,emo-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/englehart,ON,englehart,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/erin-branch-library,ON,erin-branch-library,https://cavanmonaghanlibraries.ca/contact-us/,system-site,https://cavanmonaghanlibraries.ca/contact-us/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/erin-meadows-library-mississauga,ON,erin-meadows-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/espanola,ON,espanola,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/essa-angus,ON,essa-angus,https://www.ramarapubliclibrary.org/services/library-membership/,system-site,https://www.ramarapubliclibrary.org/services/library-membership/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/essex-county,ON,essex-county,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/evanturel-twp-englehart,ON,evanturel-twp-englehart,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/evelyn-gregory-toronto,ON,evelyn-gregory-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/faraday-twp-bancroft,ON,faraday-twp-bancroft,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/fauquier-strickland-twp,ON,fauquier-strickland-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/fergus-branch-library-centre-wellington,ON,fergus-branch-library-centre-wellington,https://library.wellington.ca,system-site,https://library.wellington.ca,2026-12-25,verified,name and street address match
+ON/fitzroy-harbour-ottawa,ON,fitzroy-harbour-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/flemingdon-park-toronto,ON,flemingdon-park-toronto,https://tpl.ca/locations/FP/,branch-page,https://tpl.ca/locations/FP/,2026-12-25,verified,name and street address match
+ON/fontainbleau-library-windsor,ON,fontainbleau-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/forest-glade-optimist-library-windsor,ON,forest-glade-optimist-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/forest-heights-community-library-kitchener,ON,forest-heights-community-library-kitchener,https://www.kpl.org/your-library/locations-and-hours,system-site,https://www.kpl.org/your-library/locations-and-hours,2026-12-25,verified,name and street address match
+ON/forest-hill-toronto,ON,forest-hill-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/fort-erie,ON,fort-erie,https://www.grimsbylibrary.ca/about-us/libraries-in-niagara-cooperative/,system-site,https://www.grimsbylibrary.ca/about-us/libraries-in-niagara-cooperative/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/fort-erie-public-library-centennial-branch,ON,fort-erie-public-library-centennial-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/fort-erie-public-library-crystal-ridge-branch,ON,fort-erie-public-library-crystal-ridge-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/fort-erie-public-library-stevensville-branch,ON,fort-erie-public-library-stevensville-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/fort-frances,ON,fort-frances,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/fort-york-toronto,ON,fort-york-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/four-corners-branch-brampton,ON,four-corners-branch-brampton,https://www.bramptonlibrary.ca/your-library/branches/four-corners-library-branch,branch-page,https://www.bramptonlibrary.ca/your-library/branches/four-corners-library-branch,2026-12-25,verified,name and street address match
+ON/frank-mckechnie-library-mississauga,ON,frank-mckechnie-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/freelton-branch-library-hamilton,ON,freelton-branch-library-hamilton,https://hpl.ca/,system-site,https://hpl.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/freelton-library-hamilton,ON,freelton-library-hamilton,https://hpl.ca/,system-site,https://hpl.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/french-river-noelville,ON,french-river-noelville,http://mycallander.ca/en/visiting-us/museum/our-history,system-site,http://mycallander.ca/en/visiting-us/museum/our-history,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/front-of-yonge-twp-mallorytown,ON,front-of-yonge-twp-mallorytown,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/gananoque,ON,gananoque,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/garden-river-fn,ON,garden-river-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/georgian-bay-twp-honey-harbour,ON,georgian-bay-twp-honey-harbour,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/georgina-keswick,ON,georgina-keswick,https://www.georginalibrary.ca/borrowing/check-this-out/,branch-page,https://www.georginalibrary.ca/borrowing/check-this-out/,2026-12-25,verified,"library named in page title, town shown"
+ON/gerrard-ashdale-toronto,ON,gerrard-ashdale-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/gillies-twp-kakabeka-falls,ON,gillies-twp-kakabeka-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/glen-abbey-branch-library-oakville,ON,glen-abbey-branch-library-oakville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/glen-morris-branch-library-brant,ON,glen-morris-branch-library-brant,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/glencoe-library-southwest-middlesex,ON,glencoe-library-southwest-middlesex,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/goderich-library,ON,goderich-library,https://www.huroncountylibrary.ca/goderich-branch/,branch-page,https://www.huroncountylibrary.ca/goderich-branch/,2026-12-25,verified,name and street address match
+ON/gogama-lsb,ON,gogama-lsb,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/goldhawk-park-toronto,ON,goldhawk-park-toronto,https://tpl.ca/locations/GHP/,branch-page,https://tpl.ca/locations/GHP/,2026-12-25,verified,name and street address match
+ON/gore-bay-union,ON,gore-bay-union,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/gore-meadows-branch-brampton,ON,gore-meadows-branch-brampton,https://www.bramptonlibrary.ca/your-library/branches/gore-meadows-library-branch,branch-page,https://www.bramptonlibrary.ca/your-library/branches/gore-meadows-library-branch,2026-12-25,verified,name and street address match
+ON/gorrie-library-fordwich,ON,gorrie-library-fordwich,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/goulais-district-lsb-goulais-river,ON,goulais-district-lsb-goulais-river,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/grand-river-stanley-park-community-library-kitchener,ON,grand-river-stanley-park-community-library-kitchener,https://www.kpl.org/your-library/locations-and-hours,system-site,https://www.kpl.org/your-library/locations-and-hours,2026-12-25,verified,name and street address match
+ON/grand-valley-public-library,ON,grand-valley-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/gravenhurst-public-library,ON,gravenhurst-public-library,https://www.gravenhurst.ca/library/,branch-page,https://www.gravenhurst.ca/library/,2026-12-25,verified,name and street address match
+ON/greater-madawaska-twp-calabogie,ON,greater-madawaska-twp-calabogie,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/greater-sudbury,ON,greater-sudbury,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/greely-ottawa,ON,greely-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/greenboro-ottawa,ON,greenboro-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/greenstone-geraldton,ON,greenstone-geraldton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/greensville-library-hamilton,ON,greensville-library-hamilton,https://hpl.ca/,system-site,https://hpl.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/grey-highlands-flesherton,ON,grey-highlands-flesherton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/grimsby,ON,grimsby,https://www.grimsbylibrary.ca/,branch-page,https://www.grimsbylibrary.ca/,2026-12-25,verified,name and street address match
+ON/guelph-public-library,ON,guelph-public-library,https://beinspired.ca/get-library-card/,system-site,https://beinspired.ca/get-library-card/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/guildwood-toronto,ON,guildwood-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/haldimand-county-dunnville,ON,haldimand-county-dunnville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/haliburton-county,ON,haliburton-county,https://www.kawarthalakeslibrary.ca/borrow/library-card-and-membership/,system-site,https://www.kawarthalakeslibrary.ca/borrow/library-card-and-membership/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/hallebourg-lsb,ON,hallebourg-lsb,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/halton-hills-georgetown,ON,halton-hills-georgetown,https://www.northkawarthalibrary.com/using-the-library/fines-free/,system-site,https://www.northkawarthalibrary.com/using-the-library/fines-free/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/hamilton-central-library,ON,hamilton-central-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hamilton-twp-cobourg,ON,hamilton-twp-cobourg,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hanover,ON,hanover,https://hanoverlibrary.ca/,branch-page,https://hanoverlibrary.ca/,2026-12-25,verified,name and street address match
+ON/harley-twp-new-liskeard,ON,harley-twp-new-liskeard,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/harrington-public-library-zorra,ON,harrington-public-library-zorra,https://www.ocl.net/your-ocl/locations-and-hours/harrington/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/harrington/,2026-12-25,verified,name and street address match
+ON/harriston-branch-library-minto,ON,harriston-branch-library-minto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hastings-highlands-twp-maynooth,ON,hastings-highlands-twp-maynooth,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/havelock-belmont-methuen-twp,ON,havelock-belmont-methuen-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hawk-junction-lsb,ON,hawk-junction-lsb,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hawkesbury,ON,hawkesbury,https://www.bibliotheque.hawkesbury.on.ca/en/,branch-page,https://www.bibliotheque.hawkesbury.on.ca/en/,2026-12-25,verified,library organisation site shows the name and town
+ON/hazeldean-ottawa,ON,hazeldean-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/head-clara-maria-stonecliffe,ON,head-clara-maria-stonecliffe,https://hcmpubliclibrary.ca/,branch-page,https://hcmpubliclibrary.ca/,2026-12-25,verified,name and street address match
+ON/hearst-twp,ON,hearst-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hensall-library-branch,ON,hensall-library-branch,https://www.huroncountylibrary.ca/hensall-branch/,branch-page,https://www.huroncountylibrary.ca/hensall-branch/,2026-12-25,verified,name and street address match
+ON/henvey-inlet-fn-pickerel,ON,henvey-inlet-fn-pickerel,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hespeler-library-cambridge,ON,hespeler-library-cambridge,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/high-park-toronto,ON,high-park-toronto,https://tpl.ca/locations/AN/,system-site,https://tpl.ca/locations/AN/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/highland-creek-toronto,ON,highland-creek-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hillcrest-toronto,ON,hillcrest-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hillsburgh-branch-library-erin,ON,hillsburgh-branch-library-erin,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/hilton-union-hilton-beach,ON,hilton-union-hilton-beach,https://hiltonunion.library.on.ca/,branch-page,https://hiltonunion.library.on.ca/,2026-12-25,verified,name and street address match
+ON/hornepayne-twp,ON,hornepayne-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/humber-bay-toronto,ON,humber-bay-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/humber-summit-toronto,ON,humber-summit-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/humberwood-toronto,ON,humberwood-toronto,https://tpl.ca/locations/HW/,branch-page,https://tpl.ca/locations/HW/,2026-12-25,verified,name and street address match
+ON/huntsville,ON,huntsville,https://www.huntsvillelibrary.ca/,branch-page,https://www.huntsvillelibrary.ca/,2026-12-25,verified,name and street address match
+ON/hurkett-lsb,ON,hurkett-lsb,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/huron-county-clinton,ON,huron-county-clinton,https://www.huroncounty.ca/homes-for-the-aged/long-term-care/,branch-page,https://www.huroncounty.ca/homes-for-the-aged/long-term-care/,2026-12-25,verified,"library named in page title, town shown"
+ON/huron-shores-iron-bridge,ON,huron-shores-iron-bridge,https://www.lclibrary.ca/borrow/library-of-things/,system-site,https://www.lclibrary.ca/borrow/library-of-things/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/ignace,ON,ignace,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ilderton-library-middlesex-centre,ON,ilderton-library-middlesex-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ingersoll-public-library,ON,ingersoll-public-library,https://www.ocl.net/your-ocl/locations-and-hours/ingersoll/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/ingersoll/,2026-12-25,verified,name and street address match
+ON/inglewood-branch-library,ON,inglewood-branch-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/innerkip-public-library-east-zorra-tavistock,ON,innerkip-public-library-east-zorra-tavistock,https://www.ocl.net/your-ocl/locations-and-hours/innerkip/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/innerkip/,2026-12-25,verified,name and street address match
+ON/innisfil,ON,innisfil,https://russellbiblio.com/your-community-russell-township/seed-library/,system-site,https://russellbiblio.com/your-community-russell-township/seed-library/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/iroquois-falls,ON,iroquois-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/iroquois-ridge-branch-library-oakville,ON,iroquois-ridge-branch-library-oakville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/iskatewizaagegan-no-39-fn-shoal-lake,ON,iskatewizaagegan-no-39-fn-shoal-lake,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/james-twp-elk-lake,ON,james-twp-elk-lake,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/jane-dundas-toronto,ON,jane-dundas-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/jane-sheppard-toronto,ON,jane-sheppard-toronto,https://tpl.ca/locations/JS/,branch-page,https://tpl.ca/locations/JS/,2026-12-25,verified,name and street address match
+ON/jocelyn-twp-hilton-beach,ON,jocelyn-twp-hilton-beach,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/jogues-lsb,ON,jogues-lsb,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/john-m-harper-branch-library-waterloo,ON,john-m-harper-branch-library-waterloo,https://www.wpl.ca/your-library/locations-hours/john-m-harper-branch/,branch-page,https://www.wpl.ca/your-library/locations-hours/john-m-harper-branch/,2026-12-25,verified,name and street address match
+ON/john-muir-library-windsor,ON,john-muir-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/johnson-twp-desbarats,ON,johnson-twp-desbarats,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/joly-twp-sundridge,ON,joly-twp-sundridge,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/jones-toronto,ON,jones-toronto,https://www.mypubliclibrary.ca/about-my-library/staff-contacts/,system-site,https://www.mypubliclibrary.ca/about-my-library/staff-contacts/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/k-p-l-forest-heights-community-library-kitchener,ON,k-p-l-forest-heights-community-library-kitchener,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/k-p-l-grand-river-stanley-park-library-kitchener,ON,k-p-l-grand-river-stanley-park-library-kitchener,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/k-p-l-pioneer-park-community-library-kitchener,ON,k-p-l-pioneer-park-community-library-kitchener,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kapuskasing,ON,kapuskasing,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kearney-area,ON,kearney-area,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kenilworth-library-hamilton,ON,kenilworth-library-hamilton,https://hpl.ca/kenilworth-branch-heritage-status/,system-site,https://hpl.ca/kenilworth-branch-heritage-status/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/kennedy-eglinton-toronto,ON,kennedy-eglinton-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kenora-city,ON,kenora-city,https://www.kenora.ca/,branch-page,https://www.kenora.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/killaloe-hagarty-richards-twp,ON,killaloe-hagarty-richards-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/killarney,ON,killarney,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/king-twp-king-city,ON,king-twp-king-city,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kingston-frontenac-county,ON,kingston-frontenac-county,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kingston-frontenac-library-calvin-park-branch,ON,kingston-frontenac-library-calvin-park-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kingston-frontenac-library-isabel-turner-branch,ON,kingston-frontenac-library-isabel-turner-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kingston-frontenac-library-pittsburgh-branch,ON,kingston-frontenac-library-pittsburgh-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kingston-frontenac-public-library-lot,ON,kingston-frontenac-public-library-lot,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kirkland-lake,ON,kirkland-lake,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kirkton-woodham-community-ctr,ON,kirkton-woodham-community-ctr,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/kitchener,ON,kitchener,https://www.kpl.org/,branch-page,https://www.kpl.org/,2026-12-25,verified,library organisation site shows the name and town
+ON/kitchener-main-library,ON,kitchener-main-library,https://www.kpl.org/,branch-page,https://www.kpl.org/,2026-12-25,verified,library organisation site shows the name and town
+ON/komoka-library-middlesex-centre,ON,komoka-library-middlesex-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/la-nation-st-isidore,ON,la-nation-st-isidore,https://www.northkawarthalibrary.com/,system-site,https://www.northkawarthalibrary.com/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/la-vallee-twp-devlin,ON,la-vallee-twp-devlin,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lac-seul-fn-hudson,ON,lac-seul-fn-hudson,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lac-ste-therese-lsb-hearst,ON,lac-ste-therese-lsb-hearst,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/laird-twp-echo-bay,ON,laird-twp-echo-bay,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lake-of-bays-twp-dwight,ON,lake-of-bays-twp-dwight,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lake-of-the-woods-twp-rainy-river,ON,lake-of-the-woods-twp-rainy-river,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lakeview-library-mississauga,ON,lakeview-library-mississauga,https://www.brightonlibrary.ca/,system-site,https://www.brightonlibrary.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/lanark-highlands,ON,lanark-highlands,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lappe-local-services-board-gorham,ON,lappe-local-services-board-gorham,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/larder-lake-public-library,ON,larder-lake-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/laurentian-hills-deep-river,ON,laurentian-hills-deep-river,https://library.laurentianhills.ca/,system-site,https://library.laurentianhills.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/laurentian-valley-twp-pembroke,ON,laurentian-valley-twp-pembroke,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/laurier-lsb-south-river,ON,laurier-lsb-south-river,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/leaside-toronto,ON,leaside-toronto,https://tpl.ca/locations/TH/,system-site,https://tpl.ca/locations/TH/,2026-12-25,verified,name and street address match
+ON/leeds-and-the-thousand-islands-twp-lansdowne,ON,leeds-and-the-thousand-islands-twp-lansdowne,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lennox-and-addington-county-napanee,ON,lennox-and-addington-county-napanee,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/library-monument-kingston,ON,library-monument-kingston,https://www.kenora.ca/visit-and-play/beaches-trails-and-parks/parks/,system-site,https://www.kenora.ca/visit-and-play/beaches-trails-and-parks/parks/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/lillian-h-smith-toronto,ON,lillian-h-smith-toronto,https://tpl.ca/locations/LS/,branch-page,https://tpl.ca/locations/LS/,2026-12-25,verified,name and street address match
+ON/limerick-twp-gilmour,ON,limerick-twp-gilmour,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lincoln-public-library-fleming-branch,ON,lincoln-public-library-fleming-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lincoln-public-library-moses-f-rittenhouse-branch,ON,lincoln-public-library-moses-f-rittenhouse-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/linwood-branch-library-wellesley,ON,linwood-branch-library-wellesley,https://www.rwlibrary.ca/about-the-library/locations-hours/linwood-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/linwood-branch/,2026-12-25,verified,name and street address match
+ON/listowel-branch-library-north-perth,ON,listowel-branch-library-north-perth,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/local-services-board-of-rainbow-country-espanola,ON,local-services-board-of-rainbow-country-espanola,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/locke-library-hamilton,ON,locke-library-hamilton,https://www.ncpl.ca/borrow-catalogue-collection/digital-library/read-more/,system-site,https://www.ncpl.ca/borrow-catalogue-collection/digital-library/read-more/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/locke-toronto,ON,locke-toronto,https://www.ncpl.ca/borrow-catalogue-collection/digital-library/read-more/,system-site,https://www.ncpl.ca/borrow-catalogue-collection/digital-library/read-more/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/london,ON,london,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/long-branch-toronto,ON,long-branch-toronto,https://ajaxlibrary.ca/libraryboard,system-site,https://ajaxlibrary.ca/libraryboard,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/loring-port-loring-and-district-local-services-board,ON,loring-port-loring-and-district-local-services-board,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lorne-park-library-mississauga,ON,lorne-park-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lucan-library-lucan-biddulph,ON,lucan-library-lucan-biddulph,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/lynden-branch-library-hamilton,ON,lynden-branch-library-hamilton,https://hpl.ca/,system-site,https://hpl.ca/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/m-chigeeng-fn-mchigeeng-first-nation,ON,m-chigeeng-fn-mchigeeng-first-nation,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/macbain-community-centre-niagara-falls,ON,macbain-community-centre-niagara-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/macdonald-meredith-aberdeen-add-l-twp-echo-bay,ON,macdonald-meredith-aberdeen-add-l-twp-echo-bay,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/madawaska-valley-twp-barrys-bay,ON,madawaska-valley-twp-barrys-bay,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/madoc-twp,ON,madoc-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/magnetawan-fn-britt,ON,magnetawan-fn-britt,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/magnetawan-twp,ON,magnetawan-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/main-ottawa,ON,main-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/main-street-toronto,ON,main-street-toronto,https://tpl.ca/,branch-page,https://tpl.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/malton-library-mississauga,ON,malton-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/malvern-toronto,ON,malvern-toronto,https://tpl.ca/locations/MAL/,branch-page,https://tpl.ca/locations/MAL/,2026-12-25,verified,name and street address match
+ON/manitouwadge,ON,manitouwadge,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/manotick-ottawa,ON,manotick-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/marathon,ON,marathon,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/marden-branch-library-guelph-eramosa,ON,marden-branch-library-guelph-eramosa,https://library.wellington.ca,system-site,https://library.wellington.ca,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/maria-a-shchuka-toronto,ON,maria-a-shchuka-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/markham,ON,markham,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/markham-village-library-york,ON,markham-village-library-york,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/markstay-warren,ON,markstay-warren,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/marmora-and-lake-twp,ON,marmora-and-lake-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/maryvale-torono,ON,maryvale-torono,https://tpl.ca/locations/MRV/,branch-page,https://tpl.ca/locations/MRV/,2026-12-25,verified,name and street address match
+ON/massey-library-kingston,ON,massey-library-kingston,https://tpl.ca/locations/MI/,system-site,https://tpl.ca/locations/MI/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/mattagami-fn-gogama,ON,mattagami-fn-gogama,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mattawa,ON,mattawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mattawan-twp,ON,mattawan-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mattice-val-cote-twp,ON,mattice-val-cote-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mccormick-branch-library-waterloo,ON,mccormick-branch-library-waterloo,https://www.wpl.ca/your-library/locations-hours/mccormick-branch/,branch-page,https://www.wpl.ca/your-library/locations-hours/mccormick-branch/,2026-12-25,verified,name and street address match
+ON/mcdougall-municipality-of-parry-sound,ON,mcdougall-municipality-of-parry-sound,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mcgarry-twp-virginiatown,ON,mcgarry-twp-virginiatown,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mcgregor-park-toronto,ON,mcgregor-park-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mckellar-twp,ON,mckellar-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mcmurrich-monteith-the-corporation-of-the-township-of-sprucedale,ON,mcmurrich-monteith-the-corporation-of-the-township-of-sprucedale,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mcnab-braeside-twp-arnprior,ON,mcnab-braeside-twp-arnprior,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/meadowvale-library-mississauga,ON,meadowvale-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/meaford,ON,meaford,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/melancthon-twp,ON,melancthon-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/melbourne-library-southwest-middlesex,ON,melbourne-library-southwest-middlesex,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/merrickville-wolford,ON,merrickville-wolford,https://merrickvillelibrary.ca/,system-site,https://merrickvillelibrary.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/metcalfe-village-ottawa,ON,metcalfe-village-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/michipicoten-fn-wawa,ON,michipicoten-fn-wawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/middlesex-county-library-strathroy,ON,middlesex-county-library-strathroy,https://www.lclibrary.ca/borrow/library-by-mail/,system-site,https://www.lclibrary.ca/borrow/library-by-mail/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/midland,ON,midland,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mill-street-library-orangeville,ON,mill-street-library-orangeville,https://www.sdglibrary.ca/locations/10/,system-site,https://www.sdglibrary.ca/locations/10/,2026-12-25,verified,name and street address match
+ON/millgrove-branch-library-hamilton,ON,millgrove-branch-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/milliken-mills-community-centre-and-library-markham,ON,milliken-mills-community-centre-and-library-markham,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/milton,ON,milton,https://beinspired.ca/our-branches/,branch-page,https://beinspired.ca/our-branches/,2026-12-25,verified,name and street address match
+ON/mississauga-central-library,ON,mississauga-central-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mississauga-fn-blind-river,ON,mississauga-fn-blind-river,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mississauga-valley-library,ON,mississauga-valley-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mississaugas-of-scugog-island-fn-port-perry,ON,mississaugas-of-scugog-island-fn-port-perry,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mississippi-mills-almonte,ON,mississippi-mills-almonte,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mohawks-of-akwesasne-fn-cornwall,ON,mohawks-of-akwesasne-fn-cornwall,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mohawks-of-the-bay-of-quinte-fn-tyendinaga-mohawk-territory,ON,mohawks-of-the-bay-of-quinte-fn-tyendinaga-mohawk-territory,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/monkton-branch-library-north-perth,ON,monkton-branch-library-north-perth,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mono-orangeville,ON,mono-orangeville,https://www.northkawarthalibrary.com/using-the-library/provincial-park-passes/,system-site,https://www.northkawarthalibrary.com/using-the-library/provincial-park-passes/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/montague-twp-smiths-falls,ON,montague-twp-smiths-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/moonbeam-twp,ON,moonbeam-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/morley-twp-stratton,ON,morley-twp-stratton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/morningside-toronto,ON,morningside-toronto,https://tpl.ca/locations/MS/,branch-page,https://tpl.ca/locations/MS/,2026-12-25,verified,name and street address match
+ON/mount-brydges-library-strathroy-caradoc,ON,mount-brydges-library-strathroy-caradoc,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mount-dennis-toronto,ON,mount-dennis-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mount-elgin-public-library-south-west-oxford,ON,mount-elgin-public-library-south-west-oxford,https://www.ocl.net/your-ocl/locations-and-hours/mount-elgin/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/mount-elgin/,2026-12-25,verified,name and street address match
+ON/mount-forest-branch-library-wellington-north,ON,mount-forest-branch-library-wellington-north,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mount-hope-library-hamilton,ON,mount-hope-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/mount-pleasant-library-brampton,ON,mount-pleasant-library-brampton,https://www.bramptonlibrary.ca/your-library/branches/mount-pleasant-village-library-branch,branch-page,https://www.bramptonlibrary.ca/your-library/branches/mount-pleasant-village-library-branch,2026-12-25,verified,name and street address match
+ON/mount-pleasant-toronto,ON,mount-pleasant-toronto,https://www.bramptonlibrary.ca/your-library/branches/mount-pleasant-village-library-branch,branch-page,https://www.bramptonlibrary.ca/your-library/branches/mount-pleasant-village-library-branch,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/mulmur-twp,ON,mulmur-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/munster-ottawa,ON,munster-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/muskoka-lakes-twp-port-carling,ON,muskoka-lakes-twp-port-carling,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/nairn-hyman-twp-nairn-centre,ON,nairn-hyman-twp-nairn-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/naotkamegwanning-fn,ON,naotkamegwanning-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/neebing-municipality-of,ON,neebing-municipality-of,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/new-credit-fn-hagersville,ON,new-credit-fn-hagersville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/new-dundee-branch-library-wilmot,ON,new-dundee-branch-library-wilmot,https://www.rwlibrary.ca/about-the-library/locations-hours/new-dundee-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/new-dundee-branch/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/new-hamburg-branch-library-wilmot,ON,new-hamburg-branch-library-wilmot,https://www.rwlibrary.ca/about-the-library/locations-hours/new-hamburg-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/new-hamburg-branch/,2026-12-25,verified,name and street address match
+ON/new-tecumseth-alliston,ON,new-tecumseth-alliston,https://www.kinglibrary.ca/getting-library-card,system-site,https://www.kinglibrary.ca/getting-library-card,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/new-toronto,ON,new-toronto,https://tpl.ca/locations/AN/,system-site,https://tpl.ca/locations/AN/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/newbury-library,ON,newbury-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/newmarket,ON,newmarket,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/newmarket-public-library,ON,newmarket-public-library,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/niagara-falls,ON,niagara-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/niagara-falls-library,ON,niagara-falls-library,http://mycallander.ca/en/visiting-us/museum/our-history,system-site,http://mycallander.ca/en/visiting-us/museum/our-history,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/niagara-falls-public-library-chippawa-branch,ON,niagara-falls-public-library-chippawa-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/niagara-on-the-lake-public-library,ON,niagara-on-the-lake-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/nikola-budimir-memorial-resource-library-windsor,ON,nikola-budimir-memorial-resource-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/nipigon-twp,ON,nipigon-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/nipissing-fn-garden-village,ON,nipissing-fn-garden-village,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/norfolk-county-simcoe,ON,norfolk-county-simcoe,https://www.ncpl.ca/services/library-services/,branch-page,https://www.ncpl.ca/services/library-services/,2026-12-25,verified,"library named in page title, town shown"
+ON/north-bay,ON,north-bay,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/north-gloucester-ottawa,ON,north-gloucester-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/north-gower-ottawa,ON,north-gower-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/north-grenville-twp-kemptville,ON,north-grenville-twp-kemptville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/north-kawartha-twp-apsley,ON,north-kawartha-twp-apsley,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/north-perth-monkton,ON,north-perth-monkton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/north-shore-twp-algoma-mills,ON,north-shore-twp-algoma-mills,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/north-york-central-library-toronto,ON,north-york-central-library-toronto,https://tpl.ca/locations/CL/,branch-page,https://tpl.ca/locations/CL/,2026-12-25,verified,name and street address match
+ON/northeastern-manitoulin-and-the-islands-little-current-on,ON,northeastern-manitoulin-and-the-islands-little-current-on,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/northern-district-toronto,ON,northern-district-toronto,https://aplibrary.org/get-a-library-card/,system-site,https://aplibrary.org/get-a-library-card/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/northern-elms-toronto,ON,northern-elms-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/norwich-public-library,ON,norwich-public-library,https://www.ocl.net/your-ocl/locations-and-hours/norwich/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/norwich/,2026-12-25,verified,name and street address match
+ON/novel-branch-gale-centre-niagara,ON,novel-branch-gale-centre-niagara,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/o-connor-twp-kakabeka-falls,ON,o-connor-twp-kakabeka-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oakwood-village-library-and-arts-centre-toronto,ON,oakwood-village-library-and-arts-centre-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ojibways-of-onigaming-fn-nestor-falls,ON,ojibways-of-onigaming-fn-nestor-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/old-unionville-library-community-centre,ON,old-unionville-library-community-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oliver-paipoonge-murillo,ON,oliver-paipoonge-murillo,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ompah-community-library-north-frontenac,ON,ompah-community-library-north-frontenac,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/opasatika,ON,opasatika,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/orillia,ON,orillia,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/orleans-ottawa,ON,orleans-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oro-medonte-twp,ON,oro-medonte-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/osgoode-ottawa,ON,osgoode-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oshawa,ON,oshawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oshawa-public-library-delpark-homes-centre-branch,ON,oshawa-public-library-delpark-homes-centre-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oshawa-public-library-jess-hann-branch,ON,oshawa-public-library-jess-hann-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oshawa-public-library-mclaughlin-library,ON,oshawa-public-library-mclaughlin-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oshawa-public-library-northview-branch,ON,oshawa-public-library-northview-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/otonabee-south-monaghan-twp-keene,ON,otonabee-south-monaghan-twp-keene,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/otterville-public-library-norwich,ON,otterville-public-library-norwich,https://www.ocl.net/your-ocl/locations-and-hours/otterville/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/otterville/,2026-12-25,verified,name and street address match
+ON/owen-sound-north-grey-union,ON,owen-sound-north-grey-union,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/oxford-county-woodstock,ON,oxford-county-woodstock,https://www.ocl.net/your-ocl/borrowing/,branch-page,https://www.ocl.net/your-ocl/borrowing/,2026-12-25,verified,"library named in page title, town shown"
+ON/palmerston-branch-library-minto,ON,palmerston-branch-library-minto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/palmerston-toronto,ON,palmerston-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/pape-danforth-toronto,ON,pape-danforth-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/papineau-cameron-twp-mattawa,ON,papineau-cameron-twp-mattawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/paris-branch-library-brant,ON,paris-branch-library-brant,https://www.northkawarthalibrary.com/using-the-library/learning-resources/,system-site,https://www.northkawarthalibrary.com/using-the-library/learning-resources/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/parkdale-toronto,ON,parkdale-toronto,https://tpl.ca/locations/PK/,branch-page,https://tpl.ca/locations/PK/,2026-12-25,verified,name and street address match
+ON/parkhill-library-north-middlesex,ON,parkhill-library-north-middlesex,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/parliament-street-toronto,ON,parliament-street-toronto,https://tpl.ca/locations/PL/,branch-page,https://tpl.ca/locations/PL/,2026-12-25,verified,name and street address match
+ON/pelham-public-library-fonthill-branch,ON,pelham-public-library-fonthill-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/pelham-public-library-maple-acre-branch,ON,pelham-public-library-maple-acre-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/penetanguishene,ON,penetanguishene,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/perry-twp-emsdale,ON,perry-twp-emsdale,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/perth-and-district-union,ON,perth-and-district-union,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/perth-dupont-toronto,ON,perth-dupont-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/perth-east-milverton,ON,perth-east-milverton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/perth-east-public-library,ON,perth-east-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/perth-south-twp-st-pauls,ON,perth-south-twp-st-pauls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/peterborough,ON,peterborough,https://www.kawarthalakeslibrary.ca/borrow/library-card-and-membership/,system-site,https://www.kawarthalakeslibrary.ca/borrow/library-card-and-membership/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/petticoat-creek-library-community-centre-pickering,ON,petticoat-creek-library-community-centre-pickering,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/phelps-redbridge,ON,phelps-redbridge,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/pickering,ON,pickering,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/pickering-public-library-central-library,ON,pickering-public-library-central-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/pickering-public-library-claremont-branch,ON,pickering-public-library-claremont-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/pioneer-park-community-library-kitchener,ON,pioneer-park-community-library-kitchener,https://www.kpl.org/your-library/locations-and-hours,system-site,https://www.kpl.org/your-library/locations-and-hours,2026-12-25,verified,name and street address match
+ON/plattsville-public-library-blandford-blenheim,ON,plattsville-public-library-blandford-blenheim,https://www.ocl.net/your-ocl/locations-and-hours/plattsville/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/plattsville/,2026-12-25,verified,name and street address match
+ON/pleasant-view-toronto,ON,pleasant-view-toronto,https://tpl.ca/locations/PV/,branch-page,https://tpl.ca/locations/PV/,2026-12-25,verified,name and street address match
+ON/plevna-public-library-north-frontenac,ON,plevna-public-library-north-frontenac,https://www.kfpl.ca/locations/all-locations,system-site,https://www.kfpl.ca/locations/all-locations,2026-12-25,verified,name and street address match
+ON/port-colborne,ON,port-colborne,https://www.portcolbornelibrary.org/,branch-page,https://www.portcolbornelibrary.org/,2026-12-25,verified,library organisation site shows the name and town
+ON/port-colborne-public-library,ON,port-colborne-public-library,https://www.portcolbornelibrary.org/,branch-page,https://www.portcolbornelibrary.org/,2026-12-25,verified,name and street address match
+ON/port-credit-library-mississauga,ON,port-credit-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/port-dover-public-library,ON,port-dover-public-library,https://www.ncpl.ca/about-ncpl/branch-hours-locations/port-dover-branch/,branch-page,https://www.ncpl.ca/about-ncpl/branch-hours-locations/port-dover-branch/,2026-12-25,verified,name and street address match
+ON/port-hope,ON,port-hope,https://porthopepubliclibrary.ca/,branch-page,https://porthopepubliclibrary.ca/,2026-12-25,verified,name and street address match
+ON/port-rowan-public-library,ON,port-rowan-public-library,https://www.ncpl.ca/about-ncpl/branch-hours-locations/port-rowan-branch/,branch-page,https://www.ncpl.ca/about-ncpl/branch-hours-locations/port-rowan-branch/,2026-12-25,verified,name and street address match
+ON/port-union-toronto,ON,port-union-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/powassan-district-union-public-library,ON,powassan-district-union-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/prescott,ON,prescott,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/preston-library-cambridge,ON,preston-library-cambridge,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/prince-edward-county-picton,ON,prince-edward-county-picton,https://www.northkawarthalibrary.com/using-the-library/fines-free/,system-site,https://www.northkawarthalibrary.com/using-the-library/fines-free/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/prince-twp-public-library-prince-township,ON,prince-twp-public-library-prince-township,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/princeton-public-library-blandford-blenheim,ON,princeton-public-library-blandford-blenheim,https://www.ocl.net/your-ocl/locations-and-hours/princeton/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/princeton/,2026-12-25,verified,name and street address match
+ON/puslinch-branch-library,ON,puslinch-branch-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/queen-s-square-library-cambridge,ON,queen-s-square-library-cambridge,https://www.kawarthalakeslibrary.ca/about-us/branch-locations-and-hours/lindsay/,system-site,https://www.kawarthalakeslibrary.ca/about-us/branch-locations-and-hours/lindsay/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/queen-saulter-toronto,ON,queen-saulter-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/queens-square-library-cambridge,ON,queens-square-library-cambridge,https://www.kawarthalakeslibrary.ca/about-us/branch-locations-and-hours/lindsay/,system-site,https://www.kawarthalakeslibrary.ca/about-us/branch-locations-and-hours/lindsay/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/quinte-west-trenton,ON,quinte-west-trenton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rainy-river,ON,rainy-river,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rainy-river-fn-emo,ON,rainy-river-fn-emo,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rainy-river-public-library,ON,rainy-river-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/ramara-twp,ON,ramara-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/red-hill-library-hamilton,ON,red-hill-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/red-lake-balmertown,ON,red-lake-balmertown,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/red-rock-twp,ON,red-rock-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/renfrew,ON,renfrew,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/restoule-lsb,ON,restoule-lsb,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rexdale-toronto,ON,rexdale-toronto,https://tpl.ca/using-the-library/new-to-canada/toronto/,system-site,https://tpl.ca/using-the-library/new-to-canada/toronto/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/richmond-hill,ON,richmond-hill,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/richmond-ottawa,ON,richmond-ottawa,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,system-site,https://www.georginalibrary.ca/borrowing/get-started/how-to-get-a-library-card/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/richview-toronto,ON,richview-toronto,https://tpl.ca/locations/RI/,branch-page,https://tpl.ca/locations/RI/,2026-12-25,verified,name and street address match
+ON/rideau-heights-library-kingston,ON,rideau-heights-library-kingston,https://www.kfpl.ca/locations/all-locations,system-site,https://www.kfpl.ca/locations/all-locations,2026-12-25,verified,name and street address match
+ON/rideau-lakes-public-library-elgin,ON,rideau-lakes-public-library-elgin,https://www.northkawarthalibrary.com/using-the-library/fines-free/,system-site,https://www.northkawarthalibrary.com/using-the-library/fines-free/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/rideau-ottawa,ON,rideau-ottawa,https://www.northkawarthalibrary.com/using-the-library/fines-free/,system-site,https://www.northkawarthalibrary.com/using-the-library/fines-free/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/riverdale-toronto,ON,riverdale-toronto,https://tpl.ca/about-the-library/library-history/carnegie-central-reference/,system-site,https://tpl.ca/about-the-library/library-history/carnegie-central-reference/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/riverside-resource-library-windsor,ON,riverside-resource-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/robinson-lsb-silver-water,ON,robinson-lsb-silver-water,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rockcliffe-park-ottawa,ON,rockcliffe-park-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rockwood-branch-library-guelph-eramosa,ON,rockwood-branch-library-guelph-eramosa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rosemount-temporary-location-ottawa,ON,rosemount-temporary-location-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/rossport-lsb,ON,rossport-lsb,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/runnymede-toronto,ON,runnymede-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/russell,ON,russell,https://russellbiblio.com/,branch-page,https://russellbiblio.com/,2026-12-25,verified,name and street address match
+ON/ruth-e-dickinson-ottawa,ON,ruth-e-dickinson-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/s-walter-stewart-toronto,ON,s-walter-stewart-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/sables-spanish-rivers-twp-massey,ON,sables-spanish-rivers-twp-massey,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/sachigo-lake-fn,ON,sachigo-lake-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/sagamok-anishnawbek-fn-massey,ON,sagamok-anishnawbek-fn-massey,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/saltfleet-library-hamilton,ON,saltfleet-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/sanderson-toronto,ON,sanderson-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/saugeen-fn-southampton,ON,saugeen-fn-southampton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/sault-ste-marie-public-library-archives-sault-ste-marie,ON,sault-ste-marie-public-library-archives-sault-ste-marie,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/scarborough-civic-centre-toronto,ON,scarborough-civic-centre-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/schreiber-twp,ON,schreiber-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/scotland-oakland-branch-library-brant,ON,scotland-oakland-branch-library-brant,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/scottsdale-library-guelph,ON,scottsdale-library-guelph,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/scugog-memorial-public-library-port-perry,ON,scugog-memorial-public-library-port-perry,https://www.kawarthalakeslibrary.ca/borrow/library-card-and-membership/,system-site,https://www.kawarthalakeslibrary.ca/borrow/library-card-and-membership/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/seaforth-library-huron-east,ON,seaforth-library-huron-east,https://www.huroncountylibrary.ca/seaforth-branch/,branch-page,https://www.huroncountylibrary.ca/seaforth-branch/,2026-12-25,verified,name and street address match
+ON/seguin-twp,ON,seguin-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/seine-river-fn,ON,seine-river-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/selwyn-bridgenorth,ON,selwyn-bridgenorth,https://www.mypubliclibrary.ca/about-my-library/staff-contacts/,branch-page,https://www.mypubliclibrary.ca/about-my-library/staff-contacts/,2026-12-25,verified,name and street address match
+ON/seminole-community-library-windsor,ON,seminole-community-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/serpent-river-fn-cutler,ON,serpent-river-fn-cutler,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/severn-township-library-coldwater,ON,severn-township-library-coldwater,https://www.ramarapubliclibrary.org/services/library-membership/,system-site,https://www.ramarapubliclibrary.org/services/library-membership/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/shawanaga-fn-nobel,ON,shawanaga-fn-nobel,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/shelburne-public-library,ON,shelburne-public-library,https://shelburnelibrary.ca/,branch-page,https://shelburnelibrary.ca/,2026-12-25,verified,name and street address match
+ON/sheridan-library-mississauga,ON,sheridan-library-mississauga,https://aplibrary.org/,system-site,https://aplibrary.org/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/sherwood-library-hamilton,ON,sherwood-library-hamilton,https://beinspired.ca/sherwood-branch/,branch-page,https://beinspired.ca/sherwood-branch/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/sheshegwaning-fn,ON,sheshegwaning-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/simcoe-county-co-operative-midhurst,ON,simcoe-county-co-operative-midhurst,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/simcoe-public-library,ON,simcoe-public-library,https://www.ncpl.ca/about-ncpl/branch-hours-locations/simcoe-branch/,branch-page,https://www.ncpl.ca/about-ncpl/branch-hours-locations/simcoe-branch/,2026-12-25,verified,name and street address match
+ON/sioux-lookout,ON,sioux-lookout,https://slpl.on.ca/,branch-page,https://slpl.on.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/sioux-narrows-nestor-falls-twp,ON,sioux-narrows-nestor-falls-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/six-nations-fn-ohsweken,ON,six-nations-fn-ohsweken,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/smiths-falls,ON,smiths-falls,https://www.smithsfallslibrary.ca/,branch-page,https://www.smithsfallslibrary.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/smooth-rock-falls,ON,smooth-rock-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/south-algonquin-twp-whitney,ON,south-algonquin-twp-whitney,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/south-common-library-mississauga,ON,south-common-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/south-fletcher-s-branch-brampton,ON,south-fletcher-s-branch-brampton,https://www.bramptonlibrary.ca/your-library/branches/south-fletcher-s,branch-page,https://www.bramptonlibrary.ca/your-library/branches/south-fletcher-s,2026-12-25,verified,name and street address match
+ON/south-huron-government-ofiice,ON,south-huron-government-ofiice,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/south-river-machar-union,ON,south-river-machar-union,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/southeast-community-centre-and-library-york,ON,southeast-community-centre-and-library-york,https://tpl.ca/locations/FP/,system-site,https://tpl.ca/locations/FP/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/southgate-twp-dundalk,ON,southgate-twp-dundalk,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/spadina-road-toronto,ON,spadina-road-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/spanish-twp,ON,spanish-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/springdale-branch-library-brampton,ON,springdale-branch-library-brampton,https://www.bramptonlibrary.ca/your-library/branches/springdale-library-branch,branch-page,https://www.bramptonlibrary.ca/your-library/branches/springdale-library-branch,2026-12-25,verified,name and street address match
+ON/springwater-twp-midhurst,ON,springwater-twp-midhurst,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-catharines-public-library-central-library,ON,st-catharines-public-library-central-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-catharines-public-library-dr-huq-family-library-branch,ON,st-catharines-public-library-dr-huq-family-library-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-catharines-public-library-merritt-branch,ON,st-catharines-public-library-merritt-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-catharines-public-library-port-dalhousie-branch,ON,st-catharines-public-library-port-dalhousie-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-catharines-st-catharines,ON,st-catharines-st-catharines,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-charles-st-charles,ON,st-charles-st-charles,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-clair-silverthorn-toronto,ON,st-clair-silverthorn-toronto,https://tpl.ca/locations/SI/,branch-page,https://tpl.ca/locations/SI/,2026-12-25,verified,name and street address match
+ON/st-clements-branch-library-wellesley,ON,st-clements-branch-library-wellesley,https://www.rwlibrary.ca/about-the-library/locations-hours/st-clements-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/st-clements-branch/,2026-12-25,verified,name and street address match
+ON/st-george-branch-library-brant,ON,st-george-branch-library-brant,https://www.ncpl.ca/about-ncpl/branch-hours-locations/port-dover-branch/,system-site,https://www.ncpl.ca/about-ncpl/branch-hours-locations/port-dover-branch/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/st-jacobs-branch-library-woolwich,ON,st-jacobs-branch-library-woolwich,https://www.rwlibrary.ca/about-the-library/locations-hours/st-jacobs-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/st-jacobs-branch/,2026-12-25,verified,name and street address match
+ON/st-james-town-toronto,ON,st-james-town-toronto,https://www.gravenhurst.ca/visit-gravenhurst/things-to-see-do/walking-tours/heritage-walking-tour/,system-site,https://www.gravenhurst.ca/visit-gravenhurst/things-to-see-do/walking-tours/heritage-walking-tour/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/st-joseph-twp-richards-landing,ON,st-joseph-twp-richards-landing,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-laurent-ottawa,ON,st-laurent-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-lawrence-toronto,ON,st-lawrence-toronto,http://mycallander.ca/en/visiting-us/museum/our-history,system-site,http://mycallander.ca/en/visiting-us/museum/our-history,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/st-mary-s-public-library-st-marys,ON,st-mary-s-public-library-st-marys,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/st-thomas-st-thomas,ON,st-thomas-st-thomas,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/stamford-library-niagara,ON,stamford-library-niagara,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/stauffer-library-kingston,ON,stauffer-library-kingston,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/steeles-toronto,ON,steeles-toronto,https://tpl.ca/locations/BF/,system-site,https://tpl.ca/locations/BF/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/stirling-rawdon,ON,stirling-rawdon,http://stirlinglibrary.com/,branch-page,http://stirlinglibrary.com/,2026-12-25,verified,name and street address match
+ON/stittsville-ottawa,ON,stittsville-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/stoney-creek-library-hamilton,ON,stoney-creek-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/stormont-dundas-glengarry-county-cornwall,ON,stormont-dundas-glengarry-county-cornwall,https://www.sdglibrary.ca/locations/19/,branch-page,https://www.sdglibrary.ca/locations/19/,2026-12-25,verified,"library named in page title, town shown"
+ON/stratford-public-library,ON,stratford-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/strathroy-library-strathroy-caradoc,ON,strathroy-library-strathroy-caradoc,https://www.lclibrary.ca/borrow/library-of-things/,system-site,https://www.lclibrary.ca/borrow/library-of-things/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/streetsville-library-mississauga,ON,streetsville-library-mississauga,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/sundridge-strong-union,ON,sundridge-strong-union,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/sunnyside-ottawa,ON,sunnyside-ottawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/swansea-memorial-toronto,ON,swansea-memorial-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/tarbutt-tarbutt-additional-twp-desbarats,ON,tarbutt-tarbutt-additional-twp-desbarats,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/tavistock-public-library-east-zorra-tavistock,ON,tavistock-public-library-east-zorra-tavistock,https://www.ocl.net/your-ocl/locations-and-hours/tavistock/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/tavistock/,2026-12-25,verified,name and street address match
+ON/tay-twp-victoria-harbour,ON,tay-twp-victoria-harbour,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/taylor-memorial-toronto,ON,taylor-memorial-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/tehkummah-twp,ON,tehkummah-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/temagami,ON,temagami,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/temagami-fn-bear-island,ON,temagami-fn-bear-island,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/temiskaming-shores-haileybury,ON,temiskaming-shores-haileybury,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/temiskaming-shores-public-library-new-liskeard,ON,temiskaming-shores-public-library-new-liskeard,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/terrace-bay-twp,ON,terrace-bay-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/terryberry-library-hamilton,ON,terryberry-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/thamesford-public-library-zorra,ON,thamesford-public-library-zorra,https://www.ocl.net/your-ocl/locations-and-hours/thamesford/,branch-page,https://www.ocl.net/your-ocl/locations-and-hours/thamesford/,2026-12-25,verified,name and street address match
+ON/the-blue-mountains-thornbury,ON,the-blue-mountains-thornbury,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/thessalon,ON,thessalon,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/thessalon-fn,ON,thessalon-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/thorncliffe-toronto,ON,thorncliffe-toronto,https://tpl.ca/locations/TH/,system-site,https://tpl.ca/locations/TH/,2026-12-25,verified,name and street address match
+ON/thorndale-library-thames-centre,ON,thorndale-library-thames-centre,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/thornhill-community-centre-and-library-markham,ON,thornhill-community-centre-and-library-markham,https://www.vaughanpl.info/libraries,system-site,https://www.vaughanpl.info/libraries,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/thornhill-village-library-markham,ON,thornhill-village-library-markham,https://www.vaughanpl.info/libraries,system-site,https://www.vaughanpl.info/libraries,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/thornloe-village-of-earlton,ON,thornloe-village-of-earlton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/thorold,ON,thorold,https://www.thoroldpubliclibrary.ca/,branch-page,https://www.thoroldpubliclibrary.ca/,2026-12-25,verified,library organisation site shows the name and town
+ON/thorold-public-library-main-branch,ON,thorold-public-library-main-branch,https://www.thoroldpubliclibrary.ca/,branch-page,https://www.thoroldpubliclibrary.ca/,2026-12-25,verified,name and street address match
+ON/thunder-bay,ON,thunder-bay,https://www.tbpl.ca:443/,branch-page,https://www.tbpl.ca:443/,2026-12-25,verified,name and street address match
+ON/timmins,ON,timmins,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/tiny-twp-perkinsfield,ON,tiny-twp-perkinsfield,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/todmorden-room-toronto,ON,todmorden-room-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/toronto-reference-library,ON,toronto-reference-library,https://tpl.ca/locations/trl/,branch-page,https://tpl.ca/locations/trl/,2026-12-25,verified,name and street address match
+ON/trent-hills-campbellford,ON,trent-hills-campbellford,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/trent-lakes-buckhorn,ON,trent-lakes-buckhorn,https://www.trentlakeslibrary.ca/,branch-page,https://www.trentlakeslibrary.ca/,2026-12-25,verified,name and street address match
+ON/tudor-cashel-twp-gilmour,ON,tudor-cashel-twp-gilmour,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/turnberry-library-huron-east,ON,turnberry-library-huron-east,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/turner-park-library-hamilton,ON,turner-park-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/tweed,ON,tweed,https://www.tweedlibrary.ca/,system-site,https://www.tweedlibrary.ca/,2026-12-25,verified,name and street address match
+ON/tyendinaga-twp-shannonville,ON,tyendinaga-twp-shannonville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/unionville-library-york,ON,unionville-library-york,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/uxbridge-public-library,ON,uxbridge-public-library,https://uxlib.com/,branch-page,https://uxlib.com/,2026-12-25,verified,name and street address match
+ON/uxbridge-public-library-zephyr-branch,ON,uxbridge-public-library-zephyr-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/val-rita-harty-twp,ON,val-rita-harty-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/valley-park-library-hamilton,ON,valley-park-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/valleywood-community-centre-margaret-dunn-library-caledon,ON,valleywood-community-centre-margaret-dunn-library-caledon,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/vaughan,ON,vaughan,https://www.vaughanpl.info/libraries,branch-page,https://www.vaughanpl.info/libraries,2026-12-25,verified,name and street address match
+ON/vernon-ottawa,ON,vernon-ottawa,http://mycallander.ca/en/visiting-us/museum/our-history,system-site,http://mycallander.ca/en/visiting-us/museum/our-history,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/victoria-village-toronto,ON,victoria-village-toronto,https://tpl.ca/locations/VV/,branch-page,https://tpl.ca/locations/VV/,2026-12-25,verified,name and street address match
+ON/w-f-bill-chisholm-library-windsor,ON,w-f-bill-chisholm-library-windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wabauskang-fn-ear-falls,ON,wabauskang-fn-ear-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wahta-mohawk-fn-bala,ON,wahta-mohawk-fn-bala,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wainfleet-public-library,ON,wainfleet-public-library,https://www.grimsbylibrary.ca/about-us/libraries-in-niagara-cooperative/,system-site,https://www.grimsbylibrary.ca/about-us/libraries-in-niagara-cooperative/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/wardsville-library-southwest-middlesex,ON,wardsville-library-southwest-middlesex,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wasaga-beach,ON,wasaga-beach,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wasauksing-fn-parry-sound,ON,wasauksing-fn-parry-sound,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/waterdown-branch-library-hamilton,ON,waterdown-branch-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/waterdown-library-hamilton,ON,waterdown-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/waterford-public-library,ON,waterford-public-library,https://www.ncpl.ca/about-ncpl/branch-hours-locations/waterford-branch/,branch-page,https://www.ncpl.ca/about-ncpl/branch-hours-locations/waterford-branch/,2026-12-25,verified,name and street address match
+ON/waterloo-main-library,ON,waterloo-main-library,https://www.wpl.ca/your-library/donate/,branch-page,https://www.wpl.ca/your-library/donate/,2026-12-25,verified,name and street address match
+ON/waterloo-region-baden,ON,waterloo-region-baden,https://www.rwlibrary.ca/,system-site,https://www.rwlibrary.ca/,2026-12-25,verified,name and street address match
+ON/wawa,ON,wawa,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/welland-public-library-diamond-trail-branch,ON,welland-public-library-diamond-trail-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/welland-public-library-main-branch,ON,welland-public-library-main-branch,https://www.grimsbylibrary.ca/about-us/libraries-in-niagara-cooperative/,system-site,https://www.grimsbylibrary.ca/about-us/libraries-in-niagara-cooperative/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/welland-public-library-seaway-mall-branch,ON,welland-public-library-seaway-mall-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wellesley-branch-library,ON,wellesley-branch-library,https://www.rwlibrary.ca/about-the-library/locations-hours/wellesley-branch/,branch-page,https://www.rwlibrary.ca/about-the-library/locations-hours/wellesley-branch/,2026-12-25,verified,name and street address match
+ON/wellington-county-fergus,ON,wellington-county-fergus,https://library.wellington.ca,system-site,https://library.wellington.ca,2026-12-25,verified,name and street address match
+ON/west-grey-twp-durham,ON,west-grey-twp-durham,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/west-lincoln-public-library-caistorville-branch,ON,west-lincoln-public-library-caistorville-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/west-lincoln-public-library-smithvillle-branch,ON,west-lincoln-public-library-smithvillle-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/west-lincoln-public-library-wellandport-branch,ON,west-lincoln-public-library-wellandport-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/west-lincoln-twp-smithville,ON,west-lincoln-twp-smithville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/west-nipissing-sturgeon-falls,ON,west-nipissing-sturgeon-falls,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/west-perth-mitchell,ON,west-perth-mitchell,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/west-perth-public-library,ON,west-perth-public-library,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/westdale-library-hamilton,ON,westdale-library-hamilton,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/westminster-square-branch-library-guelph,ON,westminster-square-branch-library-guelph,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/weston-toronto,ON,weston-toronto,https://tpl.ca/locations/SI/,system-site,https://tpl.ca/locations/SI/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/whitby-public-library-brooklin-branch,ON,whitby-public-library-brooklin-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/whitby-public-library-rossland-branch,ON,whitby-public-library-rossland-branch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/whitchurch-stouffville,ON,whitchurch-stouffville,https://wsplibrary.ca/,branch-page,https://wsplibrary.ca/,2026-12-25,verified,name and street address match
+ON/white-oaks-branch-library-oakville,ON,white-oaks-branch-library-oakville,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/white-river-twp,ON,white-river-twp,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/whitefish-river-fn-birch-island,ON,whitefish-river-fn-birch-island,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/whitestone-hagerman-memorial-dunchurch,ON,whitestone-hagerman-memorial-dunchurch,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/whitewater-region-beachburg,ON,whitewater-region-beachburg,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wikwemikong-fn,ON,wikwemikong-fn,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/windsor,ON,windsor,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wollaston-coe-hill,ON,wollaston-coe-hill,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/woodlands-library-mississauga,ON,woodlands-library-mississauga,https://www.kpl.org/your-library/locations-and-hours/southwest-library,system-site,https://www.kpl.org/your-library/locations-and-hours/southwest-library,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/woodside-branch-library-oakville,ON,woodside-branch-library-oakville,https://tpl.ca/locations/WS/,system-site,https://tpl.ca/locations/WS/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/woodside-square-toronto,ON,woodside-square-toronto,https://tpl.ca/locations/WS/,branch-page,https://tpl.ca/locations/WS/,2026-12-25,verified,name and street address match
+ON/woodstock-public-library,ON,woodstock-public-library,https://www.ocl.net/your-ocl/locations-and-hours/headquarters/,system-site,https://www.ocl.net/your-ocl/locations-and-hours/headquarters/,2026-12-25,unverified,"town library mentioned, not confirmed"
+ON/woodview-park-toronto,ON,woodview-park-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/wychwood-branch-library-theatre-tpl-toronto,ON,wychwood-branch-library-theatre-tpl-toronto,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
+ON/york-woods-toronto,ON,york-woods-toronto,https://tpl.ca/locations/YW/,branch-page,https://tpl.ca/locations/YW/,2026-12-25,verified,name and street address match
+ON/yorkville-toronto,ON,yorkville-toronto,https://tpl.ca/about-the-library/library-history/carnegie-central-reference/,system-site,https://tpl.ca/about-the-library/library-history/carnegie-central-reference/,2026-12-25,unverified,"name seen, town and address not confirmed"
+ON/zurich-libary-bluewater,ON,zurich-libary-bluewater,,,,2026-12-25,not_found,not found on ajaxlibrary.ca
 QC/biblio-la-source-saint-hubert-de-riviere-du-loup,QC,biblio-la-source-saint-hubert-de-riviere-du-loup,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
 QC/bibliotheque-alma-durand-saint-michel-du-squatec,QC,bibliotheque-alma-durand-saint-michel-du-squatec,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
 QC/bibliotheque-d-aguanish,QC,bibliotheque-d-aguanish,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
@@ -307,7 +1096,7 @@ QC/bibliotheque-de-saint-athanase,QC,bibliotheque-de-saint-athanase,,,,2026-12-2
 QC/bibliotheque-de-saint-augustin,QC,bibliotheque-de-saint-augustin,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
 QC/bibliotheque-de-saint-barnabe,QC,bibliotheque-de-saint-barnabe,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
 QC/bibliotheque-de-saint-bonaventure-desjardins,QC,bibliotheque-de-saint-bonaventure-desjardins,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
-QC/bibliotheque-de-saint-bonaventure-saint-pie-de-guire,QC,bibliotheque-de-saint-bonaventure-saint-pie-de-guire,https://reseaubibliocqlm.qc.ca/publications/laureat-2022-construction-et-agrandissement-de-bibliotheques-publiques-moins-de-5-000-habitants-bibliotheque-municipale-desjardins-de-la-municipalite-de-saint-bonaventure/,branch-page,https://reseaubibliocqlm.qc.ca/publications/laureat-2022-construction-et-agrandissement-de-bibliotheques-publiques-moins-de-5-000-habitants-bibliotheque-municipale-desjardins-de-la-municipalite-de-saint-bonaventure/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-saint-bonaventure-saint-pie-de-guire,QC,bibliotheque-de-saint-bonaventure-saint-pie-de-guire,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,unverified,"name seen, town and address not confirmed"
 QC/bibliotheque-de-saint-celestin-claude-bouchard,QC,bibliotheque-de-saint-celestin-claude-bouchard,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
 QC/bibliotheque-de-saint-charles-garnier,QC,bibliotheque-de-saint-charles-garnier,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
 QC/bibliotheque-de-saint-clement,QC,bibliotheque-de-saint-clement,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
@@ -327,8 +1116,8 @@ QC/bibliotheque-de-saint-eloi,QC,bibliotheque-de-saint-eloi,,,,2026-12-25,not_fo
 QC/bibliotheque-de-saint-elzear-saint-elzear-de-temiscouata,QC,bibliotheque-de-saint-elzear-saint-elzear-de-temiscouata,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
 QC/bibliotheque-de-saint-emile-de-suffolk,QC,bibliotheque-de-saint-emile-de-suffolk,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
 QC/bibliotheque-de-saint-epiphane,QC,bibliotheque-de-saint-epiphane,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
-QC/bibliotheque-de-saint-esprit-alice-parizeau,QC,bibliotheque-de-saint-esprit-alice-parizeau,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,branch-page,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,2026-12-25,verified,"library named in page title, town shown"
-QC/bibliotheque-de-saint-esprit-alice-parizeau-saint-roch-ouest,QC,bibliotheque-de-saint-esprit-alice-parizeau-saint-roch-ouest,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,branch-page,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-saint-esprit-alice-parizeau,QC,bibliotheque-de-saint-esprit-alice-parizeau,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-esprit-alice-parizeau-saint-roch-ouest,QC,bibliotheque-de-saint-esprit-alice-parizeau-saint-roch-ouest,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,unverified,"name seen, town and address not confirmed"
 QC/bibliotheque-de-saint-etienne-des-gres-saint-etienne-des-gres,QC,bibliotheque-de-saint-etienne-des-gres-saint-etienne-des-gres,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
 QC/bibliotheque-de-saint-eugene,QC,bibliotheque-de-saint-eugene,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
 QC/bibliotheque-de-saint-eugene-de-ladriere,QC,bibliotheque-de-saint-eugene-de-ladriere,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
@@ -554,7 +1343,7 @@ SK/fosston-book-deposit,SK,fosston-book-deposit,,,,2026-12-25,not_found,not foun
 SK/fox-valley-branch-library,SK,fox-valley-branch-library,https://chinooklibrary.ca/branch/28,branch-page,https://chinooklibrary.ca/branch/28,2026-12-25,verified,name and street address match
 SK/frontier-branch-library,SK,frontier-branch-library,https://chinooklibrary.ca/branch/27,branch-page,https://chinooklibrary.ca/branch/27,2026-12-25,verified,name and street address match
 SK/gainsborough-branch-library,SK,gainsborough-branch-library,https://southeastlibrary.ca/branch/330,branch-page,https://southeastlibrary.ca/branch/330,2026-12-25,verified,"library named in page title, town shown"
-SK/george-bothwell-branch-regina,SK,george-bothwell-branch-regina,https://www.reginalibrary.ca/explore/creation-cube,branch-page,https://www.reginalibrary.ca/explore/creation-cube,2026-12-25,verified,"library named in page title, town shown"
+SK/george-bothwell-branch-regina,SK,george-bothwell-branch-regina,https://www.reginalibrary.ca/locations/george-bothwell,branch-page,https://www.reginalibrary.ca/locations/george-bothwell,2026-12-25,verified,"library named in page title, town shown"
 SK/gladmar-community-delivery-site,SK,gladmar-community-delivery-site,,,,2026-12-25,not_found,not found on chinooklibrary.ca
 SK/glaslyn-branch-library,SK,glaslyn-branch-library,https://lakelandlibrary.ca/branch/168,branch-page,https://lakelandlibrary.ca/branch/168,2026-12-25,verified,"library named in page title, town shown"
 SK/glen-elm-branch-regina,SK,glen-elm-branch-regina,https://www.reginalibrary.ca/locations/glen-elm,branch-page,https://www.reginalibrary.ca/locations/glen-elm,2026-12-25,verified,name and street address match
@@ -698,7 +1487,7 @@ SK/prelate-branch-library,SK,prelate-branch-library,,,,2026-12-25,not_found,not 
 SK/prince-of-wales-branch-regina,SK,prince-of-wales-branch-regina,,,,2026-12-25,not_found,not found on www.reginalibrary.ca
 SK/prud-homme-public-library-prudhomme,SK,prud-homme-public-library-prudhomme,,,,2026-12-25,not_found,not found on chinooklibrary.ca
 SK/punnichy-branch-library,SK,punnichy-branch-library,https://parklandlibrary.ca/branch/140,branch-page,https://parklandlibrary.ca/branch/140,2026-12-25,verified,name and street address match
-SK/qu-appelle-branch-library-quappelle,SK,qu-appelle-branch-library-quappelle,https://southeastlibrary.ca/branch/329,branch-page,https://southeastlibrary.ca/branch/329,2026-12-25,unverified,"name seen, town and address not confirmed"
+SK/qu-appelle-branch-library-quappelle,SK,qu-appelle-branch-library-quappelle,https://southeastlibrary.ca/branch/352,branch-page,https://southeastlibrary.ca/branch/352,2026-12-25,unverified,"name seen, town and address not confirmed"
 SK/quill-lake-branch-library,SK,quill-lake-branch-library,https://parklandlibrary.ca/branch/141,branch-page,https://parklandlibrary.ca/branch/141,2026-12-25,verified,name and street address match
 SK/rabbit-lake-branch-library,SK,rabbit-lake-branch-library,https://lakelandlibrary.ca/branch/190,branch-page,https://lakelandlibrary.ca/branch/190,2026-12-25,verified,"library named in page title, town shown"
 SK/radisson-branch-library,SK,radisson-branch-library,https://lakelandlibrary.ca/branch/191,branch-page,https://lakelandlibrary.ca/branch/191,2026-12-25,verified,name and street address match
@@ -719,7 +1508,7 @@ SK/rush-lake-corner-library,SK,rush-lake-corner-library,,,,2026-12-25,not_found,
 SK/rusty-macdonald-branch-library-saskatoon,SK,rusty-macdonald-branch-library-saskatoon,https://saskatoonlibrary.ca/about/locations/,system-site,https://saskatoonlibrary.ca/about/locations/,2026-12-25,verified,name and street address match
 SK/saltcoats-branch-library,SK,saltcoats-branch-library,https://parklandlibrary.ca/branch/144,branch-page,https://parklandlibrary.ca/branch/144,2026-12-25,verified,"library named in page title, town shown"
 SK/saskatchewan-hospital-branch-library-north-battleford,SK,saskatchewan-hospital-branch-library-north-battleford,https://lakelandlibrary.ca/branch/192,branch-page,https://lakelandlibrary.ca/branch/192,2026-12-25,verified,"library named in page title, town shown"
-SK/saskatoon-public-library-frances-morrison-library,SK,saskatoon-public-library-frances-morrison-library,https://saskatoonlibrary.ca/,branch-page,https://saskatoonlibrary.ca/,2026-12-25,verified,"library named in page title, town shown"
+SK/saskatoon-public-library-frances-morrison-library,SK,saskatoon-public-library-frances-morrison-library,https://saskatoonlibrary.ca/,system-site,https://saskatoonlibrary.ca/,2026-12-25,verified,library listed for this town
 SK/sceptre-branch-library,SK,sceptre-branch-library,https://chinooklibrary.ca/branch/47,branch-page,https://chinooklibrary.ca/branch/47,2026-12-25,verified,name and street address match
 SK/sedley-branch-library,SK,sedley-branch-library,https://southeastlibrary.ca/branch/359,branch-page,https://southeastlibrary.ca/branch/359,2026-12-25,verified,"library named in page title, town shown"
 SK/semans-branch-library,SK,semans-branch-library,https://parklandlibrary.ca/branch/146,branch-page,https://parklandlibrary.ca/branch/146,2026-12-25,verified,name and street address match
@@ -739,7 +1528,7 @@ SK/spy-hill-branch-library,SK,spy-hill-branch-library,https://parklandlibrary.ca
 SK/st-benedict-public-library-st-benedict,SK,st-benedict-public-library-st-benedict,https://wapitilibrary.ca/branch/266,branch-page,https://wapitilibrary.ca/branch/266,2026-12-25,verified,"library named in page title, town shown"
 SK/st-brieux-public-library-st-brieux,SK,st-brieux-public-library-st-brieux,https://wapitilibrary.ca/branch/268,branch-page,https://wapitilibrary.ca/branch/268,2026-12-25,verified,"library named in page title, town shown"
 SK/st-gregor-book-deposit-st-gregor,SK,st-gregor-book-deposit-st-gregor,,,,2026-12-25,not_found,not found on chinooklibrary.ca
-SK/st-louis-public-library-st-louis,SK,st-louis-public-library-st-louis,https://pahkisimon.ca/school_lib/St._Louis,branch-page,https://pahkisimon.ca/school_lib/St._Louis,2026-12-25,verified,"library named in page title, town shown"
+SK/st-louis-public-library-st-louis,SK,st-louis-public-library-st-louis,https://pahkisimon.ca/branches,system-site,https://pahkisimon.ca/branches,2026-12-25,verified,library listed for this town
 SK/st-walburg-branch-library-st-walburg,SK,st-walburg-branch-library-st-walburg,https://lakelandlibrary.ca/branch/194,branch-page,https://lakelandlibrary.ca/branch/194,2026-12-25,verified,"library named in page title, town shown"
 SK/star-city-public-library,SK,star-city-public-library,https://wapitilibrary.ca/branch/302,branch-page,https://wapitilibrary.ca/branch/302,2026-12-25,verified,name and street address match
 SK/stewart-valley-branch-library,SK,stewart-valley-branch-library,https://chinooklibrary.ca/branch/48,branch-page,https://chinooklibrary.ca/branch/48,2026-12-25,verified,"library named in page title, town shown"
@@ -793,6 +1582,6 @@ SK/wolseley-branch-library,SK,wolseley-branch-library,https://southeastlibrary.c
 SK/wood-mountain-branch-library,SK,wood-mountain-branch-library,https://palliserlibrary.ca/branch/236,branch-page,https://palliserlibrary.ca/branch/236,2026-12-25,verified,name and street address match
 SK/wynyard-branch-library,SK,wynyard-branch-library,https://parklandlibrary.ca/branch/158,branch-page,https://parklandlibrary.ca/branch/158,2026-12-25,verified,"library named in page title, town shown"
 SK/yellow-grass-branch-library,SK,yellow-grass-branch-library,https://southeastlibrary.ca/branch/369,branch-page,https://southeastlibrary.ca/branch/369,2026-12-25,verified,name and street address match
-SK/yorkton-public-library,SK,yorkton-public-library,https://parklandlibrary.ca/branch/159,branch-page,https://parklandlibrary.ca/branch/159,2026-12-25,verified,"library named in page title, town shown"
-SK/young-branch-library,SK,young-branch-library,https://princealbertlibrary.ca/collections/young-adult,branch-page,https://princealbertlibrary.ca/collections/young-adult,2026-12-25,verified,"library named in page title, town shown"
+SK/yorkton-public-library,SK,yorkton-public-library,https://parklandlibrary.ca,system-site,https://parklandlibrary.ca,2026-12-25,verified,library listed for this town
+SK/young-branch-library,SK,young-branch-library,https://princealbertlibrary.ca/,system-site,https://princealbertlibrary.ca/,2026-12-25,verified,library listed for this town
 SK/zenon-park-paperback-deposit,SK,zenon-park-paperback-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
