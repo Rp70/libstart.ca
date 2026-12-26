@@ -10,6 +10,7 @@ import {
 } from '@/components/ui/dropdown-menu'
 import { LanguageProvider } from '@/contexts/LanguageContext'
 import { useTranslation } from '@/hooks/use-translation'
+import { sponsors } from '@/lib/sponsors'
 import { LanguageSelector } from '@/components/library/LanguageSelector'
 import LibStartLogo from '@/components/ui/LibStartLogo'
 import { Home } from '@/components/library/Home'
@@ -490,6 +491,32 @@ function AppContent() {
           <p className="text-xs sm:text-sm mt-3 sm:mt-4 font-medium bg-muted-foreground/10 p-3 sm:p-4 rounded-lg">
             {t('app.footerNote')}
           </p>
+          <section aria-labelledby="sponsors-heading" className="mt-4 sm:mt-6">
+            <h2 id="sponsors-heading" className="text-xs sm:text-sm font-semibold mb-2">
+              {t('app.footerSponsors')}
+            </h2>
+            <ul className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
+              {sponsors.map((sponsor) => (
+                <li key={sponsor.url}>
+                  <a
+                    href={sponsor.url}
+                    target="_blank"
+                    rel="noopener sponsored"
+                    className="inline-flex min-h-11 items-center rounded-lg bg-white px-3 py-1 transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                  >
+                    <img
+                      src={sponsor.logo}
+                      alt={sponsor.name}
+                      width={sponsor.width}
+                      height={sponsor.height}
+                      loading="lazy"
+                      className="h-10 w-auto"
+                    />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
           <div className="mt-4 sm:mt-6">
             <a 
               href="https://github.com/Rp70/libstart.ca" 

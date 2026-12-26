@@ -8,6 +8,7 @@ export const en: TranslationKeys = {
     footerDisclaimer: 'This is an unofficial guide. For official information, visit your local library.',
     footerNote: 'Most public libraries offer free cards to local residents. Come in and explore.',
     footerGitHub: 'Contribute on GitHub',
+    footerSponsors: 'Sponsors',
   },
   navigation: {
     home: 'Home',

@@ -9,6 +9,7 @@ export interface TranslationKeys {
     footerDisclaimer: string
     footerNote: string
     footerGitHub: string
+    footerSponsors?: string
   }
   navigation: {
     home: string
