@@ -24,8 +24,10 @@ let selected: IndexRow[] = [];
 let current: Marker[] = [];
 
 const size = () => [frame.clientWidth, frame.clientHeight] as const;
+const number = new Intl.NumberFormat(`${lang}-CA`);
+// The number drawn on a circle and the one in its accessible name must be written the same way.
 const text = (key: string, values: Record<string, string | number>) =>
-  msg[key]!.replace(/\{(\w+)\}/g, (_, k: string) => { const v = values[k]!; return typeof v === 'number' ? v.toLocaleString(`${document.documentElement.lang}-CA`) : v; });
+  msg[key]!.replace(/\{(\w+)\}/g, (_, k: string) => { const v = values[k]!; return typeof v === 'number' ? number.format(v) : v; });
 const visible = () => current.flatMap((m) => m.places.flatMap((p) => p.rows));
 
 function button(m: Marker): HTMLButtonElement {
@@ -37,7 +39,7 @@ function button(m: Marker): HTMLButtonElement {
   b.tabIndex = -1;
   const dot = document.createElement('span');
   dot.setAttribute('aria-hidden', 'true');
-  dot.textContent = m.count > 1 ? String(m.count) : '';
+  dot.textContent = m.count > 1 ? number.format(m.count) : '';
   if (m.count === 1) dot.className = 'single';
   b.append(dot);
   const first = m.places[0]!.rows[0]!;
