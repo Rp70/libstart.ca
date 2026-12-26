@@ -13,6 +13,7 @@
     "check": "astro check",
     "import": "node scripts/import-libraries.mjs",
     "import:postal": "node scripts/import-fsa.mjs",
+    "import:outlines": "node scripts/import-outlines.mjs",
     "test:unit": "vitest run",
     "test:e2e": "playwright test",
     "test": "vitest run && playwright test"

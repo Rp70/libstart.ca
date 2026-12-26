@@ -190,10 +190,11 @@ export const fr: Dict = {
   map: {
     title: 'Carte des bibliothèques',
     lead: 'Où se trouvent les bibliothèques de notre liste de données ouvertes. Choisissez un cercle pour agrandir la carte ou voir les bibliothèques.',
-    approx: 'Les positions sont approximatives : chaque bibliothèque est placée au centre de sa région de code postal; les bibliothèques d’une même région partagent donc un point. La carte ne montre ni rues ni frontières.',
+    approx: 'Les positions sont approximatives : chaque bibliothèque est placée au centre de sa région de code postal; les bibliothèques d’une même région partagent donc un point. La carte montre le contour simplifié des provinces et des territoires, mais aucune rue.',
     missing: '{missing} des {total} entrées n’ont pas de code postal et ne figurent pas sur la carte. Vous pouvez les trouver dans le répertoire.',
     unlisted: 'Le Nouveau-Brunswick, les Territoires du Nord-Ouest, le Nunavut, l’Île-du-Prince-Édouard et le Yukon ne sont pas encore répertoriés.',
     directory: 'Chercher dans le répertoire',
+    credit: 'Contours des provinces et des territoires (domaine public) :',
     noscript: 'La carte nécessite JavaScript. Vous pouvez parcourir le répertoire.',
     loading: 'Chargement de la carte…',
     failed: 'La carte n’a pas pu se charger. Utilisez le répertoire.',

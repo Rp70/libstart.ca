@@ -7,6 +7,7 @@ const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as 
 const root = $('map-app');
 const frame = $('map');
 const layer = $('markers');
+const outlines = document.getElementById('outlines')!;
 const status = $('map-status');
 const panel = $('map-panel');
 const heading = $('map-heading');
@@ -52,6 +53,9 @@ function button(m: Marker): HTMLButtonElement {
 
 function draw() {
   const [w, h] = size();
+  // The outlines use the same projection, so they only need the same shift and scale as the markers.
+  const unit = Number(outlines.dataset.scale);
+  outlines.setAttribute('transform', `translate(${w / 2} ${h / 2}) scale(${view.scale / unit}) translate(${-view.x * unit} ${-view.y * unit})`);
   current = markers(places, view, w, h);
   const buttons = current.map(button);
   if (buttons[0]) buttons[0].tabIndex = 0;

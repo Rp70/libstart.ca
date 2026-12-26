@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import fsa from '../../../public/data/fsa.json';
 import { buildIndex } from '../../../scripts/lib.mjs';
 import { dict, fill, langPaths, type Lang } from '../../i18n';
+import outlines from '../../data/outlines.json';
 import { libraries } from '../../lib/data';
 import { PROVINCES } from '../../lib/schema';
 export const getStaticPaths = langPaths;
@@ -40,8 +41,12 @@ const moves = [['in', t.map.zoomIn], ['out', t.map.zoomOut], ['reset', t.map.res
       </div>
       <p class="mt-3 text-base text-muted" id="map-help">{t.map.help}</p>
       <div id="map" class="relative mt-2 h-[26rem] overflow-hidden rounded-lg border-2 border-line bg-surface md:h-[36rem]" role="group" aria-label={t.map.region} aria-describedby="map-help">
+        <svg class="map-outlines" aria-hidden="true" focusable="false">
+          <g id="outlines" data-scale={outlines.scale}>{outlines.paths.map((d) => <path d={d} />)}</g>
+        </svg>
         <div id="markers"></div>
       </div>
+      <p class="mt-1 text-sm text-muted">{t.map.credit} <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a></p>
       <p id="map-status" class="mt-2 font-semibold" role="status"></p>
       <button type="button" class="min-h-11 cursor-pointer text-primary underline" data-action="list">{t.map.listView}</button>
       <section id="map-panel" class="mt-4" aria-labelledby="map-heading" hidden>

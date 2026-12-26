@@ -187,10 +187,11 @@ export const en = {
   map: {
     title: 'Library map',
     lead: 'Where the libraries in our open data list are. Choose a circle to zoom in or to see the libraries there.',
-    approx: 'Positions are approximate: each library is placed at the centre of its postal code area, so libraries in the same area share one point. The map has no streets or borders.',
+    approx: 'Positions are approximate: each library is placed at the centre of its postal code area, so libraries in the same area share one point. The map shows simplified province and territory outlines, but no streets.',
     missing: '{missing} of {total} entries have no postal code and are not on the map. You can still find them in the directory.',
     unlisted: 'New Brunswick, Northwest Territories, Nunavut, Prince Edward Island and Yukon are not yet listed.',
     directory: 'Search the directory',
+    credit: 'Province and territory outlines (public domain):',
     noscript: 'The map needs JavaScript. You can browse the directory instead.',
     loading: 'Loading the map…',
     failed: 'The map could not load. Please use the directory.',

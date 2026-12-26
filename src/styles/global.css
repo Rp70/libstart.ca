@@ -56,6 +56,8 @@
   .bingo-square .tick { @apply invisible text-2xl leading-none; }
   .bingo-square[aria-pressed='true'] { @apply border-primary bg-primary text-white; }
   .bingo-square[aria-pressed='true'] .tick { @apply visible; }
+  .map-outlines { @apply pointer-events-none absolute inset-0 size-full; }
+  .map-outlines path { fill: white; stroke: #7b879b; stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
   .map-marker { @apply absolute flex size-11 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full; }
   .map-marker span { @apply flex h-9 min-w-9 items-center justify-center rounded-full border-2 border-white bg-primary px-1 text-sm font-extrabold text-white; }
   .map-marker span.single { @apply h-4 min-w-4 px-0; }

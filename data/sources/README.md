@@ -2,6 +2,13 @@
 > The notes below describe the full compilation. Rebuild the site data with `npm run import`.
 > Postal code areas come from GeoNames (https://download.geonames.org/export/zip/), CC BY 4.0, via `npm run import:postal`.
 
+> Map outlines (`src/data/outlines.json`): Natural Earth 1:10m "Admin 1 - States, Provinces", version 5.1.2, Canada only,
+> from https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson,
+> retrieved 2026-12-26. Licence: public domain (https://www.naturalearthdata.com/about/terms-of-use/); attribution is not
+> required, and the map page credits Natural Earth anyway. Changes: projected like the markers, simplified, small islands
+> dropped. Rebuild with `npm run import:outlines -- <downloaded file>`. Statistics Canada boundary files were not used:
+> the download host answered automated requests with a challenge.
+
 # Canadian public libraries dataset (compiled 2026-12-25)
 
 File: `libraries-canada.csv` - 3,393 rows (systems and branches).
