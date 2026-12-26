@@ -1,0 +1,83 @@
+---
+import '../styles/global.css';
+import { dict, type Lang } from '../i18n';
+import { reportUrl } from '../lib/links';
+import { sponsors } from '../lib/sponsors';
+
+interface Props { lang: Lang; title: string; description?: string }
+const { lang, title, description } = Astro.props;
+const t = dict[lang];
+const other: Lang = lang === 'en' ? 'fr' : 'en';
+const path = Astro.url.pathname;
+const otherPath = path.replace(/^\/(en|fr)(?=\/)/, `/${other}`);
+const nav = [
+  [`/${lang}/libraries/`, t.nav.find],
+  [`/${lang}/get-a-card/`, t.nav.card],
+  [`/${lang}/new-to-canada/`, t.nav.newcomers],
+] as const;
+const footerLinks = [
+  [`/${lang}/map/`, t.explore.map],
+  [`/${lang}/quiz/`, t.explore.quiz],
+  [`/${lang}/bingo/`, t.explore.bingo],
+  [`/${lang}/about/`, t.footer.about],
+  [`/${lang}/accessibility/`, t.footer.accessibility],
+  [`/${lang}/privacy/`, t.footer.privacy],
+] as const;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>{title} | {t.siteName}</title>
+    <meta name="description" content={description ?? t.home.lead} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" hreflang={other} href={otherPath} />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:m-2 focus:rounded focus:bg-white focus:p-3">{t.skip}</a>
+    <header class="border-b border-line bg-white md:sticky md:top-0 md:z-20">
+      <div class="wrap flex flex-wrap items-center justify-between gap-x-6 py-2">
+        <a href={`/${lang}/`} class="flex min-h-12 items-center gap-2 text-xl font-extrabold text-ink no-underline">
+          <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#0b4f8a"/><path d="M6 8h6a2 2 0 0 1 2 2v11a2 2 0 0 0-2-2H6zM22 8h-6a2 2 0 0 0-2 2v11a2 2 0 0 1 2-2h6z" fill="#fff"/></svg>
+          {t.siteName}
+        </a>
+        <a href={otherPath} lang={other} hreflang={other} class="flex min-h-12 items-center font-semibold md:order-3">{t.otherLang}</a>
+        <nav aria-label={t.nav.label} class="w-full md:ml-auto md:w-auto">
+          <ul class="flex flex-wrap gap-x-5">
+            {nav.map(([href, label]) => (
+              <li><a href={href} aria-current={path.startsWith(href) ? 'page' : undefined} class="flex min-h-12 items-center font-semibold text-ink no-underline hover:underline aria-[current=page]:text-primary aria-[current=page]:underline aria-[current=page]:decoration-4">{label}</a></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="flex-1" tabindex="-1"><slot /></main>
+    <footer class="border-t border-line bg-surface py-10">
+      <div class="wrap grid gap-8 md:grid-cols-2">
+        <div>
+          <p class="max-w-prose">{t.unofficial}</p>
+          <nav aria-label={t.footer.label}>
+            <ul class="mt-4">
+              {footerLinks.map(([href, label]) => <li><a href={href} class="inline-flex min-h-11 items-center">{label}</a></li>)}
+              <li><a href={reportUrl('', path)} rel="noopener" class="inline-flex min-h-11 items-center">{t.footer.report}</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="md:justify-self-end">
+          <h2 class="text-base">{t.footer.sponsors}</h2>
+          <ul class="mt-3 flex flex-wrap items-center gap-6">
+            {sponsors.map((s) => (
+              <li>
+                <a href={s.url} rel="noopener sponsored" class="flex min-h-12 items-center rounded-lg bg-white px-3 py-2">
+                  <img src={s.logo} alt={s.name} width={s.width} height={s.height} loading="lazy" class="h-8 w-auto" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+---
+// The query goes in the URL fragment, which browsers never send to the server.
+import { dict, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = dict[lang];
+---
+<noscript><p><a href={`/${lang}/libraries/`} class="btn">{t.dir.browse}</a></p></noscript>
+<form hidden class="search-form max-w-2xl" data-target={`/${lang}/libraries/`} action={`/${lang}/libraries/`} role="search">
+  <label for="q" class="block font-semibold">{t.search.label}</label>
+  <p id="q-hint" class="text-base text-muted">{t.search.hint}</p>
+  <div class="mt-2 flex flex-col gap-2 sm:flex-row">
+    <input id="q" type="search" class="field" autocomplete="off" aria-describedby="q-hint" />
+    <button type="submit" class="btn shrink-0">{t.search.submit}</button>
+  </div>
+</form>

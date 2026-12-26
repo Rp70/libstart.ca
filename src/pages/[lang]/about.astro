@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import { dict, langPaths, type Lang } from '../../i18n';
+import { dataset } from '../../lib/data';
+import { reportUrl } from '../../lib/links';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = dict[lang];
+---
+<Base lang={lang} title={t.about.title} description={t.about.lead}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{t.about.title}</h1>
+      <p class="lead">{t.about.lead}</p>
+      <p class="mt-3 max-w-prose">{t.unofficial}</p>
+    </div>
+  </section>
+  <div class="wrap section space-y-12">
+    <section class="max-w-prose">
+      <h2>{t.about.reportTitle}</h2>
+      <p class="mt-3">{t.about.reportText}</p>
+      <a class="btn mt-4" href={reportUrl('', Astro.url.pathname)} rel="noopener">{t.footer.report}</a>
+    </section>
+    <section class="max-w-prose">
+      <h2>{t.about.dataTitle}</h2>
+      <p class="mt-3">{t.about.data}</p>
+    </section>
+    <section id="data">
+      <h2>{t.about.sourcesTitle}</h2>
+      <ul class="rows mt-4">
+        {dataset.sources.map((s) => (
+          <li class="py-3">
+            <a href={s.url} rel="noopener">{s.name}</a>
+            <span class="block text-base text-muted"><a href={s.licenceUrl} rel="noopener">{s.licence}</a> · {s.year} · {s.retrieved}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-4 max-w-prose">{t.about.ogl}</p>
+      <p class="mt-2"><a href="https://www.geonames.org/" rel="noopener">{t.about.postal}</a></p>
+    </section>
+  </div>
+</Base>

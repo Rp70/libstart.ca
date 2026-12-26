@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { dict } from '../i18n';
+const en = dict.en, fr = dict.fr;
+---
+<Base lang="en" title={en.notFound.title}>
+  <div class="wrap section">
+    <h1>{en.notFound.title}</h1>
+    <p class="lead">{en.notFound.text}</p>
+    <a class="btn mt-4" href="/en/">{en.notFound.home}</a>
+    <div lang="fr" class="mt-10">
+      <h2>{fr.notFound.title}</h2>
+      <p class="mt-2">{fr.notFound.text}</p>
+      <a class="btn btn-quiet mt-4" href="/fr/">{fr.notFound.home}</a>
+    </div>
+  </div>
+</Base>

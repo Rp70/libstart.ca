@@ -1,0 +1,102 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import { dict, fill, LANGS, type Lang } from '../../../../i18n';
+import { dataset, libraries, sourceById } from '../../../../lib/data';
+import { reportUrl } from '../../../../lib/links';
+import { cardRuleFor } from '../../../../data/cards';
+import type { Library } from '../../../../lib/schema';
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => libraries.map((library) => ({
+    params: { lang, province: library.province.toLowerCase(), slug: library.slug },
+    props: { library },
+  })));
+}
+const { library: l } = Astro.props as { library: Library };
+const lang = Astro.params.lang as Lang;
+const t = dict[lang];
+const source = sourceById.get(l.source)!;
+const rule = cardRuleFor(l);
+const hasOrganisations = dataset.organisations.some((o) => o.province === l.province);
+const longDate = (d: string) => new Intl.DateTimeFormat(`${lang}-CA`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(d));
+const retrieved = new Intl.DateTimeFormat(`${lang}-CA`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(source.retrieved));
+const place = [l.address, l.city, t.provinces[l.province], l.postalCode].filter(Boolean).join(', ');
+const mapUrl = l.address && !/^(box|po box|p\.o\.|c\.?p\.)/i.test(l.address)
+  ? `https://www.openstreetmap.org/search?query=${encodeURIComponent([l.address, l.city, l.province, 'Canada'].filter(Boolean).join(', '))}`
+  : undefined;
+const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.phone.replace(/[^\d+]/g, '')}` : undefined;
+---
+<Base lang={lang} title={`${l.name}${l.city ? `, ${l.city}` : ''}`} description={`${l.name}. ${place}`}>
+  <section class="page-head">
+    <div class="wrap">
+      <p><a href={`/${lang}/libraries/${l.province.toLowerCase()}/`} class="inline-flex min-h-11 items-center">{fill(t.province.title, { province: t.provinces[l.province] })}</a></p>
+      <h1>{l.name}</h1>
+      <p class="lead">{[l.city, t.provinces[l.province]].filter(Boolean).join(', ')}</p>
+      <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        {l.website && <a class="btn" href={l.website} rel="noopener">{t.lib.visit}</a>}
+        {phoneHref && <a class="btn btn-quiet" href={phoneHref}>{t.lib.call} {l.phone}</a>}
+        {mapUrl && <a class="btn btn-quiet" href={mapUrl} rel="noopener">{t.lib.map}</a>}
+      </div>
+    </div>
+  </section>
+  <div class="wrap section grid gap-10 md:grid-cols-[3fr_2fr]">
+    <div>
+      <dl class="rows">
+        {[
+          [t.lib.address, l.address ? place : undefined],
+          [t.lib.phone, l.phone],
+          [t.lib.website, l.website && new URL(l.website).hostname],
+          [t.lib.system, l.system],
+          [t.lib.type, l.type === 'system' ? t.lib.types.system : undefined],
+        ].filter(([, value]) => value).map(([term, value]) => (
+          <div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr] sm:gap-4">
+            <dt class="font-semibold">{term}</dt>
+            <dd class="min-w-0">{value}</dd>
+          </div>
+        ))}
+      </dl>
+      {!l.website && (
+        <div class="mt-4 rounded-lg border-2 border-line p-4">
+          <p class="font-semibold">{phoneHref ? t.lib.noWebsite : t.lib.noContact}</p>
+          <div class="mt-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a class="btn" href={`https://duckduckgo.com/?q=${encodeURIComponent([l.name, l.city, l.province].filter(Boolean).join(' '))}`} rel="noopener">{t.lib.searchFor}</a>
+            {hasOrganisations && <a class="btn btn-quiet" href={`/${lang}/libraries/${l.province.toLowerCase()}/#organisations`}>{t.lib.organisations}</a>}
+          </div>
+        </div>
+      )}
+      {l.checked && (
+        <p class="mt-4 font-semibold">
+          {fill(l.checked.phone ? t.lib.checkedBoth : t.lib.checkedSite, { date: longDate(l.checked.date) })}{' '}
+          <a href={l.checked.url} rel="noopener" class="inline-flex min-h-11 items-center">{t.card.source}</a>
+        </p>
+      )}
+      {l.websiteCheck && (
+        <p class="mt-4 font-semibold">
+          {fill(t.lib.websiteChecked, { date: longDate(l.websiteCheck.date) })}{' '}
+          <a href={l.websiteCheck.url} rel="noopener" class="inline-flex min-h-11 items-center">{t.card.source}</a>
+        </p>
+      )}
+      <p class="mt-4 text-muted">{t.lib.searchWeb}</p>
+    </div>
+    <div class="space-y-8">
+      <section class="rounded-lg bg-surface p-5">
+        <h2 class="text-xl">{t.lib.cardTitle}</h2>
+        {rule ? (
+          <p class="mt-2"><a href={`/${lang}/get-a-card/#${rule.id}`}>{t.lib.cardKnown}</a></p>
+        ) : (
+          <p class="mt-2">{t.lib.cardUnknown}</p>
+          <p class="mt-2"><a href={`/${lang}/get-a-card/`}>{t.lib.cardSteps}</a></p>
+        )}
+      </section>
+      <section>
+        <h2 class="text-xl">{t.lib.sourceTitle}</h2>
+        <p class="mt-2 text-base text-muted">{fill(l.checked ? t.lib.sourceTextChecked : t.lib.sourceText, { source: source.name, year: l.year, date: retrieved })}</p>
+        <details class="mt-1 text-base">
+          <summary class="flex min-h-11 cursor-pointer items-center">{t.lib.licence}</summary>
+          <p><a href={source.url} rel="noopener" class="inline-flex min-h-11 items-center">{source.licence}</a></p>
+        </details>
+        {l.year < 2023 && <p class="mt-2 font-semibold text-warning">{t.lib.old}</p>}
+        <p class="mt-3"><a href={reportUrl(`${l.name} (${l.province})`, Astro.url.pathname)} rel="noopener" class="inline-flex min-h-11 items-center">{t.lib.report}</a></p>
+      </section>
+    </div>
+  </div>
+</Base>
