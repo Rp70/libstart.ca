@@ -15,7 +15,7 @@ describe('website import', () => {
     expect(applyWebsites([lib], [row()])[0]).toMatchObject({ website: 'https://a.ca/x', websiteCheck: { date: '2026-12-25', url: 'https://a.ca/x' } });
   });
   it('does not link unverified, missing or rejected websites', () => {
-    for (const over of [{ status: 'unverified' }, { status: 'not_found', url: '' }, { url: 'https://saintjohnlibrary.ca/' }, { id: 'AB/a' }]) {
+    for (const over of [{ status: 'unverified' }, { status: 'not_found', url: '' }, { url: 'https://saintjohnlibrary.ca/' }, { id: 'AB/a' }] as Record<string, string>[]) {
       expect(applyWebsites([lib], [row(over)])[0]).not.toHaveProperty('website');
     }
   });

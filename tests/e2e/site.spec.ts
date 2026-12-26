@@ -80,7 +80,7 @@ test('results are in view after a search', async ({ page }) => {
 });
 
 test('an entry without contact details offers a next step', async ({ page }) => {
-  await page.goto(`/en/${DETAIL}`);
+  await page.goto('/en/libraries/on/addington-highlands-twp-flinton/');
   await expect(page.getByRole('link', { name: 'Search the web for this library' })).toBeVisible();
   await page.getByRole('link', { name: 'See library organisation websites' }).click();
   await expect(page.locator('#organisations a').first()).toBeVisible();
