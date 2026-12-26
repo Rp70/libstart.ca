@@ -17,8 +17,6 @@ import { CultureGuide } from '@/components/library/CultureGuide'
 import { VisualTours } from '@/components/library/VisualTours'
 import { LibraryBingo } from '@/components/library/LibraryBingo'
 import { LibraryGlossary } from '@/components/library/LibraryGlossary'
-import { LibraryChampion } from '@/components/library/LibraryChampion'
-import { VolunteerProfile } from '@/components/library/VolunteerProfile'
 import { LibraryDirectory } from '@/components/library/LibraryDirectory'
 import { LibraryServices } from '@/components/library/LibraryServices'
 import { LibraryEvents } from '@/components/library/LibraryEvents'
@@ -45,8 +43,6 @@ import {
   MapPin, 
   Quotes,
   TrendUp,
-  UserCircle,
-  Users,
   Vault,
   Wheelchair
 } from '@phosphor-icons/react'
@@ -148,22 +144,6 @@ function AppContent() {
                     >
                       <TrendUp size={18} />
                       {t('navigation.careers')}
-                    </Button>
-                    <Button
-                      variant={activeTab === 'volunteer' ? 'default' : 'ghost'}
-                      className="justify-start gap-2"
-                      onClick={() => { setActiveTab('volunteer'); setMobileMenuOpen(false) }}
-                    >
-                      <UserCircle size={18} />
-                      {t('navigation.volunteer')}
-                    </Button>
-                    <Button
-                      variant={activeTab === 'libraryChampion' ? 'default' : 'ghost'}
-                      className="justify-start gap-2"
-                      onClick={() => { setActiveTab('libraryChampion'); setMobileMenuOpen(false) }}
-                    >
-                      <Users size={18} />
-                      {t('navigation.libraryChampion')}
                     </Button>
                     <Button
                       variant={activeTab === 'accessibility' ? 'default' : 'ghost'}
@@ -302,14 +282,6 @@ function AppContent() {
                   <TrendUp size={18} className="mr-3" />
                   {t('navigation.careers')}
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setActiveTab('volunteer')} className={activeTab === 'volunteer' ? 'bg-accent text-accent-foreground' : '' + ' py-3 text-base cursor-pointer hover:bg-accent/50'}>
-                  <UserCircle size={18} className="mr-3" />
-                  {t('navigation.volunteer')}
-                </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setActiveTab('libraryChampion')} className={activeTab === 'libraryChampion' ? 'bg-accent text-accent-foreground' : '' + ' py-3 text-base cursor-pointer hover:bg-accent/50'}>
-                  <Users size={18} className="mr-3" />
-                  {t('navigation.libraryChampion')}
-                </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
                 </div>
@@ -394,13 +366,6 @@ function AppContent() {
               <span className="text-[10px] sm:text-xs md:text-sm leading-tight text-center">{t('navigation.testimonials')}</span>
             </TabsTrigger>
             <TabsTrigger 
-              value="volunteer" 
-              className="flex flex-col items-center gap-0.5 sm:gap-1 py-2 sm:py-3 px-1 sm:px-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground min-h-[60px] sm:min-h-[70px]"
-            >
-              <UserCircle size={18} className="sm:w-5 sm:h-5" />
-              <span className="text-[10px] sm:text-xs md:text-sm leading-tight text-center">{t('navigation.volunteer')}</span>
-            </TabsTrigger>
-            <TabsTrigger 
               value="bookclubs" 
               className="flex flex-col items-center gap-0.5 sm:gap-1 py-2 sm:py-3 px-1 sm:px-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground min-h-[60px] sm:min-h-[70px]"
             >
@@ -474,14 +439,6 @@ function AppContent() {
 
             <TabsContent value="events" className="mt-0">
               <LibraryEvents />
-            </TabsContent>
-
-            <TabsContent value="volunteer" className="mt-0">
-              <VolunteerProfile />
-            </TabsContent>
-
-            <TabsContent value="libraryChampion" className="mt-0">
-              <LibraryChampion />
             </TabsContent>
 
             <TabsContent value="hiddenmenu" className="mt-0">

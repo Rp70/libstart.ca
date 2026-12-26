@@ -22,8 +22,6 @@ export interface TranslationKeys {
     services: string
     events: string
     stories: string
-    volunteer: string
-    libraryChampion: string
     bookClubs: string
     accessibility: string
     quietHours: string
@@ -196,60 +194,6 @@ export interface TranslationKeys {
     subtitle: string
     search: string
     noResults: string
-  }
-  volunteer: {
-    title: string
-    subtitle: string
-    createProfile: string
-    editProfile: string
-    yourName: string
-    yourMessage: string
-    uploadPhoto: string
-    generate: string
-    cancel: string
-    shareTitle: string
-    downloadQR: string
-    copyLink: string
-    linkCopied: string
-    views: string
-    messagePlaceholder: string
-  }
-  libraryChampion: {
-    title: string
-    subtitle: string
-    whatIsTitle: string
-    whatIsDescription: string
-    whyBecomeTitle: string
-    whyBecomeDescription: string
-    reason1: string
-    reason2: string
-    reason3: string
-    reason4: string
-    howItWorksTitle: string
-    step1Title: string
-    step1Description: string
-    step2Title: string
-    step2Description: string
-    step3Title: string
-    step3Description: string
-    step4Title: string
-    step4Description: string
-    getStartedTitle: string
-    getStartedDescription: string
-    createProfileButton: string
-    impactTitle: string
-    impactDescription: string
-    impact1: string
-    impact2: string
-    impact3: string
-    impact4: string
-    impact5: string
-    tipsTitle: string
-    tip1: string
-    tip2: string
-    tip3: string
-    tip4: string
-    tip5: string
   }
   directory: {
     title: string
