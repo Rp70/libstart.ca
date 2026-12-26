@@ -6,7 +6,7 @@ app: {
   tagline: 'Billow safarka Kanada ee maktabadda, bilaash',
   footer: 'Lagu sameeyay daryeel loogu talagalay isticmaalayaasha maktabadda ee Kanada oo dhan 🇨🇦',
   footerDisclaimer: 'Tani waa tilmaan aan rasmi ahayn. Macluumaadka rasmiga ah, booqo maktabadaada maxalliga ah.',
-  footerNote: 'Kanada, maktabadaha waxaa maalgeliya canshuurkaaga. Taasi waxay ka dhigan tahay in aad horeba u bixisay adeegyadan! Isticmaalka maktabadda waa kaliya inaad soo qaadatid waxa kuu dhigma.',
+  footerNote: 'Inta badan maktabadaha dadweynuhu waxay dadka deegaanka siiyaan kaarar bilaash ah. Soo gal oo sahami.',
   footerGitHub: 'Ku biir GitHub',
 },
 navigation: {
@@ -39,7 +39,7 @@ home: {
   findLibrary: 'Hel Maktabadaada',
   contribute: 'Ku biir GitHub',
   purposeTitle: 'Ujeedkeenna',
-  purposeIntro: 'LibStart waxay isku xiraysaa dadka cusub ee Kanada iyo khayraadka cajiibka ah ee bilaashka ah ee maktabadaha dadweynaha. Waxaan aaminsan nahay in qof walba uu mudan yahay inuu ogaado waxa uu canshuurkiisa ku bixiyey.',
+  purposeIntro: 'LibStart wuxuu ka caawiyaa dadka ku cusub Kanada inay ogaadaan khayraadka bilaashka ah ee laga helo maktabadaha dadweynaha. Waxaan aaminsan nahay in qof walba la soo dhaweeyo oo uu ogaado waxa maktabaddiisu u hayso.',
   viewOnGitHub: 'Eeg GitHub',
 },
 cultureGuide: {

@@ -6,7 +6,7 @@ export const ro: TranslationKeys = {
     tagline: 'Începe-ți călătoria canadiană la bibliotecă, gratuit',
     footer: 'Creat cu grijă pentru utilizatorii de biblioteci din Canada 🇨🇦',
     footerDisclaimer: 'Acesta este un ghid neoficial. Pentru informații oficiale, vizitați biblioteca locală.',
-    footerNote: 'În Canada, bibliotecile sunt finanțate din taxele tale. Asta înseamnă că ai plătit deja pentru aceste servicii! Folosirea bibliotecii înseamnă doar să revendici ceea ce îți aparține.',
+    footerNote: 'Majoritatea bibliotecilor publice oferă permise gratuite locuitorilor din zonă. Vino să explorezi.',
     footerGitHub: 'Contribuie pe GitHub',
   },
   navigation: {
@@ -39,7 +39,7 @@ export const ro: TranslationKeys = {
     findLibrary: 'Găsește Biblioteca Ta',
     contribute: 'Contribuie pe GitHub',
     purposeTitle: 'Scopul Nostru',
-    purposeIntro: 'LibStart umple golul dintre nou-veniții în Canada și resursele gratuite incredibile disponibile la bibliotecile publice. Credem că toată lumea merită să știe pentru ce au plătit deja prin taxe.',
+    purposeIntro: 'LibStart îi ajută pe nou-veniții în Canada să descopere resursele gratuite disponibile în bibliotecile publice. Credem că toată lumea ar trebui să se simtă binevenită și să știe ce îi poate oferi biblioteca.',
     forNewcomersTitle: 'Pentru Nou-Veniți',
     forNewcomers1: 'Descoperă servicii gratuite pe care nu știai că există',
     forNewcomers2: 'Învață despre cultura și așteptările bibliotecilor canadiene',

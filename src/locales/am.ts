@@ -6,7 +6,7 @@ app: {
   tagline: 'Start your Canadian journey at the library, for free',
   footer: 'Created with care for library users across Canada 🇨🇦',
   footerDisclaimer: 'This is an unofficial guide. For official information, visit your local library.',
-  footerNote: 'In Canada, libraries are funded by your taxes.',
+  footerNote: 'Most public libraries offer free cards to local residents. Come in and explore.',
   footerGitHub: 'Contribute on GitHub',
 },
 navigation: {
@@ -39,7 +39,7 @@ home: {
   findLibrary: 'Find Your Library',
   contribute: 'Contribute on GitHub',
   purposeTitle: 'Our Purpose',
-  purposeIntro: 'LibStart bridges the gap between newcomers to Canada and the incredible free resources available at public libraries.',
+  purposeIntro: 'LibStart helps newcomers to Canada discover the free resources available at public libraries. We believe everyone should feel welcome and know what their library can offer.',
   viewOnGitHub: 'View on GitHub',
 },
 cultureGuide: {

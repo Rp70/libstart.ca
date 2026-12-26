@@ -148,7 +148,7 @@ test.describe('Responsive Design Tests', () => {
     await expect(footer).toContainText(/canada/i);
     
     // Check footer note is visible
-    await expect(footer.getByText(/libraries are funded/i)).toBeVisible();
+    await expect(footer.getByText(/public libraries offer free cards/i)).toBeVisible();
   });
 
   test('should have proper color contrast', async ({ page }) => {
