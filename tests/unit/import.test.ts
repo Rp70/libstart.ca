@@ -29,10 +29,23 @@ describe('import', () => {
     expect(libraries[0]).not.toHaveProperty('phone');
     expect(libraries[0]).not.toHaveProperty('website');
   });
-  it('does not list an organisation again beside its locations, but keeps its website', () => {
-    const { libraries } = buildDataset([row({}), row({ name: 'Olds Library Board', type: 'system', website: 'https://olds.ca', website_checked_status: 'ok' })], '2026-12-25');
-    expect(libraries).toHaveLength(1);
-    expect(libraries[0]!.organisation?.website).toBe('https://olds.ca/');
+  it('keeps an organisation apart from the locations in its town', () => {
+    const data = buildDataset([row({}), row({ name: 'Olds Library Board', type: 'system', website: 'https://olds.ca', website_checked_status: 'ok' })], '2026-12-25');
+    expect(data.libraries).toHaveLength(1);
+    expect(data.libraries[0]).not.toHaveProperty('website');
+    expect(data.organisations.map((o) => o.website)).toEqual(['https://olds.ca/']);
+  });
+  it('drops phone numbers that cannot be trusted', () => {
+    const phones = (...rows: Record<string, string>[]) => buildDataset(rows, 'd').libraries.map((l) => l.phone);
+    expect(phones(row({ phone: '403-555-0100' }))).toEqual(['403-555-0100']);
+    expect(phones(row({ phone: '604-555-0100' }))).toEqual([undefined]);
+    expect(phones(row({ phone: '403-555-0100' }), row({ city: 'Banff', phone: '(403) 555-0100' }))).toEqual([undefined, undefined]);
+    expect(phones(row({ province: 'BC', phone: '250-555-0100', source: 'BC Data Catalogue service points' }))).toEqual([undefined]);
+  });
+  it('replaces a city that repeats the data provider', () => {
+    const fix = { province: 'ON', name: 'Aboyne', address: '1 Road', city: 'Waterloo', census_subdivision: 'Centre Wellington' };
+    const data = buildDataset([row({ province: 'ON', name: 'Aboyne', city: 'Waterloo', source: 'Statistics Canada ODCAF v1.0' })], 'd', [fix]);
+    expect(data.libraries[0]!.city).toBe('Centre Wellington');
   });
   it('gives duplicate names different slugs', () => {
     const slugs = buildDataset([row({}), row({ address: '2 Road' })], '2026-12-25').libraries.map((l) => l.slug);
@@ -50,6 +63,26 @@ describe('shipped content', () => {
     expect(libraries.filter((l) => ['NB', 'NT', 'NU'].includes(l.province))).toEqual([]);
     expect(new Set(libraries.map((l) => `${l.province}/${l.slug}`)).size).toBe(libraries.length);
   });
+  it('shows no phone number that is shared between towns or from another province', () => {
+    const codes: Record<string, RegExp> = {
+      AB: /^(368|403|587|780|825)/, NL: /^(709|879)/, SK: /^(306|474|639)/, MB: /^(204|431|584)/, NS: /^(782|902)/,
+      ON: /^(226|249|289|343|365|382|416|437|519|548|613|647|683|705|742|753|807|905|942)/,
+      QC: /^(263|354|367|418|438|450|468|514|579|581|819|873)/,
+    };
+    const towns = new Map<string, Set<string>>();
+    for (const l of libraries.filter((l) => l.phone)) {
+      const n = l.phone!.replace(/(ext\.?|x)\s*\d+$/i, '').replace(/\D/g, '').slice(-10);
+      expect(l.province, `BC phone shown for ${l.name}`).not.toBe('BC');
+      if (!/^8(00|33|44|55|66|77|88)/.test(n)) expect(n, `${l.name}: ${l.phone}`).toMatch(codes[l.province]!);
+      towns.set(n, (towns.get(n) ?? new Set()).add(`${l.province}|${l.city}`));
+    }
+    expect([...towns].filter(([, t]) => t.size > 1)).toEqual([]);
+  });
+  it('places Waterloo-region provider entries in their own municipality', () => {
+    expect(libraries.find((l) => l.name === 'Aboyne Branch Library')?.city).toBe('Centre Wellington');
+    expect(libraries.filter((l) => l.city === 'Waterloo' && l.website && !/waterloo|wpl/.test(l.website))).toEqual([]);
+    expect(libraries.filter((l) => l.province === 'ON' && ['Middlesex', 'Huron County'].includes(l.city ?? '') && l.type === 'branch' && l.address?.includes('Main'))).toEqual([]);
+  });
   it('has no long dashes and never links the spam domain', () => {
     const text = JSON.stringify([dict, cardRules, dataset]) + readFileSync('public/data/fsa.json', 'utf8');
     expect(text).not.toMatch(/[\u2012-\u2015]/);
@@ -58,7 +91,7 @@ describe('shipped content', () => {
   it('has no lost or garbled characters in any library text', () => {
     // "?", inverted "?", U+FFFD, control characters and UTF-8 read as Latin-1
     const broken = /[?\u00BF\uFFFD\u0000-\u001F\u0080-\u009F]|\u00C3[\u0080-\u00BF]|\u00C2[\u0080-\u00BF]|\u00E2\u20AC/;
-    const bad = libraries.flatMap((l) => [l.name, l.system, l.city, l.address, l.organisation?.name]).filter((v) => v && broken.test(v));
+    const bad = libraries.flatMap((l) => [l.name, l.system, l.city, l.address]).filter((v) => v && broken.test(v));
     expect(bad).toEqual([]);
   });
   it('keeps the repaired names', () => {

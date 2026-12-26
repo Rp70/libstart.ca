@@ -27,11 +27,20 @@ export interface Library {
   website?: string;
   source: string;
   year: number;
-  /** Contact from the organisation's own record, for a location that has no website. */
-  organisation?: { name: string; website: string; source: string; year: number };
+}
+
+/** A library organisation's website. Not tied to any one location. */
+export interface Organisation {
+  name: string;
+  province: Province;
+  city?: string;
+  website: string;
+  source: string;
+  year: number;
 }
 
 export interface Dataset {
+  organisations: Organisation[];
   sources: SourceInfo[];
   libraries: Library[];
 }

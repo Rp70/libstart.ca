@@ -88,3 +88,12 @@ The licence notes are a reading of the publishers' metadata, not legal advice.
 
 ## Access notes
 Generic User-Agent, no personal details sent. `gov.mb.ca/robots.txt` disallows AI crawlers (including ClaudeBot); its library page had already been fetched once before this was read, no data from it is used, and no further requests were made to that site. `saskatchewan.ca` was fetched once and not used.
+
+## Fixes applied by the import (2026-12-25)
+
+- BC phone numbers are not shown. The 2018 BC locations file matches the service point list on ID, name and address,
+  but its own phone column is wrong for some rows (for example Vancouver Central and Port Alice share one number).
+- A number listed for libraries in different towns, or with an area code outside its province, is not shown.
+- `odcaf-city-corrections.csv`: for three ODCAF data providers (Waterloo region, Middlesex and Huron counties) the
+  city column repeats the provider's name. It is replaced by the census subdivision from the same ODCAF row.
+- Organisation websites are never attached to a location by town name.

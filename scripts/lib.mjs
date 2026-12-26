@@ -110,32 +110,68 @@ export function cleanWebsite(url, status = '', redirects = REDIRECTS) {
   }
 }
 
-const key = (r) => `${r.province}|${slugify(r.city ?? '')}`;
+const townKey = (r) => `${r.province}|${slugify(r.city ?? '')}`;
 
 /**
- * Organisation rows repeat their own locations. Drop one when a location has the same name, or when it
- * is in a town that already has locations; in the second case keep its contact details with them.
+ * Organisation rows repeat their own locations, so they are not listed or counted with them. Those that do
+ * (same name, or a town that has locations) are returned separately and never attached to a location.
  */
 export function splitSystems(records) {
   const branches = records.filter((r) => r.type !== 'system');
   const names = new Set(branches.flatMap((r) => [r.name, r.system].filter(Boolean).map((n) => `${r.province}|${slugify(n)}`)));
-  const towns = new Set(branches.filter((r) => r.city).map(key));
+  const towns = new Set(branches.filter((r) => r.city).map(townKey));
   const kept = [...branches];
-  const byTown = new Map();
+  const organisations = [];
   for (const r of records.filter((r) => r.type === 'system')) {
-    if (r.city && towns.has(key(r))) byTown.set(key(r), [...(byTown.get(key(r)) ?? []), r]);
-    else if (!names.has(`${r.province}|${slugify(r.name)}`)) kept.push(r);
+    if ((r.city && towns.has(townKey(r))) || names.has(`${r.province}|${slugify(r.name)}`)) organisations.push(r);
+    else kept.push(r);
   }
-  return { kept, byTown };
+  return { kept, organisations };
+}
+
+const AREA_CODES = {
+  AB: '368 403 587 780 825', BC: '236 250 257 604 672 778', MB: '204 431 584', NL: '709 879', NS: '782 902',
+  ON: '226 249 289 343 365 382 416 437 519 548 613 647 683 705 742 753 807 905 942',
+  QC: '263 354 367 418 438 450 468 514 579 581 819 873', SK: '306 474 639', NT: '867', NU: '867', YT: '867',
+  NB: '428 506', PE: '782 902',
+};
+const TOLL_FREE = /^8(00|33|44|55|66|77|88)/;
+const digits = (phone) => (phone ?? '').replace(/(ext\.?|x)\s*\d+$/i, '').replace(/\D/g, '').slice(-10);
+
+/**
+ * Blanks phone numbers we cannot show as belonging to the entry: all BC numbers (the 2018 file they come
+ * from is wrong for some rows), numbers shared between towns, and area codes from another province.
+ */
+export function provenPhones(records) {
+  const towns = new Map();
+  for (const r of records) {
+    const n = digits(r.phone);
+    if (n) towns.set(n, (towns.get(n) ?? new Set()).add(townKey(r)));
+  }
+  return records.map((r) => {
+    const n = digits(r.phone);
+    const proven = n.length === 10 && !/^BC Data/.test(r.source) && towns.get(n).size === 1 &&
+      (TOLL_FREE.test(n) || AREA_CODES[r.province]?.includes(n.slice(0, 3)));
+    return proven ? r : { ...r, phone: '' };
+  });
+}
+
+/** Replaces a city that only repeats the data provider's region name. */
+export function fixCities(records, corrections) {
+  const fixes = new Map(corrections.map((c) => [`${c.province}|${c.name}|${c.address}|${c.city}`, c.census_subdivision]));
+  return records.map((r) => {
+    const city = /^Statistics Canada/.test(r.source) && fixes.get(`${r.province}|${r.name}|${r.address}|${r.city}`);
+    return city ? { ...r, city } : r;
+  });
 }
 
 /** Turns CSV records into the site dataset. Unknown or blank values are omitted. */
-export function buildDataset(records, retrieved) {
+export function buildDataset(records, retrieved, cityCorrections = []) {
   const years = new Map();
   const taken = new Set();
   const libraries = [];
-  const eligible = records.filter((r) => r.name && r.province && SOURCES.some(([, re]) => re.test(r.source)));
-  const { kept, byTown } = splitSystems(eligible);
+  const eligible = provenPhones(fixCities(records, cityCorrections)).filter((r) => r.name && r.province && SOURCES.some(([, re]) => re.test(r.source)));
+  const { kept, organisations } = splitSystems(eligible);
   const sorted = kept.sort((a, b) =>
     `${a.province}|${a.name}|${a.city}|${a.address}`.localeCompare(`${b.province}|${b.name}|${b.city}|${b.address}`, 'en'));
   for (const r of sorted) {
@@ -154,22 +190,21 @@ export function buildDataset(records, retrieved) {
       if (r[from]) lib[to] = plain(r[from]);
     }
     if (website) lib.website = website;
-    // Several organisations in one town (for example English and French) cannot be matched safely.
-    const owners = byTown.get(key(r));
-    if (lib.type === 'branch' && !website && owners?.length === 1) {
-      const owner = owners[0];
-      const url = cleanWebsite(owner.website, owner.website_checked_status);
-      if (url) {
-        const id = SOURCES.find(([, re]) => re.test(owner.source))[0];
-        years.set(id, Math.max(Number(owner.source_year), years.get(id) ?? 0));
-        lib.organisation = { name: plain(owner.name), website: url, source: id, year: Number(owner.source_year) };
-      }
-    }
     libraries.push(lib);
   }
+  const listed = [];
+  for (const r of organisations) {
+    const source = SOURCES.find(([, re]) => re.test(r.source));
+    const website = cleanWebsite(r.website, r.website_checked_status);
+    if (!website) continue;
+    const year = Number(r.source_year);
+    years.set(source[0], Math.max(year, years.get(source[0]) ?? 0));
+    listed.push({ name: plain(r.name), province: r.province, website, source: source[0], year, ...(r.city && { city: plain(r.city) }) });
+  }
+  listed.sort((a, b) => a.province.localeCompare(b.province) || a.name.localeCompare(b.name));
   const sources = SOURCES.filter(([id]) => years.has(id)).map(([id, , name, url, licence, licenceUrl]) =>
     ({ id, name, url, licence, licenceUrl, year: years.get(id), retrieved }));
-  return { sources, libraries };
+  return { sources, libraries, organisations: listed };
 }
 
 /** Compact search index: [name, system, city, province, slug, address, lat, lng] */
