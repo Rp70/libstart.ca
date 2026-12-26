@@ -177,6 +177,19 @@ export function applyOfficial(libraries, official) {
   });
 }
 
+/**
+ * Websites found entry by entry (data/sources/websites.csv). Only `verified` rows are linked: an official page showed
+ * the library's name with its town or address. A website already on the entry is kept.
+ */
+export function applyWebsites(libraries, websites) {
+  const found = new Map(websites.filter((w) => w.status === 'verified').map((w) => [w.id, w]));
+  return libraries.map((l) => {
+    const w = found.get(`${l.province}/${l.slug}`);
+    const website = w && !l.website && cleanWebsite(w.url);
+    return website ? { ...l, website, websiteCheck: { date: w.retrieved, url: w.source_page_url } } : l;
+  });
+}
+
 /** Replaces a city that only repeats the data provider's region name. */
 export function fixCities(records, corrections) {
   const fixes = new Map(corrections.map((c) => [`${c.province}|${c.name}|${c.address}|${c.city}`, c.census_subdivision]));
@@ -187,7 +200,7 @@ export function fixCities(records, corrections) {
 }
 
 /** Turns CSV records into the site dataset. Unknown or blank values are omitted. */
-export function buildDataset(records, retrieved, cityCorrections = [], official = []) {
+export function buildDataset(records, retrieved, cityCorrections = [], official = [], websites = []) {
   const years = new Map();
   const taken = new Set();
   const libraries = [];
@@ -225,7 +238,7 @@ export function buildDataset(records, retrieved, cityCorrections = [], official 
   listed.sort((a, b) => a.province.localeCompare(b.province) || a.name.localeCompare(b.name));
   const sources = SOURCES.filter(([id]) => years.has(id)).map(([id, , name, url, licence, licenceUrl]) =>
     ({ id, name, url, licence, licenceUrl, year: years.get(id), retrieved }));
-  return { sources, libraries: applyOfficial(libraries, official), organisations: listed };
+  return { sources, libraries: applyWebsites(applyOfficial(libraries, official), websites), organisations: listed };
 }
 
 /** Compact search index: [name, system, city, province, slug, address, lat, lng] */

@@ -69,6 +69,12 @@ const phoneHref = l.phone && l.phone.replace(/\D/g, '').length >= 10 ? `tel:${l.
           <a href={l.checked.url} rel="noopener" class="inline-flex min-h-11 items-center">{t.card.source}</a>
         </p>
       )}
+      {l.websiteCheck && (
+        <p class="mt-4 font-semibold">
+          {fill(t.lib.websiteChecked, { date: longDate(l.websiteCheck.date) })}{' '}
+          <a href={l.websiteCheck.url} rel="noopener" class="inline-flex min-h-11 items-center">{t.card.source}</a>
+        </p>
+      )}
       <p class="mt-4 text-muted">{t.lib.searchWeb}</p>
     </div>
     <div class="space-y-8">

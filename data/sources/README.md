@@ -100,3 +100,11 @@ Generic User-Agent, no personal details sent. `gov.mb.ca/robots.txt` disallows A
 - `bc-official.csv`: website, phone and newer address for BC locations, read on each library system's own site
   (robots rules followed; vpl.ca, tnrl.ca and other sites that refuse automated requests were skipped). Each row has
   the page and the date. A blank phone means the page did not clearly give one for that location.
+
+## Website lookups (`websites.csv`)
+
+One row per entry that had no website, keyed by `id` (province/slug). `status` is `verified` (an official page of the
+library, its system or its municipality showed the library name with its town or address), `unverified` (name seen,
+not confirmed; never linked) or `not_found` (`reason` says why). `source_page_url` is the page read, `retrieved` the date.
+`npm run import` links verified rows only. Robots rules were followed, with at least 3 seconds between requests to a
+host; sites that refused automated requests were not retried. Matching was automatic, so report wrong links.

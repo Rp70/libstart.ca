@@ -1,0 +1,798 @@
+id,province,slug,url,kind,source_page_url,retrieved,status,reason
+AB/abbottsfield-penny-mckee-edmonton,AB,abbottsfield-penny-mckee-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/banff-public-library,AB,banff-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/bear-point-community-library-bear-canyon,AB,bear-point-community-library-bear-canyon,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/beaverlodge-public-library,AB,beaverlodge-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/bowness-library-calgary,AB,bowness-library-calgary,https://www.calgarylibrary.ca/your-library/locations/bow,branch-page,https://www.calgarylibrary.ca/your-library/locations/bow,2026-12-25,verified,name and street address match
+AB/calder-edmonton,AB,calder-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/capilano-edmonton,AB,capilano-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/caroline-municipal-library,AB,caroline-municipal-library,https://prl.ab.ca/Caroline/About-Us/Contact-Us,branch-page,https://prl.ab.ca/Caroline/About-Us/Contact-Us,2026-12-25,verified,name and street address match
+AB/castle-downs-edmonton,AB,castle-downs-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/central-branch-spruce-grove,AB,central-branch-spruce-grove,https://www.calgarylibrary.ca/your-library/locations/cent,branch-page,https://www.calgarylibrary.ca/your-library/locations/cent,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/central-library-calgary,AB,central-library-calgary,https://www.calgarylibrary.ca/your-library/locations/cent,branch-page,https://www.calgarylibrary.ca/your-library/locations/cent,2026-12-25,verified,name and street address match
+AB/clareview-edmonton,AB,clareview-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/cold-lake-public-library-north-branch,AB,cold-lake-public-library-north-branch,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/cold-lake-public-library-south-branch,AB,cold-lake-public-library-south-branch,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/collicutt-branch-red-deer,AB,collicutt-branch-red-deer,https://rdpl.org/locations/COLLICUTT/?_gl=1*x3nxsj*_ga*MTk2NTUwNTcyNC4xNzA2NzM1NzY4*_ga_3ZS4RK3XF0*MTcwNzIzODQ5My40NzAuMS4xNzA3MjM5NTU0LjAuMC4w*_ga_G99DMMNG39*MTcwNzIzODQ5My4xMS4xLjE3MDcyMzk1MzkuMC4wLjA.,branch-page,https://rdpl.org/locations/COLLICUTT/?_gl=1*x3nxsj*_ga*MTk2NTUwNTcyNC4xNzA2NzM1NzY4*_ga_3ZS4RK3XF0*MTcwNzIzODQ5My40NzAuMS4xNzA3MjM5NTU0LjAuMC4w*_ga_G99DMMNG39*MTcwNzIzODQ5My4xMS4xLjE3MDcyMzk1MzkuMC4wLjA.,2026-12-25,verified,name and street address match
+AB/country-hills-library-calgary,AB,country-hills-library-calgary,https://www.calgarylibrary.ca/your-library/locations/chill,branch-page,https://www.calgarylibrary.ca/your-library/locations/chill,2026-12-25,verified,name and street address match
+AB/crowfoot-library-calgary,AB,crowfoot-library-calgary,https://www.calgarylibrary.ca/your-library/locations/crow,branch-page,https://www.calgarylibrary.ca/your-library/locations/crow,2026-12-25,verified,name and street address match
+AB/dawe-branch-red-deer,AB,dawe-branch-red-deer,https://rdpl.org/locations/DAWE/,branch-page,https://rdpl.org/locations/DAWE/,2026-12-25,verified,name and street address match
+AB/downtown-branch-red-deer,AB,downtown-branch-red-deer,https://rdpl.org/locations/DOWNTOWN/,branch-page,https://rdpl.org/locations/DOWNTOWN/,2026-12-25,verified,"library named in page title, town shown"
+AB/downtown-library-st-albert,AB,downtown-library-st-albert,https://www.sapl.ca/hours-locations.html,system-site,https://www.sapl.ca/hours-locations.html,2026-12-25,verified,name and street address match
+AB/duchess-district-public-library,AB,duchess-district-public-library,https://shortgrass.ca/information/find-your-library,system-site,https://shortgrass.ca/information/find-your-library,2026-12-25,unverified,"town library mentioned, not confirmed"
+AB/duffield-public-library,AB,duffield-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/entwistle-public-library,AB,entwistle-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/fairview-public-library,AB,fairview-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/fish-creek-library-calgary,AB,fish-creek-library-calgary,https://www.calgarylibrary.ca/your-library/locations/fish,branch-page,https://www.calgarylibrary.ca/your-library/locations/fish,2026-12-25,verified,name and street address match
+AB/fishing-lake-library-board-sputinow,AB,fishing-lake-library-board-sputinow,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/forest-lawn-library-calgary,AB,forest-lawn-library-calgary,https://www.calgarylibrary.ca/your-library/locations/flawn,branch-page,https://www.calgarylibrary.ca/your-library/locations/flawn,2026-12-25,verified,name and street address match
+AB/fort-macleod-public-library,AB,fort-macleod-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/giuffre-family-library-calgary,AB,giuffre-family-library-calgary,https://www.calgarylibrary.ca/your-library/locations/giuffre,branch-page,https://www.calgarylibrary.ca/your-library/locations/giuffre,2026-12-25,verified,name and street address match
+AB/glenwood-municipal-library,AB,glenwood-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/hay-lakes-municipal-library,AB,hay-lakes-municipal-library,https://prl.ab.ca/haylakes,branch-page,https://prl.ab.ca/haylakes,2026-12-25,verified,name and street address match
+AB/hays-public-library,AB,hays-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/heisler-public-library,AB,heisler-public-library,https://prl.ab.ca/Heisler,branch-page,https://prl.ab.ca/Heisler,2026-12-25,verified,name and street address match
+AB/heritage-valley-edmonton,AB,heritage-valley-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/high-river-library,AB,high-river-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/highlands-edmonton,AB,highlands-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/idylwylde-bonnie-doon-edmonton,AB,idylwylde-bonnie-doon-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/irvine-community-library,AB,irvine-community-library,https://irvine.shortgrass.ca/,branch-page,https://irvine.shortgrass.ca/,2026-12-25,verified,library organisation site shows the name and town
+AB/jasper-place-edmonton,AB,jasper-place-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/jensen-lakes-library-st-albert,AB,jensen-lakes-library-st-albert,https://www.sapl.ca/hours-locations.html,system-site,https://www.sapl.ca/hours-locations.html,2026-12-25,verified,name and street address match
+AB/judith-umbach-library-calgary,AB,judith-umbach-library-calgary,https://www.calgarylibrary.ca/your-library/locations/umbach,branch-page,https://www.calgarylibrary.ca/your-library/locations/umbach,2026-12-25,verified,name and street address match
+AB/keephills-public-library-duffield,AB,keephills-public-library-duffield,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/keg-river-community-library,AB,keg-river-community-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/kehewin-cree-nation-community-library-bonnyville,AB,kehewin-cree-nation-community-library-bonnyville,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/killam-and-district-municipal-library,AB,killam-and-district-municipal-library,https://prl.ab.ca/Killam,branch-page,https://prl.ab.ca/Killam,2026-12-25,unverified,"town library mentioned, not confirmed"
+AB/kitscoty-public-library,AB,kitscoty-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/lamont-public-library,AB,lamont-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/lois-hole-callingwood-edmonton,AB,lois-hole-callingwood-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/londonderry-edmonton,AB,londonderry-edmonton,https://www.epl.ca/faq/library-cards/,system-site,https://www.epl.ca/faq/library-cards/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/louise-riley-library-calgary,AB,louise-riley-library-calgary,https://www.calgarylibrary.ca/your-library/locations/riley,branch-page,https://www.calgarylibrary.ca/your-library/locations/riley,2026-12-25,verified,name and street address match
+AB/main-branch-lethbridge,AB,main-branch-lethbridge,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/mary-c-moore-public-library-lacombe,AB,mary-c-moore-public-library-lacombe,https://prl.ab.ca/Lacombe,branch-page,https://prl.ab.ca/Lacombe,2026-12-25,verified,name and street address match
+AB/meadows-edmonton,AB,meadows-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/memorial-park-library-calgary,AB,memorial-park-library-calgary,https://www.calgarylibrary.ca/your-library/locations/mpark,branch-page,https://www.calgarylibrary.ca/your-library/locations/mpark,2026-12-25,verified,name and street address match
+AB/mill-woods-edmonton,AB,mill-woods-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/newbrook-public-library,AB,newbrook-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/nicolls-family-library-calgary,AB,nicolls-family-library-calgary,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/nose-hill-library-calgary,AB,nose-hill-library-calgary,https://www.calgarylibrary.ca/your-library/locations/nose,branch-page,https://www.calgarylibrary.ca/your-library/locations/nose,2026-12-25,verified,name and street address match
+AB/onoway-public-library,AB,onoway-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/oyen-municipal-library,AB,oyen-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/prototype-skyview-calgary,AB,prototype-skyview-calgary,https://www.calgarylibrary.ca/your-library/locations/prototype-skyview,branch-page,https://www.calgarylibrary.ca/your-library/locations/prototype-skyview,2026-12-25,verified,name and street address match
+AB/quarry-park-library-calgary,AB,quarry-park-library-calgary,https://www.calgarylibrary.ca/your-library/locations/quarry,branch-page,https://www.calgarylibrary.ca/your-library/locations/quarry,2026-12-25,verified,name and street address match
+AB/riverbend-edmonton,AB,riverbend-edmonton,https://www.epl.ca/locations/eplriv/,branch-page,https://www.epl.ca/locations/eplriv/,2026-12-25,verified,name and street address match
+AB/rocky-ridge-library-shane-homes-ymca-calgary,AB,rocky-ridge-library-shane-homes-ymca-calgary,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/saddletowne-library-calgary,AB,saddletowne-library-calgary,https://www.calgarylibrary.ca/your-library/locations/saddle,branch-page,https://www.calgarylibrary.ca/your-library/locations/saddle,2026-12-25,verified,name and street address match
+AB/sage-hill-library-calgary,AB,sage-hill-library-calgary,https://www.calgarylibrary.ca/your-library/locations/sage,branch-page,https://www.calgarylibrary.ca/your-library/locations/sage,2026-12-25,verified,name and street address match
+AB/servus-credit-union-public-library-blackfalds,AB,servus-credit-union-public-library-blackfalds,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/seton-library-calgary,AB,seton-library-calgary,https://www.calgarylibrary.ca/your-library/locations/seton,branch-page,https://www.calgarylibrary.ca/your-library/locations/seton,2026-12-25,verified,name and street address match
+AB/shawnessy-library-calgary,AB,shawnessy-library-calgary,https://www.calgarylibrary.ca/your-library/locations/shaw,branch-page,https://www.calgarylibrary.ca/your-library/locations/shaw,2026-12-25,verified,name and street address match
+AB/signal-hill-library-calgary,AB,signal-hill-library-calgary,https://www.calgarylibrary.ca/your-library/locations/sig,branch-page,https://www.calgarylibrary.ca/your-library/locations/sig,2026-12-25,verified,name and street address match
+AB/smoky-lake-municipal-library,AB,smoky-lake-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/southwood-library-calgary,AB,southwood-library-calgary,https://www.calgarylibrary.ca/your-library/locations/south,branch-page,https://www.calgarylibrary.ca/your-library/locations/south,2026-12-25,verified,name and street address match
+AB/stanley-a-milner-downtown-edmonton,AB,stanley-a-milner-downtown-edmonton,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/strathcona-edmonton,AB,strathcona-edmonton,https://www.epl.ca/interlibrary-loans/,system-site,https://www.epl.ca/interlibrary-loans/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/strathmore-municipal-library,AB,strathmore-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/swan-hills-municipal-library,AB,swan-hills-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/sylvia-hirsche-memorial-library-wrentham-public-library,AB,sylvia-hirsche-memorial-library-wrentham-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/the-crossings-branch-lethbridge,AB,the-crossings-branch-lethbridge,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/timberlands-branch-red-deer,AB,timberlands-branch-red-deer,https://rdpl.org/faq/visit/,system-site,https://rdpl.org/faq/visit/,2026-12-25,verified,name and street address match
+AB/tomahawk-public-library,AB,tomahawk-public-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/veteran-municipal-library,AB,veteran-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/viking-municipal-library,AB,viking-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/village-square-library-calgary,AB,village-square-library-calgary,https://www.calgarylibrary.ca/your-library/locations/vilsq,branch-page,https://www.calgarylibrary.ca/your-library/locations/vilsq,2026-12-25,verified,name and street address match
+AB/vilna-and-district-municipal-library,AB,vilna-and-district-municipal-library,,,,2026-12-25,not_found,not found on calgarylibrary.ca
+AB/west-henday-promenade-branch-lewis-estates-edmonton,AB,west-henday-promenade-branch-lewis-estates-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/whitemud-crossing-edmonton,AB,whitemud-crossing-edmonton,https://www.epl.ca/interlibrary-loans/,system-site,https://www.epl.ca/interlibrary-loans/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/woodcroft-westmount-edmonton,AB,woodcroft-westmount-edmonton,https://www.epl.ca/interlibrary-loans/request-form/,system-site,https://www.epl.ca/interlibrary-loans/request-form/,2026-12-25,unverified,"name seen, town and address not confirmed"
+AB/zama-city-community-library,AB,zama-city-community-library,https://mclboard.com/testimonial/anonymous-0/,branch-page,https://mclboard.com/testimonial/anonymous-0/,2026-12-25,verified,"library named in page title, town shown"
+BC/ashcroft-branch,BC,ashcroft-branch,https://ashcroftbc.ca/service/ashcroft-library/,branch-page,https://ashcroftbc.ca/service/ashcroft-library/,2026-12-25,verified,name and street address match
+BC/barriere-branch,BC,barriere-branch,,,,2026-12-25,not_found,official site not readable: 
+BC/brighouse-main-branch-richmond,BC,brighouse-main-branch-richmond,https://www.yourlibrary.ca/hours-and-locations/,system-site,https://www.yourlibrary.ca/hours-and-locations/,2026-12-25,verified,name and street address match
+BC/cambie-branch-richmond,BC,cambie-branch-richmond,https://www.yourlibrary.ca/hours-and-locations/,system-site,https://www.yourlibrary.ca/hours-and-locations/,2026-12-25,verified,name and street address match
+BC/clearwater-branch,BC,clearwater-branch,,,,2026-12-25,not_found,official site not readable: 
+BC/clinton-branch,BC,clinton-branch,,,,2026-12-25,not_found,not found on village.clinton.bc.ca
+BC/esquimalt-branch,BC,esquimalt-branch,https://gvpl.ca/branch/esquimalt,branch-page,https://gvpl.ca/branch/esquimalt,2026-12-25,verified,"library named in page title, town shown"
+BC/galiano-island-community-library,BC,galiano-island-community-library,https://sgicl.bc.libraries.coop/galiano-island/,branch-page,https://sgicl.bc.libraries.coop/galiano-island/,2026-12-25,verified,"library named in page title, town shown"
+BC/hamilton-community-centre-richmond,BC,hamilton-community-centre-richmond,https://www.yourlibrary.ca/hours-and-locations/,system-site,https://www.yourlibrary.ca/hours-and-locations/,2026-12-25,verified,name and street address match
+BC/ironwood-branch-richmond,BC,ironwood-branch-richmond,https://www.yourlibrary.ca/hours-and-locations/,system-site,https://www.yourlibrary.ca/hours-and-locations/,2026-12-25,verified,name and street address match
+BC/kamloops-branch,BC,kamloops-branch,,,,2026-12-25,not_found,official site not readable: 
+BC/lytton-branch,BC,lytton-branch,https://www.lytton.ca/living-here-visiting/lytton-library,branch-page,https://www.lytton.ca/living-here-visiting/lytton-library,2026-12-25,verified,"library named in page title, town shown"
+BC/mayne-island-reading-centre-society,BC,mayne-island-reading-centre-society,https://sgicl.bc.libraries.coop/mayne-island/,branch-page,https://sgicl.bc.libraries.coop/mayne-island/,2026-12-25,verified,name and street address match
+BC/merritt-branch,BC,merritt-branch,,,,2026-12-25,not_found,not found on www.merritt.ca
+BC/mission-branch-kelowna,BC,mission-branch-kelowna,https://orl.bc.ca/library/kelowna-mission/,branch-page,https://orl.bc.ca/library/kelowna-mission/,2026-12-25,verified,name and street address match
+BC/north-kamloops-branch,BC,north-kamloops-branch,,,,2026-12-25,not_found,official site not readable: 
+BC/oyama-branch,BC,oyama-branch,,,,2026-12-25,not_found,not found on orl.bc.ca
+BC/pender-island-public-library,BC,pender-island-public-library,https://sgicl.bc.libraries.coop/pender-island/,branch-page,https://sgicl.bc.libraries.coop/pender-island/,2026-12-25,verified,name and street address match
+BC/piers-island-library-sidney,BC,piers-island-library-sidney,https://sgicl.bc.libraries.coop/piers-island/,branch-page,https://sgicl.bc.libraries.coop/piers-island/,2026-12-25,verified,"library named in page title, town shown"
+BC/rutland-branch-kelowna,BC,rutland-branch-kelowna,https://orl.bc.ca/library/kelowna-rutland/,branch-page,https://orl.bc.ca/library/kelowna-rutland/,2026-12-25,verified,name and street address match
+BC/saturna-branch-library-saturna-island,BC,saturna-branch-library-saturna-island,https://sgicl.bc.libraries.coop/saturna-island/,branch-page,https://sgicl.bc.libraries.coop/saturna-island/,2026-12-25,verified,name and street address match
+BC/steveston-branch-richmond,BC,steveston-branch-richmond,https://www.yourlibrary.ca/hours-and-locations/,system-site,https://www.yourlibrary.ca/hours-and-locations/,2026-12-25,verified,library name and town listed
+BC/tumbler-ridge-public-library,BC,tumbler-ridge-public-library,https://districtoftumblerridge.ca/p/tumbler-ridge-public-library,branch-page,https://districtoftumblerridge.ca/p/tumbler-ridge-public-library,2026-12-25,verified,name and street address match
+NS/advocate-harbour-library,NS,advocate-harbour-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,name and street address match
+NS/alean-freeman-library-greenfield,NS,alean-freeman-library-greenfield,https://www.southshorepubliclibraries.ca/venue/alean-freeman-library/,branch-page,https://www.southshorepubliclibraries.ca/venue/alean-freeman-library/,2026-12-25,verified,name and street address match
+NS/alexander-doyle-public-library-mabou,NS,alexander-doyle-public-library-mabou,https://ecrl.ca/locations/mabou-alexander-doyle-public-library/,branch-page,https://ecrl.ca/locations/mabou-alexander-doyle-public-library/,2026-12-25,verified,name and street address match
+NS/annapolis-royal-library,NS,annapolis-royal-library,https://valleylibrary.ca/branches/annapolis-royal-library/,branch-page,https://valleylibrary.ca/branches/annapolis-royal-library/,2026-12-25,verified,name and street address match
+NS/annapolis-valley-regional-library-hq-berwick,NS,annapolis-valley-regional-library-hq-berwick,https://valleylibrary.ca/,branch-page,https://valleylibrary.ca/,2026-12-25,verified,name and street address match
+NS/antigonish-town-county-public-library,NS,antigonish-town-county-public-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/baddeck-public-library,NS,baddeck-public-library,https://cbrl.ca/baddeck/,branch-page,https://cbrl.ca/baddeck/,2026-12-25,verified,name and street address match
+NS/barrington-municipal-library-barrington-passage,NS,barrington-municipal-library-barrington-passage,https://westerncounties.ca/location/barrington-passage/,branch-page,https://westerncounties.ca/location/barrington-passage/,2026-12-25,verified,name and street address match
+NS/bridgetown-area-library,NS,bridgetown-area-library,https://valleylibrary.ca/branches/bridgetown-area-library/,branch-page,https://valleylibrary.ca/branches/bridgetown-area-library/,2026-12-25,verified,name and street address match
+NS/canso-library,NS,canso-library,https://ecrl.ca/locations/canso-public-library/,branch-page,https://ecrl.ca/locations/canso-public-library/,2026-12-25,verified,name and street address match
+NS/cape-breton-regional-library-sydney,NS,cape-breton-regional-library-sydney,https://cbrl.ca/,branch-page,https://cbrl.ca/,2026-12-25,verified,name and street address match
+NS/clark-s-harbour-library-clarks-harbour,NS,clark-s-harbour-library-clarks-harbour,https://westerncounties.ca/location/clarks-harbour/,branch-page,https://westerncounties.ca/location/clarks-harbour/,2026-12-25,verified,name and street address match
+NS/colchester-east-hants-public-library-truro,NS,colchester-east-hants-public-library-truro,https://www.lovemylibrary.ca/contact-us/,branch-page,https://www.lovemylibrary.ca/contact-us/,2026-12-25,verified,name and street address match
+NS/cumberland-public-libraries-amherst,NS,cumberland-public-libraries-amherst,https://www.cumberlandpubliclibraries.ca/,branch-page,https://www.cumberlandpubliclibraries.ca/,2026-12-25,verified,name and street address match
+NS/cyril-ward-memorial-library-guysborough,NS,cyril-ward-memorial-library-guysborough,https://ecrl.ca/locations/guysborough-cyril-ward-memorial-public-library/,branch-page,https://ecrl.ca/locations/guysborough-cyril-ward-memorial-public-library/,2026-12-25,verified,name and street address match
+NS/dominion-public-library,NS,dominion-public-library,https://cbrl.ca/dominion/,branch-page,https://cbrl.ca/dominion/,2026-12-25,verified,name and street address match
+NS/dr-frank-w-morse-memorial-library-lawrencetown,NS,dr-frank-w-morse-memorial-library-lawrencetown,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/drs-coady-tompkins-memorial-library-margaree-forks,NS,drs-coady-tompkins-memorial-library-margaree-forks,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/eastern-counties-regional-library-mulgrave,NS,eastern-counties-regional-library-mulgrave,https://ecrl.ca,branch-page,https://ecrl.ca,2026-12-25,verified,name and street address match
+NS/elmsdale-library,NS,elmsdale-library,https://www.lovemylibrary.ca/branch/elmsdale/,branch-page,https://www.lovemylibrary.ca/branch/elmsdale/,2026-12-25,verified,name and street address match
+NS/florence-public-library,NS,florence-public-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/glace-bay-public-library,NS,glace-bay-public-library,https://cbrl.ca/glacebay/,branch-page,https://cbrl.ca/glacebay/,2026-12-25,verified,"library named in page title, town shown"
+NS/hantsport-public-library,NS,hantsport-public-library,https://valleylibrary.ca/branches/hantsport-isabel-roy-jodrey-memorial-library/,branch-page,https://valleylibrary.ca/branches/hantsport-isabel-roy-jodrey-memorial-library/,2026-12-25,verified,name and street address match
+NS/isaiah-w-wilson-memorial-library-digby,NS,isaiah-w-wilson-memorial-library-digby,https://westerncounties.ca/location/digby/,system-site,https://westerncounties.ca/location/digby/,2026-12-25,verified,name and street address match
+NS/izaak-walton-killam-memorial-library-yarmouth,NS,izaak-walton-killam-memorial-library-yarmouth,https://westerncounties.ca/branch-locations/,system-site,https://westerncounties.ca/branch-locations/,2026-12-25,verified,name and street address match
+NS/kentville-library,NS,kentville-library,https://valleylibrary.ca/branches/kentville-library/,branch-page,https://valleylibrary.ca/branches/kentville-library/,2026-12-25,verified,name and street address match
+NS/kingston-library,NS,kingston-library,https://valleylibrary.ca/branches/kingston-library/,branch-page,https://valleylibrary.ca/branches/kingston-library/,2026-12-25,verified,name and street address match
+NS/lillian-benham-library-lockeport,NS,lillian-benham-library-lockeport,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/lunenburg-library,NS,lunenburg-library,https://www.southshorepubliclibraries.ca/venue/lunenburg-library/,branch-page,https://www.southshorepubliclibraries.ca/venue/lunenburg-library/,2026-12-25,verified,name and street address match
+NS/main-a-dieu-library,NS,main-a-dieu-library,https://cbrl.ca/mainadieu/,branch-page,https://cbrl.ca/mainadieu/,2026-12-25,verified,name and street address match
+NS/margaret-hennigar-public-library-bridgewater,NS,margaret-hennigar-public-library-bridgewater,https://www.southshorepubliclibraries.ca/venue/margaret-hennigar-public-library/,branch-page,https://www.southshorepubliclibraries.ca/venue/margaret-hennigar-public-library/,2026-12-25,verified,name and street address match
+NS/martha-hollett-memorial-library-sydney-mines,NS,martha-hollett-memorial-library-sydney-mines,https://cbrl.ca/locations/,system-site,https://cbrl.ca/locations/,2026-12-25,verified,name and street address match
+NS/mckay-memorial-library-shelburne,NS,mckay-memorial-library-shelburne,https://westerncounties.ca/branch-locations/,system-site,https://westerncounties.ca/branch-locations/,2026-12-25,verified,name and street address match
+NS/mount-uniacke-library,NS,mount-uniacke-library,https://www.lovemylibrary.ca/branch/mount-uniacke/,branch-page,https://www.lovemylibrary.ca/branch/mount-uniacke/,2026-12-25,verified,name and street address match
+NS/new-glasgow-public-library,NS,new-glasgow-public-library,http://www.parl.ns.ca/locations/newglasgow.php,branch-page,http://www.parl.ns.ca/locations/newglasgow.php,2026-12-25,verified,"library named in page title, town shown"
+NS/new-waterford-public-library,NS,new-waterford-public-library,https://cbrl.ca/newwaterford/,branch-page,https://cbrl.ca/newwaterford/,2026-12-25,verified,name and street address match
+NS/oxford-library,NS,oxford-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,library listed for this town
+NS/parrsboro-library,NS,parrsboro-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,name and street address match
+NS/petit-de-grat-library,NS,petit-de-grat-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/pictou-public-library,NS,pictou-public-library,http://www.parl.ns.ca,branch-page,http://www.parl.ns.ca,2026-12-25,verified,"library named in page title, town shown"
+NS/port-hawkesbury-library,NS,port-hawkesbury-library,https://ecrl.ca/locations/port-hawkesbury/,branch-page,https://ecrl.ca/locations/port-hawkesbury/,2026-12-25,verified,name and street address match
+NS/port-hood-library,NS,port-hood-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/pubnico-library,NS,pubnico-library,https://westerncounties.ca/location/pubnico/,branch-page,https://westerncounties.ca/location/pubnico/,2026-12-25,verified,"library named in page title, town shown"
+NS/pugwash-library,NS,pugwash-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,library listed for this town
+NS/river-hebert-miners-memorial-library,NS,river-hebert-miners-memorial-library,,,,2026-12-25,not_found,not found on www.valleylibrary.ca
+NS/river-john-public-library,NS,river-john-public-library,http://www.parl.ns.ca/locations/riverjohn.php,branch-page,http://www.parl.ns.ca/locations/riverjohn.php,2026-12-25,verified,name and street address match
+NS/rosa-m-harvey-middleton-area-library,NS,rosa-m-harvey-middleton-area-library,https://valleylibrary.ca/branches/middleton-rosa-m-harvey-middleton-area-library/,branch-page,https://valleylibrary.ca/branches/middleton-rosa-m-harvey-middleton-area-library/,2026-12-25,verified,name and street address match
+NS/senator-ambroise-h-comeau-memorial-library-meteghan,NS,senator-ambroise-h-comeau-memorial-library-meteghan,https://westerncounties.ca/,system-site,https://westerncounties.ca/,2026-12-25,verified,library name and town listed
+NS/sherbrooke-library,NS,sherbrooke-library,https://ecrl.ca/locations/sherbrooke-public-library/,branch-page,https://ecrl.ca/locations/sherbrooke-public-library/,2026-12-25,verified,name and street address match
+NS/springhill-miners-memorial-library,NS,springhill-miners-memorial-library,https://www.cumberlandpubliclibraries.ca/locations/,system-site,https://www.cumberlandpubliclibraries.ca/locations/,2026-12-25,verified,name and street address match
+NS/st-peter-s-library-st-peters,NS,st-peter-s-library-st-peters,https://ecrl.ca/locations/st-peters-public-library/,branch-page,https://ecrl.ca/locations/st-peters-public-library/,2026-12-25,verified,"library named in page title, town shown"
+NS/stellarton-public-library,NS,stellarton-public-library,http://www.parl.ns.ca/locations/stellarton.php,branch-page,http://www.parl.ns.ca/locations/stellarton.php,2026-12-25,verified,name and street address match
+NS/stewiacke-library,NS,stewiacke-library,https://www.lovemylibrary.ca/branch/stewiacke/,branch-page,https://www.lovemylibrary.ca/branch/stewiacke/,2026-12-25,verified,name and street address match
+NS/tatamagouche-library,NS,tatamagouche-library,https://www.lovemylibrary.ca/branch/tatamagouche/,branch-page,https://www.lovemylibrary.ca/branch/tatamagouche/,2026-12-25,verified,name and street address match
+NS/thomas-h-raddall-library-liverpool,NS,thomas-h-raddall-library-liverpool,https://www.southshorepubliclibraries.ca/venue/thomas-h-raddall-library/,branch-page,https://www.southshorepubliclibraries.ca/venue/thomas-h-raddall-library/,2026-12-25,verified,"library named in page title, town shown"
+NS/tompkins-memorial-library-reserve-mines,NS,tompkins-memorial-library-reserve-mines,https://cbrl.ca/locations/,system-site,https://cbrl.ca/locations/,2026-12-25,verified,name and street address match
+NS/trenton-public-library,NS,trenton-public-library,http://www.parl.ns.ca/locations/trenton.php,branch-page,http://www.parl.ns.ca/locations/trenton.php,2026-12-25,verified,"library named in page title, town shown"
+NS/victoria-north-regional-library-ingonish,NS,victoria-north-regional-library-ingonish,https://cbrl.ca/organizer/victoria-north-regional-library-ingonish/,branch-page,https://cbrl.ca/organizer/victoria-north-regional-library-ingonish/,2026-12-25,verified,"library named in page title, town shown"
+NS/w-w-lewis-memorial-library-louisbourg,NS,w-w-lewis-memorial-library-louisbourg,https://cbrl.ca/locations/,system-site,https://cbrl.ca/locations/,2026-12-25,verified,name and street address match
+NS/westport-library,NS,westport-library,https://westerncounties.ca/location/westport-library/,branch-page,https://westerncounties.ca/location/westport-library/,2026-12-25,verified,name and street address match
+NS/westville-public-library,NS,westville-public-library,http://www.parl.ns.ca/locations/westville.php,branch-page,http://www.parl.ns.ca/locations/westville.php,2026-12-25,verified,name and street address match
+NS/weymouth-waterfront-library,NS,weymouth-waterfront-library,https://westerncounties.ca/branch-locations/,system-site,https://westerncounties.ca/branch-locations/,2026-12-25,verified,name and street address match
+NS/wilfred-oram-centennial-library-north-sydney,NS,wilfred-oram-centennial-library-north-sydney,https://cbrl.ca/location/wilfred-oram-centennial-library/,branch-page,https://cbrl.ca/location/wilfred-oram-centennial-library/,2026-12-25,verified,name and street address match
+NS/windsor-regional-library,NS,windsor-regional-library,https://valleylibrary.ca/branches/windsor-regional-library/,branch-page,https://valleylibrary.ca/branches/windsor-regional-library/,2026-12-25,verified,name and street address match
+NS/wolfville-memorial-library,NS,wolfville-memorial-library,https://valleylibrary.ca/branches/wolfville-memorial-library/,branch-page,https://valleylibrary.ca/branches/wolfville-memorial-library/,2026-12-25,verified,name and street address match
+QC/biblio-la-source-saint-hubert-de-riviere-du-loup,QC,biblio-la-source-saint-hubert-de-riviere-du-loup,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-alma-durand-saint-michel-du-squatec,QC,bibliotheque-alma-durand-saint-michel-du-squatec,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-d-aguanish,QC,bibliotheque-d-aguanish,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-d-alleyn-et-cawood,QC,bibliotheque-d-alleyn-et-cawood,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-d-aston-jonction,QC,bibliotheque-d-aston-jonction,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-d-auclair,QC,bibliotheque-d-auclair,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-d-esprit-saint,QC,bibliotheque-d-esprit-saint,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-d-essipit,QC,bibliotheque-d-essipit,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-aumond,QC,bibliotheque-de-aumond,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-baie-des-sables,QC,bibliotheque-de-baie-des-sables,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-baie-du-febvre,QC,bibliotheque-de-baie-du-febvre,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-baie-johan-beetz,QC,bibliotheque-de-baie-johan-beetz,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-baie-trinite,QC,bibliotheque-de-baie-trinite,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-batiscan,QC,bibliotheque-de-batiscan,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-berthierville,QC,bibliotheque-de-berthierville,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-berthierville-la-visitation-de-l-ile-dupas,QC,bibliotheque-de-berthierville-la-visitation-de-l-ile-dupas,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-biencourt,QC,bibliotheque-de-biencourt,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-blanc-sablon,QC,bibliotheque-de-blanc-sablon,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-blue-sea,QC,bibliotheque-de-blue-sea,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-bois-franc,QC,bibliotheque-de-bois-franc,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-bouchette,QC,bibliotheque-de-bouchette,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-bristol,QC,bibliotheque-de-bristol,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-cabano,QC,bibliotheque-de-cabano,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-causapscal,QC,bibliotheque-de-causapscal,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-champlain,QC,bibliotheque-de-champlain,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-charette-armance-samson,QC,bibliotheque-de-charette-armance-samson,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-cheneville-lac-simon,QC,bibliotheque-de-cheneville-lac-simon,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-chesterville,QC,bibliotheque-de-chesterville,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-chevery-cote-nord-du-golfe-du-saint-laurent,QC,bibliotheque-de-chevery-cote-nord-du-golfe-du-saint-laurent,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-chute-aux-outardes,QC,bibliotheque-de-chute-aux-outardes,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-colombier,QC,bibliotheque-de-colombier,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-crabtree-micheline-dalpe,QC,bibliotheque-de-crabtree-micheline-dalpe,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-daveluyville,QC,bibliotheque-de-daveluyville,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-daveluyville-maddington,QC,bibliotheque-de-daveluyville-maddington,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-deschaillons-sur-saint-laurent,QC,bibliotheque-de-deschaillons-sur-saint-laurent,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-duhamel,QC,bibliotheque-de-duhamel,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-durham-sud,QC,bibliotheque-de-durham-sud,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-fassett-notre-dame-de-bonsecours,QC,bibliotheque-de-fassett-notre-dame-de-bonsecours,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-forestville,QC,bibliotheque-de-forestville,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-fortierville,QC,bibliotheque-de-fortierville,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-franquelin,QC,bibliotheque-de-franquelin,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-godbout,QC,bibliotheque-de-godbout,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-gracefield,QC,bibliotheque-de-gracefield,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-grand-metis,QC,bibliotheque-de-grand-metis,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-grand-remous,QC,bibliotheque-de-grand-remous,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-grandes-piles-line-blanchette,QC,bibliotheque-de-grandes-piles-line-blanchette,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-ham-nord,QC,bibliotheque-de-ham-nord,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-havre-saint-pierre,QC,bibliotheque-de-havre-saint-pierre,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-herouxville-la-source,QC,bibliotheque-de-herouxville-la-source,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-inverness-henriette-bouffard-poulin,QC,bibliotheque-de-inverness-henriette-bouffard-poulin,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-kamouraska,QC,bibliotheque-de-kamouraska,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-kazabazua,QC,bibliotheque-de-kazabazua,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-kingsey-falls,QC,bibliotheque-de-kingsey-falls,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-l-ile-d-anticosti,QC,bibliotheque-de-l-ile-d-anticosti,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-l-ile-du-grand-calumet,QC,bibliotheque-de-l-ile-du-grand-calumet,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-l-isle-aux-allumettes-sheenboro,QC,bibliotheque-de-l-isle-aux-allumettes-sheenboro,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-l-isle-verte,QC,bibliotheque-de-l-isle-verte,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-la-pocatiere,QC,bibliotheque-de-la-pocatiere,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-la-redemption,QC,bibliotheque-de-la-redemption,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-la-tabatiere-gros-mecatina,QC,bibliotheque-de-la-tabatiere-gros-mecatina,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-la-trinite-des-monts,QC,bibliotheque-de-la-trinite-des-monts,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-lac-au-saumon,QC,bibliotheque-de-lac-au-saumon,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-lac-aux-sables-rita-brouillette,QC,bibliotheque-de-lac-aux-sables-rita-brouillette,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-lac-des-plages,QC,bibliotheque-de-lac-des-plages,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-lac-edouard-marie-desbiens,QC,bibliotheque-de-lac-edouard-marie-desbiens,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-laurierville,QC,bibliotheque-de-laurierville,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-lejeune,QC,bibliotheque-de-lejeune,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-lemieux,QC,bibliotheque-de-lemieux,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-les-bergeronnes,QC,bibliotheque-de-les-bergeronnes,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-les-escoumins,QC,bibliotheque-de-les-escoumins,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-les-mechins,QC,bibliotheque-de-les-mechins,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-longue-pointe-de-mingan,QC,bibliotheque-de-longue-pointe-de-mingan,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-longue-rive,QC,bibliotheque-de-longue-rive,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-low,QC,bibliotheque-de-low,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-luceville-sainte-luce,QC,bibliotheque-de-luceville-sainte-luce,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-lyster-graziella-ouellet,QC,bibliotheque-de-lyster-graziella-ouellet,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-maniwaki-deleage-egan-sud,QC,bibliotheque-de-maniwaki-deleage-egan-sud,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-manseau-fleurette-lavoie,QC,bibliotheque-de-manseau-fleurette-lavoie,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-mansfield-et-pontefract-fort-coulonge,QC,bibliotheque-de-mansfield-et-pontefract-fort-coulonge,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-maskinonge-noella-livernoche,QC,bibliotheque-de-maskinonge-noella-livernoche,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-mayo,QC,bibliotheque-de-mayo,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-messines,QC,bibliotheque-de-messines,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-metis-sur-mer,QC,bibliotheque-de-metis-sur-mer,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-mont-carmel,QC,bibliotheque-de-mont-carmel,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-montcerf-lytton,QC,bibliotheque-de-montcerf-lytton,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-montebello,QC,bibliotheque-de-montebello,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-montpellier,QC,bibliotheque-de-montpellier,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-mulgrave-et-derry,QC,bibliotheque-de-mulgrave-et-derry,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-namur,QC,bibliotheque-de-namur,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-natashquan,QC,bibliotheque-de-natashquan,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-notre-dame-de-ham,QC,bibliotheque-de-notre-dame-de-ham,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-notre-dame-de-la-paix,QC,bibliotheque-de-notre-dame-de-la-paix,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-notre-dame-de-la-salette,QC,bibliotheque-de-notre-dame-de-la-salette,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-notre-dame-de-montauban,QC,bibliotheque-de-notre-dame-de-montauban,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-notre-dame-des-sept-douleurs,QC,bibliotheque-de-notre-dame-des-sept-douleurs,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-notre-dame-du-lac,QC,bibliotheque-de-notre-dame-du-lac,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-notre-dame-du-portage,QC,bibliotheque-de-notre-dame-du-portage,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-odanak,QC,bibliotheque-de-odanak,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-opitciwan-obedjiwan,QC,bibliotheque-de-opitciwan-obedjiwan,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-otter-lake,QC,bibliotheque-de-otter-lake,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-packington,QC,bibliotheque-de-packington,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-padoue,QC,bibliotheque-de-padoue,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-pakua-shipi-pakuashipi,QC,bibliotheque-de-pakua-shipi-pakuashipi,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-papineauville-lochaber,QC,bibliotheque-de-papineauville-lochaber,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-parisville-des-grands-champs,QC,bibliotheque-de-parisville-des-grands-champs,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-pierreville-jean-luc-precourt,QC,bibliotheque-de-pierreville-jean-luc-precourt,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-plaisance,QC,bibliotheque-de-plaisance,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-pointe-aux-outardes,QC,bibliotheque-de-pointe-aux-outardes,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-pointe-lebel,QC,bibliotheque-de-pointe-lebel,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-portneuf-sur-mer,QC,bibliotheque-de-portneuf-sur-mer,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-price,QC,bibliotheque-de-price,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-ragueneau,QC,bibliotheque-de-ragueneau,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-ripon,QC,bibliotheque-de-ripon,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-riviere-au-tonnerre,QC,bibliotheque-de-riviere-au-tonnerre,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-riviere-bleue,QC,bibliotheque-de-riviere-bleue,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-riviere-ouelle,QC,bibliotheque-de-riviere-ouelle,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-riviere-saint-jean,QC,bibliotheque-de-riviere-saint-jean,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-riviere-saint-paul-bonne-esperance,QC,bibliotheque-de-riviere-saint-paul-bonne-esperance,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-sacre-coeur,QC,bibliotheque-de-sacre-coeur,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-saint-adelphe-roger-fontaine,QC,bibliotheque-de-saint-adelphe-roger-fontaine,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-alexandre-saint-alexandre-de-kamouraska,QC,bibliotheque-de-saint-alexandre-saint-alexandre-de-kamouraska,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-saint-alexis-des-monts-leopold-bellemare,QC,bibliotheque-de-saint-alexis-des-monts-leopold-bellemare,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-alexis-diane-lavallee,QC,bibliotheque-de-saint-alexis-diane-lavallee,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-alphonse-rodriguez-docteur-jacques-olivier,QC,bibliotheque-de-saint-alphonse-rodriguez-docteur-jacques-olivier,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-andre,QC,bibliotheque-de-saint-andre,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-andre-avellin,QC,bibliotheque-de-saint-andre-avellin,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-saint-antonin,QC,bibliotheque-de-saint-antonin,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-arsene,QC,bibliotheque-de-saint-arsene,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-athanase,QC,bibliotheque-de-saint-athanase,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-augustin,QC,bibliotheque-de-saint-augustin,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-saint-barnabe,QC,bibliotheque-de-saint-barnabe,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-bonaventure-desjardins,QC,bibliotheque-de-saint-bonaventure-desjardins,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-bonaventure-saint-pie-de-guire,QC,bibliotheque-de-saint-bonaventure-saint-pie-de-guire,https://reseaubibliocqlm.qc.ca/publications/laureat-2022-construction-et-agrandissement-de-bibliotheques-publiques-moins-de-5-000-habitants-bibliotheque-municipale-desjardins-de-la-municipalite-de-saint-bonaventure/,branch-page,https://reseaubibliocqlm.qc.ca/publications/laureat-2022-construction-et-agrandissement-de-bibliotheques-publiques-moins-de-5-000-habitants-bibliotheque-municipale-desjardins-de-la-municipalite-de-saint-bonaventure/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-saint-celestin-claude-bouchard,QC,bibliotheque-de-saint-celestin-claude-bouchard,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-charles-garnier,QC,bibliotheque-de-saint-charles-garnier,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-clement,QC,bibliotheque-de-saint-clement,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-cleophas,QC,bibliotheque-de-saint-cleophas,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-come,QC,bibliotheque-de-saint-come,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-cuthbert-adelard-lambert,QC,bibliotheque-de-saint-cuthbert-adelard-lambert,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-cyprien,QC,bibliotheque-de-saint-cyprien,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-cyrille-de-wendover,QC,bibliotheque-de-saint-cyrille-de-wendover,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-damase,QC,bibliotheque-de-saint-damase,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-damien,QC,bibliotheque-de-saint-damien,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-denis,QC,bibliotheque-de-saint-denis,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-didace-louis-edmond-hamelin,QC,bibliotheque-de-saint-didace-louis-edmond-hamelin,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library name and town listed
+QC/bibliotheque-de-saint-donat,QC,bibliotheque-de-saint-donat,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-edouard-de-maskinonge-saint-edouard-de-maskinong,QC,bibliotheque-de-saint-edouard-de-maskinonge-saint-edouard-de-maskinong,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-elie-de-caxton-bibliothelie-saint-elie-de-caxton,QC,bibliotheque-de-saint-elie-de-caxton-bibliothelie-saint-elie-de-caxton,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-eloi,QC,bibliotheque-de-saint-eloi,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-elzear-saint-elzear-de-temiscouata,QC,bibliotheque-de-saint-elzear-saint-elzear-de-temiscouata,https://www.reseaubibliobsl.qc.ca/nip-biblio/,system-site,https://www.reseaubibliobsl.qc.ca/nip-biblio/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-saint-emile-de-suffolk,QC,bibliotheque-de-saint-emile-de-suffolk,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-saint-epiphane,QC,bibliotheque-de-saint-epiphane,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-esprit-alice-parizeau,QC,bibliotheque-de-saint-esprit-alice-parizeau,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,branch-page,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,2026-12-25,verified,"library named in page title, town shown"
+QC/bibliotheque-de-saint-esprit-alice-parizeau-saint-roch-ouest,QC,bibliotheque-de-saint-esprit-alice-parizeau-saint-roch-ouest,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,branch-page,https://biblietcie.ca/activite/club-eco-de-saint-esprit-2/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-saint-etienne-des-gres-saint-etienne-des-gres,QC,bibliotheque-de-saint-etienne-des-gres-saint-etienne-des-gres,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-eugene,QC,bibliotheque-de-saint-eugene,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-eugene-de-ladriere,QC,bibliotheque-de-saint-eugene-de-ladriere,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-eusebe,QC,bibliotheque-de-saint-eusebe,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-fabien,QC,bibliotheque-de-saint-fabien,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-felix-de-kingsey-irene-roy-lebel,QC,bibliotheque-de-saint-felix-de-kingsey-irene-roy-lebel,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-ferdinand-onil-garneau,QC,bibliotheque-de-saint-ferdinand-onil-garneau,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-francois-xavier-de-viger,QC,bibliotheque-de-saint-francois-xavier-de-viger,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-gabriel-au-fil-des-pages,QC,bibliotheque-de-saint-gabriel-au-fil-des-pages,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-gabriel-au-fil-des-pages-saint-gabriel-de-brando,QC,bibliotheque-de-saint-gabriel-au-fil-des-pages-saint-gabriel-de-brando,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,unverified,"name seen, town and address not confirmed"
+QC/bibliotheque-de-saint-gabriel-lalemant,QC,bibliotheque-de-saint-gabriel-lalemant,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-georges-de-cacouna,QC,bibliotheque-de-saint-georges-de-cacouna,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-germain,QC,bibliotheque-de-saint-germain,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-germain-de-grantham-le-signet,QC,bibliotheque-de-saint-germain-de-grantham-le-signet,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-guillaume,QC,bibliotheque-de-saint-guillaume,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-honore-de-temiscouata,QC,bibliotheque-de-saint-honore-de-temiscouata,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-ignace-de-loyola-rejean-ducharme,QC,bibliotheque-de-saint-ignace-de-loyola-rejean-ducharme,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-jean-de-dieu,QC,bibliotheque-de-saint-jean-de-dieu,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-jean-de-la-lande,QC,bibliotheque-de-saint-jean-de-la-lande,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-jean-de-matha-louis-landry,QC,bibliotheque-de-saint-jean-de-matha-louis-landry,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-joseph-de-kamouraska,QC,bibliotheque-de-saint-joseph-de-kamouraska,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-joseph-de-lepage,QC,bibliotheque-de-saint-joseph-de-lepage,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-juste-du-lac,QC,bibliotheque-de-saint-juste-du-lac,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-justin,QC,bibliotheque-de-saint-justin,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-leon-le-grand,QC,bibliotheque-de-saint-leon-le-grand,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-leonard-d-aston-lucille-m-desmarais,QC,bibliotheque-de-saint-leonard-d-aston-lucille-m-desmarais,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-liguori,QC,bibliotheque-de-saint-liguori,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-louis-de-blandford,QC,bibliotheque-de-saint-louis-de-blandford,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-louis-du-ha-ha,QC,bibliotheque-de-saint-louis-du-ha-ha,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-luc-de-vincennes,QC,bibliotheque-de-saint-luc-de-vincennes,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-marc-du-lac-long,QC,bibliotheque-de-saint-marc-du-lac-long,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-marcellin,QC,bibliotheque-de-saint-marcellin,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-mathieu-de-rioux,QC,bibliotheque-de-saint-mathieu-de-rioux,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-mathieu-du-parc-micheline-h-gelinas,QC,bibliotheque-de-saint-mathieu-du-parc-micheline-h-gelinas,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-maurice,QC,bibliotheque-de-saint-maurice,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-medard,QC,bibliotheque-de-saint-medard,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-michel-des-saints-antonio-saint-georges,QC,bibliotheque-de-saint-michel-des-saints-antonio-saint-georges,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-modeste,QC,bibliotheque-de-saint-modeste,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-narcisse-gerard-desrosiers,QC,bibliotheque-de-saint-narcisse-gerard-desrosiers,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-noel,QC,bibliotheque-de-saint-noel,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-norbert-d-arthabaska,QC,bibliotheque-de-saint-norbert-d-arthabaska,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-norbert-ulbadine-dauphin,QC,bibliotheque-de-saint-norbert-ulbadine-dauphin,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-pacome,QC,bibliotheque-de-saint-pacome,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-pascal,QC,bibliotheque-de-saint-pascal,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-paul-de-la-croix,QC,bibliotheque-de-saint-paul-de-la-croix,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-paulin-jeannine-julien,QC,bibliotheque-de-saint-paulin-jeannine-julien,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-philippe-de-neri,QC,bibliotheque-de-saint-philippe-de-neri,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-pierre-les-becquets-raymond-dion,QC,bibliotheque-de-saint-pierre-les-becquets-raymond-dion,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-prosper-livresque,QC,bibliotheque-de-saint-prosper-livresque,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-raphael-d-albertville,QC,bibliotheque-de-saint-raphael-d-albertville,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-roch-de-mekinac,QC,bibliotheque-de-saint-roch-de-mekinac,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-samuel,QC,bibliotheque-de-saint-samuel,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-severe-denise-l-noel,QC,bibliotheque-de-saint-severe-denise-l-noel,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-severin,QC,bibliotheque-de-saint-severin,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-simon,QC,bibliotheque-de-saint-simon,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-sixte-lochaber-partie-ouest,QC,bibliotheque-de-saint-sixte-lochaber-partie-ouest,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-saint-stanislas-emilie-bordeleau,QC,bibliotheque-de-saint-stanislas-emilie-bordeleau,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-sulpice,QC,bibliotheque-de-saint-sulpice,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-sylvere,QC,bibliotheque-de-saint-sylvere,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-thomas-jacqueline-plante,QC,bibliotheque-de-saint-thomas-jacqueline-plante,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-saint-tite-marielle-brouillette,QC,bibliotheque-de-saint-tite-marielle-brouillette,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-valere-helene-p-hebert,QC,bibliotheque-de-saint-valere-helene-p-hebert,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-valerien,QC,bibliotheque-de-saint-valerien,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-vianney,QC,bibliotheque-de-saint-vianney,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-saint-wenceslas-jeanne-hebert,QC,bibliotheque-de-saint-wenceslas-jeanne-hebert,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-zenon-daniele-bruneau,QC,bibliotheque-de-saint-zenon-daniele-bruneau,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saint-zephirin-de-courval,QC,bibliotheque-de-saint-zephirin-de-courval,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-angele-de-merici,QC,bibliotheque-de-sainte-angele-de-merici,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-angele-de-premont,QC,bibliotheque-de-sainte-angele-de-premont,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-anne-de-la-perade-armand-goulet,QC,bibliotheque-de-sainte-anne-de-la-perade-armand-goulet,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-beatrix,QC,bibliotheque-de-sainte-beatrix,https://biblietcie.ca,system-site,https://biblietcie.ca,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-brigitte-des-saults,QC,bibliotheque-de-sainte-brigitte-des-saults,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-cecile-de-levrard-lise-bergevin-ducharme,QC,bibliotheque-de-sainte-cecile-de-levrard-lise-bergevin-ducharme,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-clotilde-de-horton,QC,bibliotheque-de-sainte-clotilde-de-horton,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-emelie-de-l-energie,QC,bibliotheque-de-sainte-emelie-de-l-energie,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-eulalie,QC,bibliotheque-de-sainte-eulalie,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-felicite,QC,bibliotheque-de-sainte-felicite,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-flavie,QC,bibliotheque-de-sainte-flavie,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-florence,QC,bibliotheque-de-sainte-florence,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-francoise,QC,bibliotheque-de-sainte-francoise,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-francoise-2,QC,bibliotheque-de-sainte-francoise-2,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-genevieve-de-batiscan-clement-marchand,QC,bibliotheque-de-sainte-genevieve-de-batiscan-clement-marchand,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-genevieve-de-berthier-leo-paul-desrosiers,QC,bibliotheque-de-sainte-genevieve-de-berthier-leo-paul-desrosiers,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-helene,QC,bibliotheque-de-sainte-helene,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-helene-de-chester-chester-est,QC,bibliotheque-de-sainte-helene-de-chester-chester-est,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-luce,QC,bibliotheque-de-sainte-luce,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-marcelline-de-kildare,QC,bibliotheque-de-sainte-marcelline-de-kildare,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-marguerite,QC,bibliotheque-de-sainte-marguerite,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-marie-de-blandford,QC,bibliotheque-de-sainte-marie-de-blandford,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-marie-salome,QC,bibliotheque-de-sainte-marie-salome,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-monique,QC,bibliotheque-de-sainte-monique,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-paule,QC,bibliotheque-de-sainte-paule,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-perpetue,QC,bibliotheque-de-sainte-perpetue,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-rita,QC,bibliotheque-de-sainte-rita,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-sainte-seraphine,QC,bibliotheque-de-sainte-seraphine,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-sophie-de-levrard,QC,bibliotheque-de-sainte-sophie-de-levrard,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-sainte-thecle,QC,bibliotheque-de-sainte-thecle,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sainte-therese-de-la-gatineau,QC,bibliotheque-de-sainte-therese-de-la-gatineau,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-sainte-ursule-c-j-magnan,QC,bibliotheque-de-sainte-ursule-c-j-magnan,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-saints-martyrs-canadiens,QC,bibliotheque-de-saints-martyrs-canadiens,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-sayabec,QC,bibliotheque-de-sayabec,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-shawville-clarendon,QC,bibliotheque-de-shawville-clarendon,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-st-adelme-saint-adelme,QC,bibliotheque-de-st-adelme-saint-adelme,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-st-onesime-d-ixworth-saint-onesime-d-ixworth,QC,bibliotheque-de-st-onesime-d-ixworth-saint-onesime-d-ixworth,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-tadoussac,QC,bibliotheque-de-tadoussac,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-thorne,QC,bibliotheque-de-thorne,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-thurso,QC,bibliotheque-de-thurso,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-tingwick,QC,bibliotheque-de-tingwick,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-trois-pistoles,QC,bibliotheque-de-trois-pistoles,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-de-trois-rives-saint-joseph-de-mekinac,QC,bibliotheque-de-trois-rives-saint-joseph-de-mekinac,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-val-des-bois-bowman,QC,bibliotheque-de-val-des-bois-bowman,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-de-vieux-fort-bonne-esperance,QC,bibliotheque-de-vieux-fort-bonne-esperance,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+QC/bibliotheque-de-wemotaci,QC,bibliotheque-de-wemotaci,https://biblietcie.ca/ma-bibliotheque/,system-site,https://biblietcie.ca/ma-bibliotheque/,2026-12-25,verified,library listed for this town
+QC/bibliotheque-de-wickham,QC,bibliotheque-de-wickham,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-de-yamachiche-j-alide-pellerin,QC,bibliotheque-de-yamachiche-j-alide-pellerin,,,,2026-12-25,not_found,not found on reseaubibliocqlm.qc.ca
+QC/bibliotheque-des-brulots-saint-bruno-de-kamouraska,QC,bibliotheque-des-brulots-saint-bruno-de-kamouraska,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-du-lac-des-aigles,QC,bibliotheque-du-lac-des-aigles,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-elisabeth-turgeon-degelis,QC,bibliotheque-elisabeth-turgeon-degelis,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-la-bouquinerie-saint-narcisse-de-rimouski,QC,bibliotheque-la-bouquinerie-saint-narcisse-de-rimouski,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-lac-sainte-marie,QC,bibliotheque-lac-sainte-marie,,,,2026-12-25,not_found,not found on www.reseaubibliooutaouais.qc.ca
+QC/bibliotheque-le-bouquinier-saint-gabriel-de-rimouski,QC,bibliotheque-le-bouquinier-saint-gabriel-de-rimouski,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-le-grenier-aux-livres-pohenegamook,QC,bibliotheque-le-grenier-aux-livres-pohenegamook,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-st-zeon-du-lac-humqui-saint-zenon-du-lac-humqui,QC,bibliotheque-st-zeon-du-lac-humqui-saint-zenon-du-lac-humqui,,,,2026-12-25,not_found,not found on www.reseaubibliobsl.qc.ca
+QC/bibliotheque-tete-a-la-baleine-cote-nord-du-golfe-du-saint-laurent,QC,bibliotheque-tete-a-la-baleine-cote-nord-du-golfe-du-saint-laurent,,,,2026-12-25,not_found,not found on www.reseaubibliocn.qc.ca
+SK/abbey-branch-library,SK,abbey-branch-library,https://chinooklibrary.ca/branch/19,branch-page,https://chinooklibrary.ca/branch/19,2026-12-25,verified,name and street address match
+SK/aberdeen-branch-library,SK,aberdeen-branch-library,https://www.wheatland.sk.ca/branch/55,branch-page,https://www.wheatland.sk.ca/branch/55,2026-12-25,verified,"library named in page title, town shown"
+SK/abernethy-book-deposit,SK,abernethy-book-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/admiral-corner-library,SK,admiral-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/alameda-branch-library,SK,alameda-branch-library,https://southeastlibrary.ca/branch/317,branch-page,https://southeastlibrary.ca/branch/317,2026-12-25,verified,name and street address match
+SK/albert-branch-regina,SK,albert-branch-regina,https://www.reginalibrary.ca/locations/albert,branch-page,https://www.reginalibrary.ca/locations/albert,2026-12-25,verified,"library named in page title, town shown"
+SK/alex-robertson-public-library-la-ronge,SK,alex-robertson-public-library-la-ronge,https://pahkisimon.ca/ARPL,branch-page,https://pahkisimon.ca/ARPL,2026-12-25,verified,"library named in page title, town shown"
+SK/alice-turner-branch-library-saskatoon,SK,alice-turner-branch-library-saskatoon,https://saskatoonlibrary.ca/about/locations/,system-site,https://saskatoonlibrary.ca/about/locations/,2026-12-25,verified,name and street address match
+SK/alida-community-delivery-site,SK,alida-community-delivery-site,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/allan-branch-library,SK,allan-branch-library,https://pahkisimon.ca/branches,system-site,https://pahkisimon.ca/branches,2026-12-25,verified,library listed for this town
+SK/alvena-public-library,SK,alvena-public-library,https://wapitilibrary.ca/branch/260,branch-page,https://wapitilibrary.ca/branch/260,2026-12-25,verified,name and street address match
+SK/aneroid-corner-library,SK,aneroid-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/annaheim-branch-library,SK,annaheim-branch-library,https://parklandlibrary.ca/branch/104,branch-page,https://parklandlibrary.ca/branch/104,2026-12-25,verified,name and street address match
+SK/arborfield-public-library,SK,arborfield-public-library,https://wapitilibrary.ca/branch/259,branch-page,https://wapitilibrary.ca/branch/259,2026-12-25,verified,"library named in page title, town shown"
+SK/archerwill-public-library,SK,archerwill-public-library,https://wapitilibrary.ca/branch/261,branch-page,https://wapitilibrary.ca/branch/261,2026-12-25,verified,"library named in page title, town shown"
+SK/arcola-branch-library,SK,arcola-branch-library,https://southeastlibrary.ca/branch/319,branch-page,https://southeastlibrary.ca/branch/319,2026-12-25,verified,name and street address match
+SK/assiniboia-branch-library-moose-jaw,SK,assiniboia-branch-library-moose-jaw,https://palliserlibrary.ca,system-site,https://palliserlibrary.ca,2026-12-25,verified,name and street address match
+SK/avonlea-branch-library,SK,avonlea-branch-library,https://palliserlibrary.ca/branch/217,branch-page,https://palliserlibrary.ca/branch/217,2026-12-25,verified,name and street address match
+SK/ayamicikiwikamik-public-library-hector-thiboutot-community-school-sand,SK,ayamicikiwikamik-public-library-hector-thiboutot-community-school-sand,https://pahkisimon.ca/branch/199,branch-page,https://pahkisimon.ca/branch/199,2026-12-25,verified,"library named in page title, town shown"
+SK/balcarres-branch-library,SK,balcarres-branch-library,https://parklandlibrary.ca/branch/105,branch-page,https://parklandlibrary.ca/branch/105,2026-12-25,verified,name and street address match
+SK/balgonie-branch-library,SK,balgonie-branch-library,https://southeastlibrary.ca/branch/320,branch-page,https://southeastlibrary.ca/branch/320,2026-12-25,verified,name and street address match
+SK/bangor-book-deposit,SK,bangor-book-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/battleford-branch-library,SK,battleford-branch-library,https://lakelandlibrary.ca/branch/163,branch-page,https://lakelandlibrary.ca/branch/163,2026-12-25,verified,"library named in page title, town shown"
+SK/beauval-public-library-valley-view-school,SK,beauval-public-library-valley-view-school,https://pahkisimon.ca/branch/200,branch-page,https://pahkisimon.ca/branch/200,2026-12-25,verified,"library named in page title, town shown"
+SK/beechy-branch-library,SK,beechy-branch-library,https://www.wheatland.sk.ca/branch/57,branch-page,https://www.wheatland.sk.ca/branch/57,2026-12-25,verified,name and street address match
+SK/bengough-branch-library,SK,bengough-branch-library,https://southeastlibrary.ca/branch/321,branch-page,https://southeastlibrary.ca/branch/321,2026-12-25,verified,name and street address match
+SK/bethune-branch-library,SK,bethune-branch-library,https://palliserlibrary.ca/branch/219,branch-page,https://palliserlibrary.ca/branch/219,2026-12-25,verified,"library named in page title, town shown"
+SK/bienfait-branch-library,SK,bienfait-branch-library,https://southeastlibrary.ca/branch/322,branch-page,https://southeastlibrary.ca/branch/322,2026-12-25,verified,name and street address match
+SK/big-river-public-library,SK,big-river-public-library,https://wapitilibrary.ca/branch/267,branch-page,https://wapitilibrary.ca/branch/267,2026-12-25,verified,name and street address match
+SK/biggar-lionel-a-jones-library,SK,biggar-lionel-a-jones-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/birch-hills-public-library,SK,birch-hills-public-library,https://wapitilibrary.ca/branch/263,branch-page,https://wapitilibrary.ca/branch/263,2026-12-25,verified,"library named in page title, town shown"
+SK/bjorkdale-public-library,SK,bjorkdale-public-library,https://wapitilibrary.ca/branch/262,branch-page,https://wapitilibrary.ca/branch/262,2026-12-25,verified,"library named in page title, town shown"
+SK/blaine-lake-public-library,SK,blaine-lake-public-library,https://wapitilibrary.ca/branch/265,branch-page,https://wapitilibrary.ca/branch/265,2026-12-25,verified,"library named in page title, town shown"
+SK/borden-branch-library,SK,borden-branch-library,https://lakelandlibrary.ca/branch/164,branch-page,https://lakelandlibrary.ca/branch/164,2026-12-25,verified,"library named in page title, town shown"
+SK/bracken-corner-library,SK,bracken-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/bredenbury-branch-library,SK,bredenbury-branch-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/briercrest-branch-library,SK,briercrest-branch-library,https://palliserlibrary.ca/branch/218,branch-page,https://palliserlibrary.ca/branch/218,2026-12-25,verified,"library named in page title, town shown"
+SK/broadview-branch-library,SK,broadview-branch-library,https://southeastlibrary.ca/branch/323,branch-page,https://southeastlibrary.ca/branch/323,2026-12-25,verified,"library named in page title, town shown"
+SK/bruno-branch-library,SK,bruno-branch-library,https://www.wheatland.sk.ca/branch/59,branch-page,https://www.wheatland.sk.ca/branch/59,2026-12-25,verified,name and street address match
+SK/buchanan-branch-library,SK,buchanan-branch-library,https://parklandlibrary.ca/branch/107,branch-page,https://parklandlibrary.ca/branch/107,2026-12-25,verified,"library named in page title, town shown"
+SK/burstall-branch-library,SK,burstall-branch-library,https://chinooklibrary.ca/branch/20,branch-page,https://chinooklibrary.ca/branch/20,2026-12-25,verified,"library named in page title, town shown"
+SK/cabri-branch-library,SK,cabri-branch-library,https://chinooklibrary.ca/branch/24,branch-page,https://chinooklibrary.ca/branch/24,2026-12-25,verified,name and street address match
+SK/cadillac-corner-library,SK,cadillac-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/calder-branch-library,SK,calder-branch-library,https://parklandlibrary.ca/branch/109,branch-page,https://parklandlibrary.ca/branch/109,2026-12-25,verified,"library named in page title, town shown"
+SK/candle-lake-paperback-deposit,SK,candle-lake-paperback-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/canora-branch-library,SK,canora-branch-library,https://parklandlibrary.ca/branch/110,branch-page,https://parklandlibrary.ca/branch/110,2026-12-25,verified,name and street address match
+SK/canwood-public-library,SK,canwood-public-library,https://wapitilibrary.ca/branch/275,branch-page,https://wapitilibrary.ca/branch/275,2026-12-25,verified,name and street address match
+SK/carlyle-branch-library,SK,carlyle-branch-library,https://southeastlibrary.ca/branch/325,branch-page,https://southeastlibrary.ca/branch/325,2026-12-25,verified,name and street address match
+SK/carlyle-king-branch-library-saskatoon,SK,carlyle-king-branch-library-saskatoon,https://saskatoonlibrary.ca/about/locations/,system-site,https://saskatoonlibrary.ca/about/locations/,2026-12-25,verified,name and street address match
+SK/carnduff-public-library,SK,carnduff-public-library,https://southeastlibrary.ca/branch/326,branch-page,https://southeastlibrary.ca/branch/326,2026-12-25,verified,name and street address match
+SK/carrot-river-public-library,SK,carrot-river-public-library,https://wapitilibrary.ca/branch/273,branch-page,https://wapitilibrary.ca/branch/273,2026-12-25,verified,"library named in page title, town shown"
+SK/central-butte-branch-library,SK,central-butte-branch-library,https://chinooklibrary.ca/branch/21,branch-page,https://chinooklibrary.ca/branch/21,2026-12-25,verified,"library named in page title, town shown"
+SK/ceylon-community-delivery-site,SK,ceylon-community-delivery-site,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/chaplin-branch-library,SK,chaplin-branch-library,https://chinooklibrary.ca/branch/23,branch-page,https://chinooklibrary.ca/branch/23,2026-12-25,verified,"library named in page title, town shown"
+SK/chinook-regional-library-swift-current,SK,chinook-regional-library-swift-current,https://chinooklibrary.ca,branch-page,https://chinooklibrary.ca,2026-12-25,verified,"library named in page title, town shown"
+SK/choiceland-public-library,SK,choiceland-public-library,https://wapitilibrary.ca/branch/270,branch-page,https://wapitilibrary.ca/branch/270,2026-12-25,verified,name and street address match
+SK/christopher-lake-public-library,SK,christopher-lake-public-library,https://wapitilibrary.ca/branch/271,branch-page,https://wapitilibrary.ca/branch/271,2026-12-25,verified,"library named in page title, town shown"
+SK/churchbridge-branch-library,SK,churchbridge-branch-library,https://parklandlibrary.ca/branch/108,branch-page,https://parklandlibrary.ca/branch/108,2026-12-25,verified,name and street address match
+SK/cliff-wright-branch-library-saskatoon,SK,cliff-wright-branch-library-saskatoon,https://saskatoonlibrary.ca/about/locations/,system-site,https://saskatoonlibrary.ca/about/locations/,2026-12-25,verified,name and street address match
+SK/climax-branch-library-climax,SK,climax-branch-library-climax,https://chinooklibrary.ca/branch/22,branch-page,https://chinooklibrary.ca/branch/22,2026-12-25,verified,name and street address match
+SK/cochin-paperback-depository,SK,cochin-paperback-depository,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/coleville-branch-library,SK,coleville-branch-library,https://www.wheatland.sk.ca/branch/60,branch-page,https://www.wheatland.sk.ca/branch/60,2026-12-25,verified,"library named in page title, town shown"
+SK/colonsay-branch-library,SK,colonsay-branch-library,https://www.wheatland.sk.ca/branch/62,branch-page,https://www.wheatland.sk.ca/branch/62,2026-12-25,verified,"library named in page title, town shown"
+SK/connaught-branch-regina,SK,connaught-branch-regina,https://www.reginalibrary.ca/locations/connaught,branch-page,https://www.reginalibrary.ca/locations/connaught,2026-12-25,verified,name and street address match
+SK/conquest-branch-library,SK,conquest-branch-library,https://www.wheatland.sk.ca/branch/61,branch-page,https://www.wheatland.sk.ca/branch/61,2026-12-25,verified,name and street address match
+SK/consul-branch-library,SK,consul-branch-library,https://chinooklibrary.ca/branch/25,branch-page,https://chinooklibrary.ca/branch/25,2026-12-25,verified,"library named in page title, town shown"
+SK/coronach-branch-library,SK,coronach-branch-library,https://palliserlibrary.ca/branch/220,branch-page,https://palliserlibrary.ca/branch/220,2026-12-25,verified,name and street address match
+SK/craik-branch-library,SK,craik-branch-library,https://palliserlibrary.ca/branch/221,branch-page,https://palliserlibrary.ca/branch/221,2026-12-25,verified,name and street address match
+SK/crystal-springs-paperback-deposit,SK,crystal-springs-paperback-deposit,https://wapitilibrary.ca/branch/274,branch-page,https://wapitilibrary.ca/branch/274,2026-12-25,verified,"library named in page title, town shown"
+SK/cudworth-public-library,SK,cudworth-public-library,https://wapitilibrary.ca/branch/269,branch-page,https://wapitilibrary.ca/branch/269,2026-12-25,verified,"library named in page title, town shown"
+SK/cupar-branch-library,SK,cupar-branch-library,https://parklandlibrary.ca/branch/111,branch-page,https://parklandlibrary.ca/branch/111,2026-12-25,verified,"library named in page title, town shown"
+SK/cut-knife-branch-library,SK,cut-knife-branch-library,https://lakelandlibrary.ca/branch/165,branch-page,https://lakelandlibrary.ca/branch/165,2026-12-25,verified,"library named in page title, town shown"
+SK/dalmeny-branch-library,SK,dalmeny-branch-library,https://www.wheatland.sk.ca/branch/63,branch-page,https://www.wheatland.sk.ca/branch/63,2026-12-25,verified,name and street address match
+SK/davidson-branch-library,SK,davidson-branch-library,https://palliserlibrary.ca/branch/222,branch-page,https://palliserlibrary.ca/branch/222,2026-12-25,verified,name and street address match
+SK/debden-public-library,SK,debden-public-library,https://wapitilibrary.ca/branch/276,branch-page,https://wapitilibrary.ca/branch/276,2026-12-25,verified,"library named in page title, town shown"
+SK/delisle-branch-library,SK,delisle-branch-library,https://www.wheatland.sk.ca/branch/64,branch-page,https://www.wheatland.sk.ca/branch/64,2026-12-25,verified,name and street address match
+SK/denzil-branch-library,SK,denzil-branch-library,https://lakelandlibrary.ca/branch/166,branch-page,https://lakelandlibrary.ca/branch/166,2026-12-25,verified,"library named in page title, town shown"
+SK/dinsmore-branch-library,SK,dinsmore-branch-library,https://www.wheatland.sk.ca/branch/65,branch-page,https://www.wheatland.sk.ca/branch/65,2026-12-25,verified,name and street address match
+SK/dodsland-branch-library,SK,dodsland-branch-library,https://www.wheatland.sk.ca/branch/67,branch-page,https://www.wheatland.sk.ca/branch/67,2026-12-25,verified,name and street address match
+SK/drake-branch-library,SK,drake-branch-library,https://www.wheatland.sk.ca/branch/68,branch-page,https://www.wheatland.sk.ca/branch/68,2026-12-25,verified,"library named in page title, town shown"
+SK/duck-lake-public-library,SK,duck-lake-public-library,https://wapitilibrary.ca/branch/277,branch-page,https://wapitilibrary.ca/branch/277,2026-12-25,verified,"library named in page title, town shown"
+SK/dundurn-branch-library,SK,dundurn-branch-library,https://www.wheatland.sk.ca/branch/66,branch-page,https://www.wheatland.sk.ca/branch/66,2026-12-25,verified,"library named in page title, town shown"
+SK/dysart-branch-library,SK,dysart-branch-library,https://parklandlibrary.ca/branch/112,branch-page,https://parklandlibrary.ca/branch/112,2026-12-25,verified,name and street address match
+SK/earl-grey-branch-library,SK,earl-grey-branch-library,https://parklandlibrary.ca/branch/113,branch-page,https://parklandlibrary.ca/branch/113,2026-12-25,verified,name and street address match
+SK/eastend-branch-library,SK,eastend-branch-library,https://chinooklibrary.ca/branch/26,branch-page,https://chinooklibrary.ca/branch/26,2026-12-25,verified,"library named in page title, town shown"
+SK/eatonia-branch-library,SK,eatonia-branch-library,https://www.wheatland.sk.ca/branch/69,branch-page,https://www.wheatland.sk.ca/branch/69,2026-12-25,verified,name and street address match
+SK/edam-branch-library,SK,edam-branch-library,https://lakelandlibrary.ca/branch/167,branch-page,https://lakelandlibrary.ca/branch/167,2026-12-25,verified,name and street address match
+SK/elbow-branch-library,SK,elbow-branch-library,https://palliserlibrary.ca/branch/223,branch-page,https://palliserlibrary.ca/branch/223,2026-12-25,verified,"library named in page title, town shown"
+SK/elfros-branch-library,SK,elfros-branch-library,https://parklandlibrary.ca/branch/114,branch-page,https://parklandlibrary.ca/branch/114,2026-12-25,verified,name and street address match
+SK/elrose-public-library,SK,elrose-public-library,https://www.wheatland.sk.ca/branch/70,branch-page,https://www.wheatland.sk.ca/branch/70,2026-12-25,verified,"library named in page title, town shown"
+SK/englefeld-branch-library,SK,englefeld-branch-library,https://parklandlibrary.ca/branch/115,branch-page,https://parklandlibrary.ca/branch/115,2026-12-25,verified,name and street address match
+SK/esterhazy-branch-library,SK,esterhazy-branch-library,https://parklandlibrary.ca/branch/116,branch-page,https://parklandlibrary.ca/branch/116,2026-12-25,verified,name and street address match
+SK/estevan-public-library,SK,estevan-public-library,https://southeastlibrary.ca/branch/327,branch-page,https://southeastlibrary.ca/branch/327,2026-12-25,verified,"library named in page title, town shown"
+SK/eston-branch-library,SK,eston-branch-library,https://www.wheatland.sk.ca/branch/71,branch-page,https://www.wheatland.sk.ca/branch/71,2026-12-25,verified,name and street address match
+SK/fillmore-branch-library,SK,fillmore-branch-library,https://southeastlibrary.ca/branch/328,branch-page,https://southeastlibrary.ca/branch/328,2026-12-25,verified,name and street address match
+SK/foam-lake-branch-library,SK,foam-lake-branch-library,https://parklandlibrary.ca/branch/117,branch-page,https://parklandlibrary.ca/branch/117,2026-12-25,verified,name and street address match
+SK/fort-qu-appelle-branch-library-fort-quappelle,SK,fort-qu-appelle-branch-library-fort-quappelle,https://southeastlibrary.ca/branch/329,branch-page,https://southeastlibrary.ca/branch/329,2026-12-25,verified,name and street address match
+SK/fosston-book-deposit,SK,fosston-book-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/fox-valley-branch-library,SK,fox-valley-branch-library,https://chinooklibrary.ca/branch/28,branch-page,https://chinooklibrary.ca/branch/28,2026-12-25,verified,name and street address match
+SK/frontier-branch-library,SK,frontier-branch-library,https://chinooklibrary.ca/branch/27,branch-page,https://chinooklibrary.ca/branch/27,2026-12-25,verified,name and street address match
+SK/gainsborough-branch-library,SK,gainsborough-branch-library,https://southeastlibrary.ca/branch/330,branch-page,https://southeastlibrary.ca/branch/330,2026-12-25,verified,"library named in page title, town shown"
+SK/george-bothwell-branch-regina,SK,george-bothwell-branch-regina,https://www.reginalibrary.ca/explore/creation-cube,branch-page,https://www.reginalibrary.ca/explore/creation-cube,2026-12-25,verified,"library named in page title, town shown"
+SK/gladmar-community-delivery-site,SK,gladmar-community-delivery-site,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/glaslyn-branch-library,SK,glaslyn-branch-library,https://lakelandlibrary.ca/branch/168,branch-page,https://lakelandlibrary.ca/branch/168,2026-12-25,verified,"library named in page title, town shown"
+SK/glen-elm-branch-regina,SK,glen-elm-branch-regina,https://www.reginalibrary.ca/locations/glen-elm,branch-page,https://www.reginalibrary.ca/locations/glen-elm,2026-12-25,verified,name and street address match
+SK/glenavon-branch-library,SK,glenavon-branch-library,https://southeastlibrary.ca/branch/331,branch-page,https://southeastlibrary.ca/branch/331,2026-12-25,verified,name and street address match
+SK/glentworth-branch-library,SK,glentworth-branch-library,https://chinooklibrary.ca/branch/31,branch-page,https://chinooklibrary.ca/branch/31,2026-12-25,verified,"library named in page title, town shown"
+SK/golden-prairie-corner-library,SK,golden-prairie-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/goodsoil-branch-library,SK,goodsoil-branch-library,https://lakelandlibrary.ca/branch/169,branch-page,https://lakelandlibrary.ca/branch/169,2026-12-25,verified,"library named in page title, town shown"
+SK/govan-branch-library,SK,govan-branch-library,https://parklandlibrary.ca/branch/118,branch-page,https://parklandlibrary.ca/branch/118,2026-12-25,verified,name and street address match
+SK/gravelbourg-branch-library,SK,gravelbourg-branch-library,https://chinooklibrary.ca/branch/29,branch-page,https://chinooklibrary.ca/branch/29,2026-12-25,verified,name and street address match
+SK/grayson-book-deposit,SK,grayson-book-deposit,https://parklandlibrary.ca/branch/379,branch-page,https://parklandlibrary.ca/branch/379,2026-12-25,verified,"library named in page title, town shown"
+SK/grenfell-branch-library,SK,grenfell-branch-library,https://southeastlibrary.ca/branch/332,branch-page,https://southeastlibrary.ca/branch/332,2026-12-25,verified,name and street address match
+SK/gronlid-public-library,SK,gronlid-public-library,https://wapitilibrary.ca/branch/278,branch-page,https://wapitilibrary.ca/branch/278,2026-12-25,verified,"library named in page title, town shown"
+SK/gull-lake-branch-library,SK,gull-lake-branch-library,https://chinooklibrary.ca/branch/30,branch-page,https://chinooklibrary.ca/branch/30,2026-12-25,verified,name and street address match
+SK/hafford-branch-library,SK,hafford-branch-library,https://lakelandlibrary.ca/branch/170,branch-page,https://lakelandlibrary.ca/branch/170,2026-12-25,verified,name and street address match
+SK/hague-branch-library,SK,hague-branch-library,https://www.wheatland.sk.ca/branch/73,branch-page,https://www.wheatland.sk.ca/branch/73,2026-12-25,verified,name and street address match
+SK/hanley-branch-library,SK,hanley-branch-library,https://www.wheatland.sk.ca/branch/72,branch-page,https://www.wheatland.sk.ca/branch/72,2026-12-25,verified,"library named in page title, town shown"
+SK/hazenmore-corner-library,SK,hazenmore-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/hazlet-branch-library,SK,hazlet-branch-library,https://chinooklibrary.ca/branch/33,branch-page,https://chinooklibrary.ca/branch/33,2026-12-25,verified,"library named in page title, town shown"
+SK/herbert-branch-library,SK,herbert-branch-library,https://chinooklibrary.ca/branch/32,branch-page,https://chinooklibrary.ca/branch/32,2026-12-25,verified,name and street address match
+SK/hodgeville-branch-library,SK,hodgeville-branch-library,https://chinooklibrary.ca/branch/35,branch-page,https://chinooklibrary.ca/branch/35,2026-12-25,verified,"library named in page title, town shown"
+SK/holdfast-branch-library,SK,holdfast-branch-library,https://palliserlibrary.ca/branch/224,branch-page,https://palliserlibrary.ca/branch/224,2026-12-25,verified,name and street address match
+SK/hudson-bay-public-library,SK,hudson-bay-public-library,https://wapitilibrary.ca/branch/279,branch-page,https://wapitilibrary.ca/branch/279,2026-12-25,verified,name and street address match
+SK/humboldt-reid-thompson-public-library,SK,humboldt-reid-thompson-public-library,https://wapitilibrary.ca/branch/281,branch-page,https://wapitilibrary.ca/branch/281,2026-12-25,verified,name and street address match
+SK/ile-a-la-crosse-public-library-rossignol-high-school,SK,ile-a-la-crosse-public-library-rossignol-high-school,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/imperial-branch-library,SK,imperial-branch-library,https://palliserlibrary.ca/branch/225,branch-page,https://palliserlibrary.ca/branch/225,2026-12-25,verified,name and street address match
+SK/indian-head-branch-library,SK,indian-head-branch-library,https://southeastlibrary.ca/branch/334,branch-page,https://southeastlibrary.ca/branch/334,2026-12-25,verified,name and street address match
+SK/invermay-branch-library,SK,invermay-branch-library,https://parklandlibrary.ca/branch/120,branch-page,https://parklandlibrary.ca/branch/120,2026-12-25,verified,name and street address match
+SK/ituna-branch-library,SK,ituna-branch-library,https://parklandlibrary.ca/branch/121,branch-page,https://parklandlibrary.ca/branch/121,2026-12-25,verified,"library named in page title, town shown"
+SK/j-s-wood-branch-library-saskatoon,SK,j-s-wood-branch-library-saskatoon,https://saskatoonlibrary.ca/about/locations/,system-site,https://saskatoonlibrary.ca/about/locations/,2026-12-25,verified,name and street address match
+SK/james-smith-public-library-melfort,SK,james-smith-public-library-melfort,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/jansen-branch-library,SK,jansen-branch-library,https://parklandlibrary.ca/branch/122,branch-page,https://parklandlibrary.ca/branch/122,2026-12-25,verified,name and street address match
+SK/john-m-cuelenaere-public-library-prince-albert,SK,john-m-cuelenaere-public-library-prince-albert,https://princealbertlibrary.ca/branch/291,branch-page,https://princealbertlibrary.ca/branch/291,2026-12-25,verified,"library named in page title, town shown"
+SK/kamsack-branch-library,SK,kamsack-branch-library,https://parklandlibrary.ca/branch/123,branch-page,https://parklandlibrary.ca/branch/123,2026-12-25,verified,"library named in page title, town shown"
+SK/katepwa-community-library-lebret,SK,katepwa-community-library-lebret,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/keethanow-public-library-rhoda-hardlotte-memorial-school-stanley-missi,SK,keethanow-public-library-rhoda-hardlotte-memorial-school-stanley-missi,https://pahkisimon.ca/branch/205,branch-page,https://pahkisimon.ca/branch/205,2026-12-25,verified,"library named in page title, town shown"
+SK/kelliher-branch-library,SK,kelliher-branch-library,https://parklandlibrary.ca/branch/124,branch-page,https://parklandlibrary.ca/branch/124,2026-12-25,verified,"library named in page title, town shown"
+SK/kelvington-branch-library,SK,kelvington-branch-library,https://parklandlibrary.ca/branch/125,branch-page,https://parklandlibrary.ca/branch/125,2026-12-25,verified,name and street address match
+SK/kenaston-branch-library,SK,kenaston-branch-library,https://www.wheatland.sk.ca/branch/76,branch-page,https://www.wheatland.sk.ca/branch/76,2026-12-25,verified,name and street address match
+SK/kennedy-branch-library,SK,kennedy-branch-library,https://southeastlibrary.ca/branch/335,branch-page,https://southeastlibrary.ca/branch/335,2026-12-25,verified,name and street address match
+SK/kenosee-lake-community-delivery-site,SK,kenosee-lake-community-delivery-site,https://southeastlibrary.ca/branch/378,branch-page,https://southeastlibrary.ca/branch/378,2026-12-25,verified,"library named in page title, town shown"
+SK/kerrobert-branch-library,SK,kerrobert-branch-library,https://www.wheatland.sk.ca/branch/74,branch-page,https://www.wheatland.sk.ca/branch/74,2026-12-25,verified,"library named in page title, town shown"
+SK/kincaid-branch-library,SK,kincaid-branch-library,https://chinooklibrary.ca/branch/36,branch-page,https://chinooklibrary.ca/branch/36,2026-12-25,verified,"library named in page title, town shown"
+SK/kindersley-branch-library,SK,kindersley-branch-library,https://www.wheatland.sk.ca/branch/75,branch-page,https://www.wheatland.sk.ca/branch/75,2026-12-25,verified,"library named in page title, town shown"
+SK/kinistino-public-library,SK,kinistino-public-library,https://wapitilibrary.ca/branch/283,branch-page,https://wapitilibrary.ca/branch/283,2026-12-25,verified,name and street address match
+SK/kipling-branch-library,SK,kipling-branch-library,https://southeastlibrary.ca/branch/336,branch-page,https://southeastlibrary.ca/branch/336,2026-12-25,verified,"library named in page title, town shown"
+SK/kuroki-book-deposit,SK,kuroki-book-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/kyle-branch-library,SK,kyle-branch-library,https://www.wheatland.sk.ca/branch/77,branch-page,https://www.wheatland.sk.ca/branch/77,2026-12-25,verified,"library named in page title, town shown"
+SK/lafleche-branch-library,SK,lafleche-branch-library,https://chinooklibrary.ca/branch/38,branch-page,https://chinooklibrary.ca/branch/38,2026-12-25,verified,name and street address match
+SK/lake-lenore-branch-library,SK,lake-lenore-branch-library,https://parklandlibrary.ca/branch/127,branch-page,https://parklandlibrary.ca/branch/127,2026-12-25,verified,name and street address match
+SK/lakeland-library-region-north-battleford,SK,lakeland-library-region-north-battleford,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/lampman-branch-library,SK,lampman-branch-library,https://southeastlibrary.ca/branch/339,branch-page,https://southeastlibrary.ca/branch/339,2026-12-25,verified,name and street address match
+SK/lancer-corner-library,SK,lancer-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/landis-branch-library,SK,landis-branch-library,https://www.wheatland.sk.ca/branch/78,branch-page,https://www.wheatland.sk.ca/branch/78,2026-12-25,verified,name and street address match
+SK/langenburg-branch-library,SK,langenburg-branch-library,https://parklandlibrary.ca/branch/126,branch-page,https://parklandlibrary.ca/branch/126,2026-12-25,verified,name and street address match
+SK/langham-branch-library,SK,langham-branch-library,https://www.wheatland.sk.ca/branch/80,branch-page,https://www.wheatland.sk.ca/branch/80,2026-12-25,verified,name and street address match
+SK/lanigan-branch-library,SK,lanigan-branch-library,https://www.wheatland.sk.ca/branch/81,branch-page,https://www.wheatland.sk.ca/branch/81,2026-12-25,verified,"library named in page title, town shown"
+SK/lashburn-branch-library,SK,lashburn-branch-library,https://lakelandlibrary.ca/branch/172,branch-page,https://lakelandlibrary.ca/branch/172,2026-12-25,verified,name and street address match
+SK/leader-branch-library,SK,leader-branch-library,https://chinooklibrary.ca/branch/37,branch-page,https://chinooklibrary.ca/branch/37,2026-12-25,verified,name and street address match
+SK/leask-public-library,SK,leask-public-library,https://wapitilibrary.ca/branch/284,branch-page,https://wapitilibrary.ca/branch/284,2026-12-25,verified,"library named in page title, town shown"
+SK/lemberg-branch-library,SK,lemberg-branch-library,https://parklandlibrary.ca/branch/128,branch-page,https://parklandlibrary.ca/branch/128,2026-12-25,verified,"library named in page title, town shown"
+SK/leoville-public-library,SK,leoville-public-library,https://wapitilibrary.ca/branch/285,branch-page,https://wapitilibrary.ca/branch/285,2026-12-25,verified,"library named in page title, town shown"
+SK/leroy-branch-library,SK,leroy-branch-library,https://parklandlibrary.ca/branch/131,branch-page,https://parklandlibrary.ca/branch/131,2026-12-25,verified,"library named in page title, town shown"
+SK/lestock-branch-library,SK,lestock-branch-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/library-on-20th-street-branch-saskatoon,SK,library-on-20th-street-branch-saskatoon,,,,2026-12-25,not_found,not found on www.saskatoonlibrary.ca
+SK/lintlaw-branch-library,SK,lintlaw-branch-library,https://parklandlibrary.ca/branch/129,branch-page,https://parklandlibrary.ca/branch/129,2026-12-25,verified,"library named in page title, town shown"
+SK/lipton-branch-library,SK,lipton-branch-library,https://parklandlibrary.ca/branch/130,branch-page,https://parklandlibrary.ca/branch/130,2026-12-25,verified,name and street address match
+SK/local-history-rooms-saskatoon-public-library,SK,local-history-rooms-saskatoon-public-library,,,,2026-12-25,not_found,not found on www.saskatoonlibrary.ca
+SK/loon-lake-branch-library,SK,loon-lake-branch-library,https://lakelandlibrary.ca/branch/174,branch-page,https://lakelandlibrary.ca/branch/174,2026-12-25,verified,"library named in page title, town shown"
+SK/loreburn-branch-library,SK,loreburn-branch-library,https://palliserlibrary.ca/branch/226,branch-page,https://palliserlibrary.ca/branch/226,2026-12-25,verified,name and street address match
+SK/lucky-lake-branch-library,SK,lucky-lake-branch-library,https://www.wheatland.sk.ca/branch/79,branch-page,https://www.wheatland.sk.ca/branch/79,2026-12-25,verified,"library named in page title, town shown"
+SK/lumsden-branch-library,SK,lumsden-branch-library,https://southeastlibrary.ca/branch/340,branch-page,https://southeastlibrary.ca/branch/340,2026-12-25,verified,"library named in page title, town shown"
+SK/luseland-branch-library,SK,luseland-branch-library,https://www.wheatland.sk.ca/branch/82,branch-page,https://www.wheatland.sk.ca/branch/82,2026-12-25,verified,name and street address match
+SK/macklin-branch-library,SK,macklin-branch-library,https://lakelandlibrary.ca/branch/175,branch-page,https://lakelandlibrary.ca/branch/175,2026-12-25,verified,name and street address match
+SK/macnutt-branch-library,SK,macnutt-branch-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/maidstone-branch-library,SK,maidstone-branch-library,https://lakelandlibrary.ca/branch/176,branch-page,https://lakelandlibrary.ca/branch/176,2026-12-25,verified,name and street address match
+SK/makwa-branch-library,SK,makwa-branch-library,https://lakelandlibrary.ca/branch/177,branch-page,https://lakelandlibrary.ca/branch/177,2026-12-25,verified,"library named in page title, town shown"
+SK/mankota-branch-library,SK,mankota-branch-library,https://chinooklibrary.ca/branch/40,branch-page,https://chinooklibrary.ca/branch/40,2026-12-25,verified,"library named in page title, town shown"
+SK/manor-branch-library,SK,manor-branch-library,https://southeastlibrary.ca/branch/341,branch-page,https://southeastlibrary.ca/branch/341,2026-12-25,verified,name and street address match
+SK/maple-creek-branch-library,SK,maple-creek-branch-library,https://chinooklibrary.ca/branch/39,branch-page,https://chinooklibrary.ca/branch/39,2026-12-25,verified,name and street address match
+SK/marcelin-public-library,SK,marcelin-public-library,https://wapitilibrary.ca/branch/286,branch-page,https://wapitilibrary.ca/branch/286,2026-12-25,verified,name and street address match
+SK/margo-book-deposit,SK,margo-book-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/marsden-branch-library,SK,marsden-branch-library,https://lakelandlibrary.ca/branch/181,branch-page,https://lakelandlibrary.ca/branch/181,2026-12-25,verified,name and street address match
+SK/marshall-branch-library,SK,marshall-branch-library,https://lakelandlibrary.ca/branch/182,branch-page,https://lakelandlibrary.ca/branch/182,2026-12-25,verified,name and street address match
+SK/martensville-branch-library,SK,martensville-branch-library,https://www.wheatland.sk.ca/branch/83,branch-page,https://www.wheatland.sk.ca/branch/83,2026-12-25,verified,name and street address match
+SK/maryfield-branch-library,SK,maryfield-branch-library,https://southeastlibrary.ca/branch/346,branch-page,https://southeastlibrary.ca/branch/346,2026-12-25,verified,name and street address match
+SK/mayfair-branch-library,SK,mayfair-branch-library,https://lakelandlibrary.ca/branch/184,branch-page,https://lakelandlibrary.ca/branch/184,2026-12-25,verified,"library named in page title, town shown"
+SK/mayfair-public-library-saskatoon,SK,mayfair-public-library-saskatoon,https://saskatoonlibrary.ca/about/locations/,system-site,https://saskatoonlibrary.ca/about/locations/,2026-12-25,verified,name and street address match
+SK/maymont-branch-library,SK,maymont-branch-library,https://lakelandlibrary.ca/branch/179,branch-page,https://lakelandlibrary.ca/branch/179,2026-12-25,verified,"library named in page title, town shown"
+SK/mccord-corner-library,SK,mccord-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/mclean-community-delivery-site,SK,mclean-community-delivery-site,https://pahkisimon.ca/library-staff-toolkit,system-site,https://pahkisimon.ca/library-staff-toolkit,2026-12-25,verified,library listed for this town
+SK/meadow-lake-branch-library,SK,meadow-lake-branch-library,https://lakelandlibrary.ca/branch/178,branch-page,https://lakelandlibrary.ca/branch/178,2026-12-25,verified,name and street address match
+SK/medstead-branch-library,SK,medstead-branch-library,https://lakelandlibrary.ca/branch/183,branch-page,https://lakelandlibrary.ca/branch/183,2026-12-25,verified,name and street address match
+SK/melfort-public-library,SK,melfort-public-library,https://wapitilibrary.ca/branch/287,branch-page,https://wapitilibrary.ca/branch/287,2026-12-25,verified,name and street address match
+SK/melville-branch-library,SK,melville-branch-library,https://parklandlibrary.ca/branch/134,branch-page,https://parklandlibrary.ca/branch/134,2026-12-25,verified,name and street address match
+SK/mendham-corner-library,SK,mendham-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/meota-branch-library,SK,meota-branch-library,https://lakelandlibrary.ca/branch/180,branch-page,https://lakelandlibrary.ca/branch/180,2026-12-25,verified,"library named in page title, town shown"
+SK/midale-branch-library,SK,midale-branch-library,https://southeastlibrary.ca/branch/342,branch-page,https://southeastlibrary.ca/branch/342,2026-12-25,verified,"library named in page title, town shown"
+SK/milden-branch-library,SK,milden-branch-library,https://www.wheatland.sk.ca/branch/84,branch-page,https://www.wheatland.sk.ca/branch/84,2026-12-25,verified,"library named in page title, town shown"
+SK/milestone-branch-library,SK,milestone-branch-library,https://southeastlibrary.ca/branch/343,branch-page,https://southeastlibrary.ca/branch/343,2026-12-25,verified,name and street address match
+SK/mistatim-public-library,SK,mistatim-public-library,https://wapitilibrary.ca/branch/288,branch-page,https://wapitilibrary.ca/branch/288,2026-12-25,verified,"library named in page title, town shown"
+SK/montmartre-branch-library,SK,montmartre-branch-library,https://southeastlibrary.ca/branch/345,branch-page,https://southeastlibrary.ca/branch/345,2026-12-25,verified,name and street address match
+SK/montreal-lake-public-library-senator-allan-bird-memorial-school-montre,SK,montreal-lake-public-library-senator-allan-bird-memorial-school-montre,https://pahkisimon.ca/branch/207,branch-page,https://pahkisimon.ca/branch/207,2026-12-25,verified,"library named in page title, town shown"
+SK/moose-jaw-public-library,SK,moose-jaw-public-library,https://palliserlibrary.ca/branch/228,branch-page,https://palliserlibrary.ca/branch/228,2026-12-25,verified,"library named in page title, town shown"
+SK/moosomin-branch-library,SK,moosomin-branch-library,https://southeastlibrary.ca/branch/344,branch-page,https://southeastlibrary.ca/branch/344,2026-12-25,verified,name and street address match
+SK/morse-branch-library,SK,morse-branch-library,https://chinooklibrary.ca/branch/41,branch-page,https://chinooklibrary.ca/branch/41,2026-12-25,verified,"library named in page title, town shown"
+SK/mortlach-branch-library,SK,mortlach-branch-library,https://palliserlibrary.ca/branch/229,branch-page,https://palliserlibrary.ca/branch/229,2026-12-25,verified,name and street address match
+SK/mossbank-branch-library,SK,mossbank-branch-library,https://palliserlibrary.ca/branch/227,branch-page,https://palliserlibrary.ca/branch/227,2026-12-25,verified,name and street address match
+SK/muenster-branch-library,SK,muenster-branch-library,https://parklandlibrary.ca/branch/135,branch-page,https://parklandlibrary.ca/branch/135,2026-12-25,verified,"library named in page title, town shown"
+SK/naicam-public-library,SK,naicam-public-library,https://wapitilibrary.ca/branch/289,branch-page,https://wapitilibrary.ca/branch/289,2026-12-25,verified,name and street address match
+SK/neilburg-branch-library,SK,neilburg-branch-library,https://lakelandlibrary.ca/branch/186,branch-page,https://lakelandlibrary.ca/branch/186,2026-12-25,verified,name and street address match
+SK/neudorf-branch-library,SK,neudorf-branch-library,https://parklandlibrary.ca/branch/136,branch-page,https://parklandlibrary.ca/branch/136,2026-12-25,verified,"library named in page title, town shown"
+SK/neville-corner-library,SK,neville-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/nipawin-public-library,SK,nipawin-public-library,https://wapitilibrary.ca/branch/290,branch-page,https://wapitilibrary.ca/branch/290,2026-12-25,verified,name and street address match
+SK/nokomis-branch-library,SK,nokomis-branch-library,https://www.wheatland.sk.ca/branch/85,branch-page,https://www.wheatland.sk.ca/branch/85,2026-12-25,verified,"library named in page title, town shown"
+SK/norquay-branch-library,SK,norquay-branch-library,https://parklandlibrary.ca/branch/137,branch-page,https://parklandlibrary.ca/branch/137,2026-12-25,verified,name and street address match
+SK/north-battleford-public-library,SK,north-battleford-public-library,https://lakelandlibrary.ca/branch/185,branch-page,https://lakelandlibrary.ca/branch/185,2026-12-25,verified,"library named in page title, town shown"
+SK/ogema-branch-library,SK,ogema-branch-library,https://southeastlibrary.ca/branch/347,branch-page,https://southeastlibrary.ca/branch/347,2026-12-25,verified,name and street address match
+SK/osler-branch-library,SK,osler-branch-library,https://www.wheatland.sk.ca/branch/86,branch-page,https://www.wheatland.sk.ca/branch/86,2026-12-25,verified,name and street address match
+SK/oungre-branch-library,SK,oungre-branch-library,https://southeastlibrary.ca/branch/348,branch-page,https://southeastlibrary.ca/branch/348,2026-12-25,verified,"library named in page title, town shown"
+SK/outlook-community-library,SK,outlook-community-library,https://www.wheatland.sk.ca/branch/87,branch-page,https://www.wheatland.sk.ca/branch/87,2026-12-25,verified,"library named in page title, town shown"
+SK/oxbow-public-library-ada-staples-library,SK,oxbow-public-library-ada-staples-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/paddockwood-public-library,SK,paddockwood-public-library,https://wapitilibrary.ca/branch/294,branch-page,https://wapitilibrary.ca/branch/294,2026-12-25,verified,"library named in page title, town shown"
+SK/pangman-branch-library,SK,pangman-branch-library,https://southeastlibrary.ca/branch/351,branch-page,https://southeastlibrary.ca/branch/351,2026-12-25,verified,name and street address match
+SK/paradise-hill-branch-library,SK,paradise-hill-branch-library,https://lakelandlibrary.ca/branch/187,branch-page,https://lakelandlibrary.ca/branch/187,2026-12-25,verified,"library named in page title, town shown"
+SK/paynton-branch-library,SK,paynton-branch-library,https://lakelandlibrary.ca/branch/189,branch-page,https://lakelandlibrary.ca/branch/189,2026-12-25,verified,"library named in page title, town shown"
+SK/peayamichikee-public-library-pinehouse-lake,SK,peayamichikee-public-library-pinehouse-lake,https://pahkisimon.ca/branch/208,branch-page,https://pahkisimon.ca/branch/208,2026-12-25,verified,"library named in page title, town shown"
+SK/pelly-branch-library,SK,pelly-branch-library,https://parklandlibrary.ca/branch/138,branch-page,https://parklandlibrary.ca/branch/138,2026-12-25,verified,name and street address match
+SK/pennant-branch-library,SK,pennant-branch-library,https://chinooklibrary.ca/branch/43,branch-page,https://chinooklibrary.ca/branch/43,2026-12-25,verified,name and street address match
+SK/perdue-branch-library,SK,perdue-branch-library,https://www.wheatland.sk.ca/branch/88,branch-page,https://www.wheatland.sk.ca/branch/88,2026-12-25,verified,name and street address match
+SK/pierceland-branch-library,SK,pierceland-branch-library,https://lakelandlibrary.ca/branch/188,branch-page,https://lakelandlibrary.ca/branch/188,2026-12-25,verified,"library named in page title, town shown"
+SK/pilger-public-library,SK,pilger-public-library,https://wapitilibrary.ca/branch/295,branch-page,https://wapitilibrary.ca/branch/295,2026-12-25,verified,name and street address match
+SK/pilot-butte-branch-library,SK,pilot-butte-branch-library,https://southeastlibrary.ca/branch/350,branch-page,https://southeastlibrary.ca/branch/350,2026-12-25,verified,"library named in page title, town shown"
+SK/pleasantdale-paperback-deposit,SK,pleasantdale-paperback-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/plenty-branch-library,SK,plenty-branch-library,https://www.wheatland.sk.ca/branch/89,branch-page,https://www.wheatland.sk.ca/branch/89,2026-12-25,verified,name and street address match
+SK/ponteix-branch-library,SK,ponteix-branch-library,https://chinooklibrary.ca/branch/44,branch-page,https://chinooklibrary.ca/branch/44,2026-12-25,verified,"library named in page title, town shown"
+SK/porcupine-plain-public-library,SK,porcupine-plain-public-library,https://wapitilibrary.ca/branch/299,branch-page,https://wapitilibrary.ca/branch/299,2026-12-25,verified,"library named in page title, town shown"
+SK/prairie-history-room-regina-public-library,SK,prairie-history-room-regina-public-library,,,,2026-12-25,not_found,not found on www.reginalibrary.ca
+SK/prairie-river-public-library,SK,prairie-river-public-library,https://wapitilibrary.ca/branch/300,branch-page,https://wapitilibrary.ca/branch/300,2026-12-25,verified,name and street address match
+SK/preeceville-branch-library,SK,preeceville-branch-library,https://parklandlibrary.ca/branch/139,branch-page,https://parklandlibrary.ca/branch/139,2026-12-25,verified,"library named in page title, town shown"
+SK/prelate-branch-library,SK,prelate-branch-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/prince-of-wales-branch-regina,SK,prince-of-wales-branch-regina,,,,2026-12-25,not_found,not found on www.reginalibrary.ca
+SK/prud-homme-public-library-prudhomme,SK,prud-homme-public-library-prudhomme,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/punnichy-branch-library,SK,punnichy-branch-library,https://parklandlibrary.ca/branch/140,branch-page,https://parklandlibrary.ca/branch/140,2026-12-25,verified,name and street address match
+SK/qu-appelle-branch-library-quappelle,SK,qu-appelle-branch-library-quappelle,https://southeastlibrary.ca/branch/329,branch-page,https://southeastlibrary.ca/branch/329,2026-12-25,unverified,"name seen, town and address not confirmed"
+SK/quill-lake-branch-library,SK,quill-lake-branch-library,https://parklandlibrary.ca/branch/141,branch-page,https://parklandlibrary.ca/branch/141,2026-12-25,verified,name and street address match
+SK/rabbit-lake-branch-library,SK,rabbit-lake-branch-library,https://lakelandlibrary.ca/branch/190,branch-page,https://lakelandlibrary.ca/branch/190,2026-12-25,verified,"library named in page title, town shown"
+SK/radisson-branch-library,SK,radisson-branch-library,https://lakelandlibrary.ca/branch/191,branch-page,https://lakelandlibrary.ca/branch/191,2026-12-25,verified,name and street address match
+SK/radville-branch-library,SK,radville-branch-library,https://southeastlibrary.ca/branch/353,branch-page,https://southeastlibrary.ca/branch/353,2026-12-25,verified,name and street address match
+SK/raymore-branch-library,SK,raymore-branch-library,https://parklandlibrary.ca/branch/142,branch-page,https://parklandlibrary.ca/branch/142,2026-12-25,verified,name and street address match
+SK/redvers-branch-library,SK,redvers-branch-library,https://southeastlibrary.ca/branch/355,branch-page,https://southeastlibrary.ca/branch/355,2026-12-25,verified,"library named in page title, town shown"
+SK/regent-place-branch-regina,SK,regent-place-branch-regina,https://www.reginalibrary.ca/locations/regent-place,branch-page,https://www.reginalibrary.ca/locations/regent-place,2026-12-25,verified,name and street address match
+SK/regina-beach-branch-library,SK,regina-beach-branch-library,https://southeastlibrary.ca/branch/354,branch-page,https://southeastlibrary.ca/branch/354,2026-12-25,verified,name and street address match
+SK/richmound-corner-library,SK,richmound-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/riverhurst-branch-library,SK,riverhurst-branch-library,https://palliserlibrary.ca/branch/232,branch-page,https://palliserlibrary.ca/branch/232,2026-12-25,verified,name and street address match
+SK/rocanville-branch-library,SK,rocanville-branch-library,https://southeastlibrary.ca/branch/356,branch-page,https://southeastlibrary.ca/branch/356,2026-12-25,verified,name and street address match
+SK/rockglen-branch-library,SK,rockglen-branch-library,https://palliserlibrary.ca/branch/231,branch-page,https://palliserlibrary.ca/branch/231,2026-12-25,verified,name and street address match
+SK/rose-valley-branch-library,SK,rose-valley-branch-library,https://parklandlibrary.ca/branch/143,branch-page,https://parklandlibrary.ca/branch/143,2026-12-25,verified,"library named in page title, town shown"
+SK/rosetown-centennial-library,SK,rosetown-centennial-library,https://www.wheatland.sk.ca/branch/91,branch-page,https://www.wheatland.sk.ca/branch/91,2026-12-25,verified,name and street address match
+SK/rosthern-branch-library,SK,rosthern-branch-library,https://www.wheatland.sk.ca/branch/90,branch-page,https://www.wheatland.sk.ca/branch/90,2026-12-25,verified,name and street address match
+SK/rouleau-branch-library,SK,rouleau-branch-library,https://palliserlibrary.ca/branch/233,branch-page,https://palliserlibrary.ca/branch/233,2026-12-25,verified,"library named in page title, town shown"
+SK/rush-lake-corner-library,SK,rush-lake-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/rusty-macdonald-branch-library-saskatoon,SK,rusty-macdonald-branch-library-saskatoon,https://saskatoonlibrary.ca/about/locations/,system-site,https://saskatoonlibrary.ca/about/locations/,2026-12-25,verified,name and street address match
+SK/saltcoats-branch-library,SK,saltcoats-branch-library,https://parklandlibrary.ca/branch/144,branch-page,https://parklandlibrary.ca/branch/144,2026-12-25,verified,"library named in page title, town shown"
+SK/saskatchewan-hospital-branch-library-north-battleford,SK,saskatchewan-hospital-branch-library-north-battleford,https://lakelandlibrary.ca/branch/192,branch-page,https://lakelandlibrary.ca/branch/192,2026-12-25,verified,"library named in page title, town shown"
+SK/saskatoon-public-library-frances-morrison-library,SK,saskatoon-public-library-frances-morrison-library,https://saskatoonlibrary.ca/,branch-page,https://saskatoonlibrary.ca/,2026-12-25,verified,"library named in page title, town shown"
+SK/sceptre-branch-library,SK,sceptre-branch-library,https://chinooklibrary.ca/branch/47,branch-page,https://chinooklibrary.ca/branch/47,2026-12-25,verified,name and street address match
+SK/sedley-branch-library,SK,sedley-branch-library,https://southeastlibrary.ca/branch/359,branch-page,https://southeastlibrary.ca/branch/359,2026-12-25,verified,"library named in page title, town shown"
+SK/semans-branch-library,SK,semans-branch-library,https://parklandlibrary.ca/branch/146,branch-page,https://parklandlibrary.ca/branch/146,2026-12-25,verified,name and street address match
+SK/shamrock-corner-library,SK,shamrock-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/shaunavon-branch-library,SK,shaunavon-branch-library,https://chinooklibrary.ca/branch/46,branch-page,https://chinooklibrary.ca/branch/46,2026-12-25,verified,"library named in page title, town shown"
+SK/shell-lake-public-library,SK,shell-lake-public-library,https://wapitilibrary.ca/branch/304,branch-page,https://wapitilibrary.ca/branch/304,2026-12-25,verified,"library named in page title, town shown"
+SK/shellbrook-public-library,SK,shellbrook-public-library,https://wapitilibrary.ca/branch/301,branch-page,https://wapitilibrary.ca/branch/301,2026-12-25,verified,name and street address match
+SK/sherwood-village-branch-regina,SK,sherwood-village-branch-regina,https://www.reginalibrary.ca/locations/sherwood-village,branch-page,https://www.reginalibrary.ca/locations/sherwood-village,2026-12-25,verified,name and street address match
+SK/smeaton-public-library,SK,smeaton-public-library,https://wapitilibrary.ca/branch/306,branch-page,https://wapitilibrary.ca/branch/306,2026-12-25,verified,"library named in page title, town shown"
+SK/southeast-regional-library-weyburn,SK,southeast-regional-library-weyburn,https://southeastlibrary.ca,branch-page,https://southeastlibrary.ca,2026-12-25,verified,"library named in page title, town shown"
+SK/southey-branch-library,SK,southey-branch-library,https://parklandlibrary.ca/branch/148,branch-page,https://parklandlibrary.ca/branch/148,2026-12-25,verified,"library named in page title, town shown"
+SK/spalding-branch-library,SK,spalding-branch-library,https://parklandlibrary.ca/branch/149,branch-page,https://parklandlibrary.ca/branch/149,2026-12-25,verified,name and street address match
+SK/speers-branch-library,SK,speers-branch-library,https://lakelandlibrary.ca/branch/193,branch-page,https://lakelandlibrary.ca/branch/193,2026-12-25,verified,"library named in page title, town shown"
+SK/spiritwood-public-library,SK,spiritwood-public-library,https://wapitilibrary.ca/branch/307,branch-page,https://wapitilibrary.ca/branch/307,2026-12-25,verified,name and street address match
+SK/springside-branch-library,SK,springside-branch-library,https://parklandlibrary.ca/branch/150,branch-page,https://parklandlibrary.ca/branch/150,2026-12-25,verified,name and street address match
+SK/spy-hill-branch-library,SK,spy-hill-branch-library,https://parklandlibrary.ca/branch/147,branch-page,https://parklandlibrary.ca/branch/147,2026-12-25,verified,name and street address match
+SK/st-benedict-public-library-st-benedict,SK,st-benedict-public-library-st-benedict,https://wapitilibrary.ca/branch/266,branch-page,https://wapitilibrary.ca/branch/266,2026-12-25,verified,"library named in page title, town shown"
+SK/st-brieux-public-library-st-brieux,SK,st-brieux-public-library-st-brieux,https://wapitilibrary.ca/branch/268,branch-page,https://wapitilibrary.ca/branch/268,2026-12-25,verified,"library named in page title, town shown"
+SK/st-gregor-book-deposit-st-gregor,SK,st-gregor-book-deposit-st-gregor,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/st-louis-public-library-st-louis,SK,st-louis-public-library-st-louis,https://pahkisimon.ca/school_lib/St._Louis,branch-page,https://pahkisimon.ca/school_lib/St._Louis,2026-12-25,verified,"library named in page title, town shown"
+SK/st-walburg-branch-library-st-walburg,SK,st-walburg-branch-library-st-walburg,https://lakelandlibrary.ca/branch/194,branch-page,https://lakelandlibrary.ca/branch/194,2026-12-25,verified,"library named in page title, town shown"
+SK/star-city-public-library,SK,star-city-public-library,https://wapitilibrary.ca/branch/302,branch-page,https://wapitilibrary.ca/branch/302,2026-12-25,verified,name and street address match
+SK/stewart-valley-branch-library,SK,stewart-valley-branch-library,https://chinooklibrary.ca/branch/48,branch-page,https://chinooklibrary.ca/branch/48,2026-12-25,verified,"library named in page title, town shown"
+SK/stockholm-branch-library,SK,stockholm-branch-library,https://parklandlibrary.ca/branch/151,branch-page,https://parklandlibrary.ca/branch/151,2026-12-25,verified,name and street address match
+SK/storthoaks-community-delivery-site,SK,storthoaks-community-delivery-site,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/stoughton-branch-library,SK,stoughton-branch-library,https://southeastlibrary.ca/branch/358,branch-page,https://southeastlibrary.ca/branch/358,2026-12-25,verified,name and street address match
+SK/stranraer-commemorative-library-herschel,SK,stranraer-commemorative-library-herschel,https://www.wheatland.sk.ca/branch/92,branch-page,https://www.wheatland.sk.ca/branch/92,2026-12-25,verified,name and street address match
+SK/strasbourg-branch-library,SK,strasbourg-branch-library,https://parklandlibrary.ca/branch/145,branch-page,https://parklandlibrary.ca/branch/145,2026-12-25,verified,"library named in page title, town shown"
+SK/sturgeon-lake-public-library-school-housed-sturgeon-lake-central-schoo,SK,sturgeon-lake-public-library-school-housed-sturgeon-lake-central-schoo,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/sturgis-branch-library,SK,sturgis-branch-library,https://parklandlibrary.ca/branch/152,branch-page,https://parklandlibrary.ca/branch/152,2026-12-25,verified,name and street address match
+SK/success-corner-library,SK,success-corner-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/sunrise-branch-regina,SK,sunrise-branch-regina,https://www.reginalibrary.ca/locations/sunrise,branch-page,https://www.reginalibrary.ca/locations/sunrise,2026-12-25,verified,name and street address match
+SK/swift-current-branch-library,SK,swift-current-branch-library,https://chinooklibrary.ca/branch/45,branch-page,https://chinooklibrary.ca/branch/45,2026-12-25,verified,"library named in page title, town shown"
+SK/tantallon-book-deposit,SK,tantallon-book-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/tawowikamik-public-library-opawikoscikan-high-school-pelican-narrows,SK,tawowikamik-public-library-opawikoscikan-high-school-pelican-narrows,https://pahkisimon.ca/branch/210,branch-page,https://pahkisimon.ca/branch/210,2026-12-25,verified,"library named in page title, town shown"
+SK/theodore-branch-library,SK,theodore-branch-library,https://parklandlibrary.ca/branch/153,branch-page,https://parklandlibrary.ca/branch/153,2026-12-25,verified,name and street address match
+SK/tisdale-public-library,SK,tisdale-public-library,https://wapitilibrary.ca/branch/308,branch-page,https://wapitilibrary.ca/branch/308,2026-12-25,verified,name and street address match
+SK/togo-branch-library,SK,togo-branch-library,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/tompkins-branch-library,SK,tompkins-branch-library,https://chinooklibrary.ca/branch/49,branch-page,https://chinooklibrary.ca/branch/49,2026-12-25,verified,"library named in page title, town shown"
+SK/torquay-community-delivery-site,SK,torquay-community-delivery-site,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/tugaske-branch-library,SK,tugaske-branch-library,https://palliserlibrary.ca/branch/234,branch-page,https://palliserlibrary.ca/branch/234,2026-12-25,verified,name and street address match
+SK/turtleford-branch-library,SK,turtleford-branch-library,https://lakelandlibrary.ca/branch/195,branch-page,https://lakelandlibrary.ca/branch/195,2026-12-25,verified,name and street address match
+SK/unity-branch-library,SK,unity-branch-library,https://www.wheatland.sk.ca/branch/93,branch-page,https://www.wheatland.sk.ca/branch/93,2026-12-25,verified,name and street address match
+SK/val-marie-branch-library,SK,val-marie-branch-library,https://chinooklibrary.ca/branch/51,branch-page,https://chinooklibrary.ca/branch/51,2026-12-25,verified,name and street address match
+SK/vanguard-branch-library,SK,vanguard-branch-library,https://chinooklibrary.ca/branch/50,branch-page,https://chinooklibrary.ca/branch/50,2026-12-25,verified,"library named in page title, town shown"
+SK/vibank-branch-library,SK,vibank-branch-library,https://southeastlibrary.ca/branch/361,branch-page,https://southeastlibrary.ca/branch/361,2026-12-25,verified,name and street address match
+SK/viscount-branch-library,SK,viscount-branch-library,https://www.wheatland.sk.ca/branch/94,branch-page,https://www.wheatland.sk.ca/branch/94,2026-12-25,verified,"library named in page title, town shown"
+SK/vonda-public-library,SK,vonda-public-library,https://wapitilibrary.ca/branch/310,branch-page,https://wapitilibrary.ca/branch/310,2026-12-25,verified,name and street address match
+SK/wadena-branch-library,SK,wadena-branch-library,https://parklandlibrary.ca/branch/155,branch-page,https://parklandlibrary.ca/branch/155,2026-12-25,verified,name and street address match
+SK/wakaw-public-library,SK,wakaw-public-library,https://wapitilibrary.ca/branch/313,branch-page,https://wapitilibrary.ca/branch/313,2026-12-25,verified,name and street address match
+SK/waldheim-branch-library,SK,waldheim-branch-library,https://www.wheatland.sk.ca/branch/98,branch-page,https://www.wheatland.sk.ca/branch/98,2026-12-25,verified,name and street address match
+SK/wapella-branch-library,SK,wapella-branch-library,https://southeastlibrary.ca/branch/362,branch-page,https://southeastlibrary.ca/branch/362,2026-12-25,verified,name and street address match
+SK/wapiti-regional-library-prince-albert,SK,wapiti-regional-library-prince-albert,https://princealbertlibrary.ca/about/our-history/librarians-of-prince-albert,system-site,https://princealbertlibrary.ca/about/our-history/librarians-of-prince-albert,2026-12-25,verified,library name and town listed
+SK/warman-branch-library,SK,warman-branch-library,https://www.wheatland.sk.ca/branch/99,branch-page,https://www.wheatland.sk.ca/branch/99,2026-12-25,verified,"library named in page title, town shown"
+SK/watrous-branch-library,SK,watrous-branch-library,https://www.wheatland.sk.ca/branch/95,branch-page,https://www.wheatland.sk.ca/branch/95,2026-12-25,verified,name and street address match
+SK/watson-branch-library,SK,watson-branch-library,https://parklandlibrary.ca/branch/157,branch-page,https://parklandlibrary.ca/branch/157,2026-12-25,verified,"library named in page title, town shown"
+SK/wawota-branch-library,SK,wawota-branch-library,https://southeastlibrary.ca/branch/367,branch-page,https://southeastlibrary.ca/branch/367,2026-12-25,verified,name and street address match
+SK/weldon-public-library,SK,weldon-public-library,https://wapitilibrary.ca/branch/311,branch-page,https://wapitilibrary.ca/branch/311,2026-12-25,verified,"library named in page title, town shown"
+SK/weyburn-public-library,SK,weyburn-public-library,https://southeastlibrary.ca/branch/368,branch-page,https://southeastlibrary.ca/branch/368,2026-12-25,verified,"library named in page title, town shown"
+SK/wheatland-regional-library-saskatoon,SK,wheatland-regional-library-saskatoon,,,,2026-12-25,not_found,not found on www.saskatoonlibrary.ca
+SK/white-city-branch-library,SK,white-city-branch-library,https://southeastlibrary.ca/branch/363,branch-page,https://southeastlibrary.ca/branch/363,2026-12-25,verified,name and street address match
+SK/white-fox-public-library,SK,white-fox-public-library,https://wapitilibrary.ca/branch/312,branch-page,https://wapitilibrary.ca/branch/312,2026-12-25,verified,name and street address match
+SK/whitewood-branch-library,SK,whitewood-branch-library,https://southeastlibrary.ca/branch/364,branch-page,https://southeastlibrary.ca/branch/364,2026-12-25,verified,name and street address match
+SK/wilcox-community-delivery-site,SK,wilcox-community-delivery-site,,,,2026-12-25,not_found,not found on chinooklibrary.ca
+SK/wilkie-branch-library,SK,wilkie-branch-library,https://www.wheatland.sk.ca/branch/97,branch-page,https://www.wheatland.sk.ca/branch/97,2026-12-25,verified,name and street address match
+SK/willow-bunch-branch-library,SK,willow-bunch-branch-library,https://palliserlibrary.ca/branch/235,branch-page,https://palliserlibrary.ca/branch/235,2026-12-25,verified,name and street address match
+SK/windthorst-branch-library,SK,windthorst-branch-library,https://southeastlibrary.ca/branch/365,branch-page,https://southeastlibrary.ca/branch/365,2026-12-25,verified,name and street address match
+SK/wisewood-public-library-twin-lakes-community-school-buffalo-narrows,SK,wisewood-public-library-twin-lakes-community-school-buffalo-narrows,https://pahkisimon.ca/branch/211,branch-page,https://pahkisimon.ca/branch/211,2026-12-25,verified,"library named in page title, town shown"
+SK/wishart-branch-library,SK,wishart-branch-library,https://parklandlibrary.ca/branch/156,branch-page,https://parklandlibrary.ca/branch/156,2026-12-25,verified,name and street address match
+SK/wolseley-branch-library,SK,wolseley-branch-library,https://southeastlibrary.ca/branch/366,branch-page,https://southeastlibrary.ca/branch/366,2026-12-25,verified,name and street address match
+SK/wood-mountain-branch-library,SK,wood-mountain-branch-library,https://palliserlibrary.ca/branch/236,branch-page,https://palliserlibrary.ca/branch/236,2026-12-25,verified,name and street address match
+SK/wynyard-branch-library,SK,wynyard-branch-library,https://parklandlibrary.ca/branch/158,branch-page,https://parklandlibrary.ca/branch/158,2026-12-25,verified,"library named in page title, town shown"
+SK/yellow-grass-branch-library,SK,yellow-grass-branch-library,https://southeastlibrary.ca/branch/369,branch-page,https://southeastlibrary.ca/branch/369,2026-12-25,verified,name and street address match
+SK/yorkton-public-library,SK,yorkton-public-library,https://parklandlibrary.ca/branch/159,branch-page,https://parklandlibrary.ca/branch/159,2026-12-25,verified,"library named in page title, town shown"
+SK/young-branch-library,SK,young-branch-library,https://princealbertlibrary.ca/collections/young-adult,branch-page,https://princealbertlibrary.ca/collections/young-adult,2026-12-25,verified,"library named in page title, town shown"
+SK/zenon-park-paperback-deposit,SK,zenon-park-paperback-deposit,,,,2026-12-25,not_found,not found on chinooklibrary.ca

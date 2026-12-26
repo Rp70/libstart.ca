@@ -81,6 +81,7 @@ export const en = {
     sourceText: '{source}. Data year: {year}. Retrieved {date}. We have not checked this entry with the library.',
     checkedBoth: 'Address, phone and web page checked on {date} on the library’s own website.', checkedSite: 'Address and web page checked on {date} on the library’s own website.',
     sourceTextChecked: '{source}. Data year: {year}. Retrieved {date}. Details marked as checked come from the library’s own website.',
+    websiteChecked: 'Website checked on {date} on an official page.',
     old: 'This information is several years old. Please confirm before you visit.',
     report: 'Report wrong information about this library',
   },

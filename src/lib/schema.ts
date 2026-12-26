@@ -31,6 +31,8 @@ export interface Library {
   year: number;
   /** Set when the website (and, if `phone`, the phone number) were read on the library's own page. */
   checked?: { date: string; url: string; phone: boolean };
+  /** Set when the website was found for this entry: the date and the official page that showed it. */
+  websiteCheck?: { date: string; url: string };
 }
 
 /** A library organisation's website. Not tied to any one location. */
