@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import { dict, langPaths, type Lang } from '../../i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = dict[lang];
+const words = [...t.newcomers.words].sort(([a], [b]) => a!.localeCompare(b!, lang));
+---
+<Base lang={lang} title={t.newcomers.title} description={t.newcomers.lead}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{t.newcomers.title}</h1>
+      <p class="lead">{t.newcomers.lead}</p>
+      <p class="mt-5 flex flex-col gap-3 sm:flex-row">
+        <a class="btn" href={`/${lang}/get-a-card/`}>{t.home.cardTitle}</a>
+      </p>
+    </div>
+  </section>
+  <section class="wrap section">
+    <h2>{t.newcomers.expectTitle}</h2>
+    <div class="mt-6 grid gap-x-10 gap-y-6 md:grid-cols-2">
+      {t.newcomers.expect.map(([title, text]) => (
+        <div class="border-t-4 border-primary pt-3">
+          <h3>{title}</h3>
+          <p class="mt-1">{text}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+  <section class="wrap pb-14" id="words">
+    <h2>{t.newcomers.wordsTitle}</h2>
+    <dl class="rows mt-6">
+      {words.map(([term, text]) => (
+        <div class="grid gap-1 py-3 sm:grid-cols-[16rem_1fr] sm:gap-4">
+          <dt class="font-semibold">{term}</dt>
+          <dd class="max-w-prose">{text}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+</Base>

@@ -1,0 +1,61 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import { dict, fill, LANGS, type Lang } from '../../../../i18n';
+import { libraries, sourceById } from '../../../../lib/data';
+import { OFFICIAL_PAGES } from '../../../../lib/links';
+import { PROVINCES, type Province } from '../../../../lib/schema';
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => PROVINCES.map((p) => ({ params: { lang, province: p.toLowerCase() } })));
+}
+const lang = Astro.params.lang as Lang;
+const t = dict[lang];
+const code = Astro.params.province!.toUpperCase() as Province;
+const name = t.provinces[code];
+const title = fill(t.province.title, { province: name });
+const groups = new Map<string, typeof libraries>();
+for (const l of libraries.filter((l) => l.province === code)) {
+  const city = l.city ?? '';
+  groups.set(city, [...(groups.get(city) ?? []), l]);
+}
+// Every source used on this page, with the oldest data year seen.
+const used = new Map<string, number>();
+for (const l of libraries.filter((l) => l.province === code)) {
+  for (const { source, year } of [l, l.organisation].filter((x) => !!x)) used.set(source, Math.min(year, used.get(source) ?? year));
+}
+const cities = [...groups].sort(([a], [b]) => a.localeCompare(b, lang));
+---
+<Base lang={lang} title={title}>
+  <section class="page-head">
+    <div class="wrap">
+      <p><a href={`/${lang}/libraries/`} class="inline-flex min-h-11 items-center">{t.dir.title}</a></p>
+      <h1>{title}</h1>
+    </div>
+  </section>
+  <div class="wrap section">
+    {cities.length === 0 && (
+      <p>{fill(t.province.none, { province: name })}</p>
+      <p class="mt-4"><a class="btn" href={OFFICIAL_PAGES[code]} rel="noopener">{fill(t.province.official, { province: name })}</a></p>
+    )}
+    <div class="gap-10 md:columns-2 lg:columns-3">
+      {cities.map(([city, items]) => (
+        <section class="mb-6">
+          <h2 class="text-lg">{city || t.province.filter}</h2>
+          <ul>
+            {items.map((l) => <li><a class="inline-block py-2" href={`/${lang}/libraries/${l.province.toLowerCase()}/${l.slug}/`}>{l.name}</a></li>)}
+          </ul>
+        </section>
+      ))}
+    </div>
+    {used.size > 0 && (
+      <section class="mt-8 border-t border-line pt-6 text-base">
+        <h2 class="text-lg">{t.province.sources}</h2>
+        <ul class="mt-2 space-y-2">
+          {[...used].map(([id, year]) => {
+            const s = sourceById.get(id)!;
+            return <li>{fill(t.province.age, { source: s.name, year })} <a href={s.url} rel="noopener">{s.licence}</a></li>;
+          })}
+        </ul>
+      </section>
+    )}
+  </div>
+</Base>

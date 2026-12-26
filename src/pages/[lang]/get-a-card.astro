@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import { dict, fill, langPaths, type Lang } from '../../i18n';
+import { cardRules } from '../../data/cards';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = dict[lang];
+---
+<Base lang={lang} title={t.card.title} description={t.card.lead}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{t.card.title}</h1>
+      <p class="lead">{t.card.lead}</p>
+    </div>
+  </section>
+  <div class="wrap section grid gap-10 md:grid-cols-[3fr_2fr]">
+    <ol class="space-y-6">
+      {t.card.steps.map(([title, text], i) => (
+        <li class="flex gap-4">
+          <span aria-hidden="true" class="flex size-11 shrink-0 items-center justify-center rounded-full bg-highlight text-lg font-extrabold">{i + 1}</span>
+          <div>
+            <h2 class="text-xl">{title}</h2>
+            <p class="mt-1">{text}</p>
+            {i === 0 && <a class="btn no-print mt-3" href={`/${lang}/libraries/`}>{t.card.findCta}</a>}
+          </div>
+        </li>
+      ))}
+    </ol>
+    <aside class="self-start rounded-lg bg-surface p-5">
+      <h2 class="text-xl">{t.card.sayTitle}</h2>
+      <p class="mt-3 text-2xl font-semibold leading-snug">“{t.card.say}”</p>
+      <p class="mt-3 text-muted" lang={lang === 'en' ? 'fr' : 'en'}>“{t.card.sayOther}”</p>
+      <button type="button" class="btn btn-quiet no-print mt-5" data-print>{t.card.print}</button>
+    </aside>
+  </div>
+  <section class="wrap pb-14">
+    <h2>{t.card.listTitle}</h2>
+    <p class="mt-2 max-w-prose text-muted">{t.card.listNote}</p>
+    <div class="rows mt-6">
+      {cardRules.map((r) => (
+        <article id={r.id} class="grid gap-4 py-6 md:grid-cols-[1fr_2fr]">
+          <h3 class="text-xl">{r.library}</h3>
+          <div class="max-w-prose">
+            <h4 class="font-semibold">{t.card.who}</h4>
+            <p>{r.who[lang]}</p>
+            <h4 class="mt-3 font-semibold">{t.card.bring}</h4>
+            <ul class="list-disc pl-5">{r.bring[lang].map((item) => <li>{item}</li>)}</ul>
+            <p class="mt-3"><a href={r.url} rel="noopener">{t.card.source}: {r.library}</a></p>
+            <p class="text-base text-muted">{fill(t.card.checked, { date: r.checked })}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="mt-6">{t.card.elsewhere} <a href={`/${lang}/libraries/`}>{t.card.findCta}</a></p>
+  </section>
+</Base>
+<script>
+  document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
+</script>

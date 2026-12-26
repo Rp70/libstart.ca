@@ -1,2 +1,8 @@
 name = "libstart"
 compatibility_date = "2026-01-06"
+
+# Static site: `npm run build` writes ./dist
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"

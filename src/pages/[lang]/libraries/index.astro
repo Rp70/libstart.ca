@@ -1,0 +1,62 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { dict, fill, langPaths, type Lang } from '../../../i18n';
+import { libraries } from '../../../lib/data';
+import { PROVINCES } from '../../../lib/schema';
+import { OFFICIAL_PAGES } from '../../../lib/links';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = dict[lang];
+const number = new Intl.NumberFormat(`${lang}-CA`);
+const counts = new Map(PROVINCES.map((p) => [p, libraries.filter((l) => l.province === p).length]));
+const provinces = [...PROVINCES].sort((a, b) => t.provinces[a].localeCompare(t.provinces[b], lang));
+const messages = { ...t.dir, provinces: t.provinces };
+---
+<Base lang={lang} title={t.dir.title}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{t.dir.title}</h1>
+      <p class="lead">{fill(t.dir.lead, { count: number.format(libraries.length) })}</p>
+      <noscript><p class="mt-4 font-semibold">{t.dir.noscript}</p></noscript>
+      <form id="finder" class="mt-6 grid max-w-3xl gap-3 sm:grid-cols-[1fr_auto]" role="search" data-lang={lang} data-messages={JSON.stringify(messages)} hidden>
+        <div class="sm:col-span-2">
+          <label for="q" class="block font-semibold">{t.search.label}</label>
+          <p id="q-hint" class="text-base text-muted">{t.search.hint}</p>
+        </div>
+        <input id="q" type="search" class="field" autocomplete="off" aria-describedby="q-hint" />
+        <button type="submit" class="btn">{t.search.submit}</button>
+        <div>
+          <label for="province" class="block font-semibold">{t.search.province}</label>
+          <select id="province" class="field mt-1">
+            <option value="">{t.search.allProvinces}</option>
+            {provinces.filter((p) => counts.get(p)).map((p) => <option value={p}>{t.provinces[p]}</option>)}
+          </select>
+        </div>
+        <button type="button" id="locate" class="btn btn-quiet self-end">{t.search.locate}</button>
+      </form>
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="results" class="py-6" hidden>
+      <p id="status" class="font-semibold" role="status"></p>
+      <button type="button" id="clear" class="min-h-11 cursor-pointer text-primary underline">{t.search.clear}</button>
+      <ul id="list" class="rows mt-2"></ul>
+      <button type="button" id="more" class="btn btn-quiet mt-4" hidden>{t.dir.more}</button>
+    </section>
+    <section class="section">
+      <h2>{t.dir.browse}</h2>
+      <ul class="mt-4 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
+        {provinces.map((p) => (
+          <li class="border-b border-line">
+            {counts.get(p)
+              ? <a class="row-link" href={`/${lang}/libraries/${p.toLowerCase()}/`}><strong>{t.provinces[p]}</strong> <span class="block text-base text-muted">{fill(t.dir.count, { count: number.format(counts.get(p)!) })}</span></a>
+              : <a class="row-link" href={OFFICIAL_PAGES[p]} rel="noopener"><strong>{t.provinces[p]}</strong> <span class="block text-base text-muted">{fill(t.province.official, { province: t.provinces[p] })}</span></a>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Base>
+<script>
+  import '../../../scripts/finder';
+</script>
